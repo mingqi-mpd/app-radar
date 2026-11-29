@@ -1,0 +1,164 @@
+{
+  "date": "2026-11-29",
+  "timezone": "Europe/Rome",
+  "country": "US",
+  "device": "iPhone",
+  "chart": "Top Free",
+  "rule": "rolling-30-day-absence",
+  "window_days": 30,
+  "started_on": "2026-09-28",
+  "baseline_date": "2026-09-28",
+  "comparison_from": "2026-10-30",
+  "comparison_to": "2026-11-28",
+  "retained_from": "2026-10-31",
+  "history_days": 30,
+  "complete_history_days": 30,
+  "incomplete_history_dates": [],
+  "unrecorded_history_days": 0,
+  "complete": true,
+  "is_baseline": false,
+  "observed_count": 795,
+  "leads": [
+    {
+      "id": "6828761784",
+      "rank": 95,
+      "name": "Quick Cash Advance - Zarli App",
+      "developer": "VINCITA FINANCIAL LLC",
+      "url": "https://apps.apple.com/us/app/id6828761784",
+      "first_seen": "2026-11-29",
+      "charts": [
+        {
+          "category": "Finance",
+          "rank": 95
+        }
+      ],
+      "rating_count": 69
+    },
+    {
+      "id": "6743441683",
+      "rank": 60,
+      "name": "Bubble Bus: Parking Jam Puzzle",
+      "developer": "MOONEE PUBLISHING LTD",
+      "url": "https://apps.apple.com/us/app/id6743441683",
+      "first_seen": "2026-11-29",
+      "charts": [
+        {
+          "category": "Games",
+          "rank": 60
+        }
+      ],
+      "rating_count": 40552
+    },
+    {
+      "id": "6746485089",
+      "rank": 77,
+      "name": "Huba Football",
+      "developer": "Rynan Duy Nguyen",
+      "url": "https://apps.apple.com/us/app/id6746485089",
+      "first_seen": "2026-11-29",
+      "charts": [
+        {
+          "category": "Sports",
+          "rank": 77
+        }
+      ],
+      "rating_count": 472
+    },
+    {
+      "id": "1598957582",
+      "rank": 80,
+      "name": "Momento: Live Events",
+      "developer": "Momento Market, Inc.",
+      "url": "https://apps.apple.com/us/app/id1598957582",
+      "first_seen": "2026-11-29",
+      "charts": [
+        {
+          "category": "Sports",
+          "rank": 80
+        }
+      ],
+      "rating_count": 2833
+    },
+    {
+      "id": "6504218505",
+      "rank": 89,
+      "name": "Peek: Secret Compliment",
+      "developer": "Dyve Studios Inc.",
+      "url": "https://apps.apple.com/us/app/id6504218505",
+      "first_seen": "2026-11-29",
+      "charts": [
+        {
+          "category": "Social Networking",
+          "rank": 89
+        }
+      ],
+      "rating_count": 9558
+    },
+    {
+      "id": "863809868",
+      "rank": 93,
+      "name": "TalkU: Unlimited Calls + Texts",
+      "developer": "Newtone Communications Inc",
+      "url": "https://apps.apple.com/us/app/id863809868",
+      "first_seen": "2026-11-29",
+      "charts": [
+        {
+          "category": "Social Networking",
+          "rank": 93
+        }
+      ],
+      "rating_count": 22238
+    },
+    {
+      "id": "6794222707",
+      "rank": 94,
+      "name": "Smart Connect Stream Instantly",
+      "developer": "Vaibhav Tadha",
+      "url": "https://apps.apple.com/us/app/id6794222707",
+      "first_seen": "2026-11-29",
+      "charts": [
+        {
+          "category": "Utilities",
+          "rank": 94
+        }
+      ],
+      "rating_count": 424
+    }
+  ],
+  "errors": {},
+  "coverage": {
+    "Games": {
+      "ready": true,
+      "current_available": true
+    },
+    "Finance": {
+      "ready": true,
+      "current_available": true
+    },
+    "Shopping": {
+      "ready": true,
+      "current_available": true
+    },
+    "Casino": {
+      "ready": true,
+      "current_available": true
+    },
+    "Sports": {
+      "ready": true,
+      "current_available": true
+    },
+    "Social Networking": {
+      "ready": true,
+      "current_available": true
+    },
+    "Utilities": {
+      "ready": true,
+      "current_available": true
+    },
+    "Entertainment": {
+      "ready": true,
+      "current_available": true
+    }
+  },
+  "ratings_checked_at": "2026-11-29T09:17:17.304364+01:00"
+}
