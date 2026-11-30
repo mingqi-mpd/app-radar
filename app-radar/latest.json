@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "timezone": "Europe/Rome",
   "country": "US",
   "device": "iPhone",
@@ -8,121 +8,151 @@
   "window_days": 30,
   "started_on": "2026-09-28",
   "baseline_date": "2026-09-28",
-  "comparison_from": "2026-10-30",
-  "comparison_to": "2026-11-28",
-  "retained_from": "2026-10-31",
+  "comparison_from": "2026-10-31",
+  "comparison_to": "2026-11-29",
+  "retained_from": "2026-11-01",
   "history_days": 30,
   "complete_history_days": 30,
   "incomplete_history_dates": [],
   "unrecorded_history_days": 0,
   "complete": true,
   "is_baseline": false,
-  "observed_count": 795,
+  "observed_count": 794,
   "leads": [
     {
-      "id": "6828761784",
-      "rank": 95,
-      "name": "Quick Cash Advance - Zarli App",
-      "developer": "VINCITA FINANCIAL LLC",
-      "url": "https://apps.apple.com/us/app/id6828761784",
-      "first_seen": "2026-11-29",
+      "id": "6812949147",
+      "rank": 53,
+      "name": "Blaire: Budget & Savings Goals",
+      "developer": "Timothy Iyere",
+      "url": "https://apps.apple.com/us/app/id6812949147",
+      "first_seen": "2026-11-30",
       "charts": [
         {
           "category": "Finance",
-          "rank": 95
+          "rank": 53
         }
       ],
-      "rating_count": 69
+      "rating_count": 7
     },
     {
-      "id": "6743441683",
-      "rank": 60,
-      "name": "Bubble Bus: Parking Jam Puzzle",
-      "developer": "MOONEE PUBLISHING LTD",
-      "url": "https://apps.apple.com/us/app/id6743441683",
-      "first_seen": "2026-11-29",
-      "charts": [
-        {
-          "category": "Games",
-          "rank": 60
-        }
-      ],
-      "rating_count": 40552
-    },
-    {
-      "id": "6746485089",
-      "rank": 77,
-      "name": "Huba Football",
-      "developer": "Rynan Duy Nguyen",
-      "url": "https://apps.apple.com/us/app/id6746485089",
-      "first_seen": "2026-11-29",
+      "id": "1483085930",
+      "rank": 23,
+      "name": "NCAA Volleyball Championship",
+      "developer": "NCAA",
+      "url": "https://apps.apple.com/us/app/id1483085930",
+      "first_seen": "2026-11-30",
       "charts": [
         {
           "category": "Sports",
-          "rank": 77
+          "rank": 23
         }
       ],
-      "rating_count": 472
+      "rating_count": 44
     },
     {
-      "id": "1598957582",
-      "rank": 80,
-      "name": "Momento: Live Events",
-      "developer": "Momento Market, Inc.",
-      "url": "https://apps.apple.com/us/app/id1598957582",
-      "first_seen": "2026-11-29",
+      "id": "452037529",
+      "rank": 97,
+      "name": "Cleveland Browns",
+      "developer": "Cleveland Browns",
+      "url": "https://apps.apple.com/us/app/id452037529",
+      "first_seen": "2026-11-30",
       "charts": [
         {
           "category": "Sports",
-          "rank": 80
+          "rank": 97
         }
       ],
-      "rating_count": 2833
+      "rating_count": 2127
     },
     {
-      "id": "6504218505",
-      "rank": 89,
-      "name": "Peek: Secret Compliment",
-      "developer": "Dyve Studios Inc.",
-      "url": "https://apps.apple.com/us/app/id6504218505",
-      "first_seen": "2026-11-29",
+      "id": "6830565311",
+      "rank": 16,
+      "name": "Weverse Go",
+      "developer": "WEVERSE COMPANY Inc.",
+      "url": "https://apps.apple.com/us/app/id6830565311",
+      "first_seen": "2026-11-30",
       "charts": [
         {
           "category": "Social Networking",
-          "rank": 89
+          "rank": 16
         }
       ],
-      "rating_count": 9558
+      "rating_count": 0
     },
     {
-      "id": "863809868",
-      "rank": 93,
-      "name": "TalkU: Unlimited Calls + Texts",
-      "developer": "Newtone Communications Inc",
-      "url": "https://apps.apple.com/us/app/id863809868",
-      "first_seen": "2026-11-29",
+      "id": "873518909",
+      "rank": 98,
+      "name": "Luxy - Selective Dating App",
+      "developer": "Luxy Inc.",
+      "url": "https://apps.apple.com/us/app/id873518909",
+      "first_seen": "2026-11-30",
       "charts": [
         {
           "category": "Social Networking",
-          "rank": 93
+          "rank": 98
         }
       ],
-      "rating_count": 22238
+      "rating_count": 105556
     },
     {
-      "id": "6794222707",
-      "rank": 94,
-      "name": "Smart Connect Stream Instantly",
-      "developer": "Vaibhav Tadha",
-      "url": "https://apps.apple.com/us/app/id6794222707",
-      "first_seen": "2026-11-29",
+      "id": "1564419343",
+      "rank": 95,
+      "name": "Dreamehome",
+      "developer": "Dreame Innovation Technology (Suzhou) Co., Ltd.",
+      "url": "https://apps.apple.com/us/app/id1564419343",
+      "first_seen": "2026-11-30",
       "charts": [
         {
           "category": "Utilities",
-          "rank": 94
+          "rank": 95
         }
       ],
-      "rating_count": 424
+      "rating_count": 13301
+    },
+    {
+      "id": "6811016242",
+      "rank": 89,
+      "name": "Poly ai characters",
+      "developer": "Erica Johnson",
+      "url": "https://apps.apple.com/us/app/id6811016242",
+      "first_seen": "2026-11-30",
+      "charts": [
+        {
+          "category": "Entertainment",
+          "rank": 89
+        }
+      ],
+      "rating_count": 7
+    },
+    {
+      "id": "6471528064",
+      "rank": 98,
+      "name": "Amazon Kids Parent Dashboard",
+      "developer": "AMZN Mobile LLC",
+      "url": "https://apps.apple.com/us/app/id6471528064",
+      "first_seen": "2026-11-30",
+      "charts": [
+        {
+          "category": "Entertainment",
+          "rank": 98
+        }
+      ],
+      "rating_count": 46442
+    },
+    {
+      "id": "6753828872",
+      "rank": 100,
+      "name": "Elf Watch: Christmas Magic",
+      "developer": "Dubois Group Ltd",
+      "url": "https://apps.apple.com/us/app/id6753828872",
+      "first_seen": "2026-11-30",
+      "charts": [
+        {
+          "category": "Entertainment",
+          "rank": 100
+        }
+      ],
+      "rating_count": 3
     }
   ],
   "errors": {},
@@ -160,5 +190,5 @@
       "current_available": true
     }
   },
-  "ratings_checked_at": "2026-11-29T09:17:17.304364+01:00"
+  "ratings_checked_at": "2026-11-30T09:17:24.028116+01:00"
 }
