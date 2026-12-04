@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "timezone": "Europe/Rome",
   "country": "US",
   "device": "iPhone",
@@ -8,9 +8,9 @@
   "window_days": 30,
   "started_on": "2026-09-28",
   "baseline_date": "2026-09-28",
-  "comparison_from": "2026-11-03",
-  "comparison_to": "2026-12-02",
-  "retained_from": "2026-11-04",
+  "comparison_from": "2026-11-04",
+  "comparison_to": "2026-12-03",
+  "retained_from": "2026-11-05",
   "history_days": 30,
   "complete_history_days": 30,
   "incomplete_history_dates": [],
@@ -20,109 +20,169 @@
   "observed_count": 792,
   "leads": [
     {
-      "id": "920869470",
-      "rank": 94,
-      "name": "Nextplus: Private Phone Number",
-      "developer": "textPlus, Inc.",
-      "url": "https://apps.apple.com/us/app/id920869470",
-      "first_seen": "2026-12-03",
-      "charts": [
-        {
-          "category": "Social Networking",
-          "rank": 94
-        }
-      ],
-      "rating_count": 89375
-    },
-    {
-      "id": "6753231319",
-      "rank": 81,
-      "name": "سوريا لايف",
-      "developer": "Ahmed Naeim",
-      "url": "https://apps.apple.com/us/app/id6753231319",
-      "first_seen": "2026-12-03",
-      "charts": [
-        {
-          "category": "Sports",
-          "rank": 81
-        }
-      ],
-      "rating_count": 891
-    },
-    {
-      "id": "6745244919",
-      "rank": 95,
-      "name": "Football Live Scores, Fixtures",
-      "developer": "digital roots technologies",
-      "url": "https://apps.apple.com/us/app/id6745244919",
-      "first_seen": "2026-12-03",
-      "charts": [
-        {
-          "category": "Sports",
-          "rank": 95
-        }
-      ],
-      "rating_count": 1296
-    },
-    {
-      "id": "6751189075",
-      "rank": 99,
-      "name": "Wrestle AI",
-      "developer": "WRESTLE AI LLC",
-      "url": "https://apps.apple.com/us/app/id6751189075",
-      "first_seen": "2026-12-03",
-      "charts": [
-        {
-          "category": "Sports",
-          "rank": 99
-        }
-      ],
-      "rating_count": 2920
-    },
-    {
-      "id": "1271528394",
-      "rank": 100,
-      "name": "TeamLinkt - Sports Team App",
-      "developer": "QuickLinkt",
-      "url": "https://apps.apple.com/us/app/id1271528394",
-      "first_seen": "2026-12-03",
-      "charts": [
-        {
-          "category": "Sports",
-          "rank": 100
-        }
-      ],
-      "rating_count": 7435
-    },
-    {
-      "id": "6751813503",
-      "rank": 69,
-      "name": "PDF Reader: Scanner & OCR Scan",
-      "developer": "SUPERNOVA GLOBAL JOINT STOCK COMPANY",
-      "url": "https://apps.apple.com/us/app/id6751813503",
-      "first_seen": "2026-12-03",
-      "charts": [
-        {
-          "category": "Utilities",
-          "rank": 69
-        }
-      ],
-      "rating_count": 89
-    },
-    {
-      "id": "6801607933",
-      "rank": 93,
-      "name": "Idle Missile - Evolve Game",
-      "developer": "Voodoo",
-      "url": "https://apps.apple.com/us/app/id6801607933",
-      "first_seen": "2026-12-03",
+      "id": "6738703497",
+      "rank": 15,
+      "name": "BALL x PIT",
+      "developer": "Devolver",
+      "url": "https://apps.apple.com/us/app/id6738703497",
+      "first_seen": "2026-12-04",
       "charts": [
         {
           "category": "Games",
-          "rank": 93
+          "rank": 15
         }
       ],
-      "rating_count": 24
+      "rating_count": 4572
+    },
+    {
+      "id": "6758662578",
+      "rank": 85,
+      "name": "Find The Cat 2 - Spot It!",
+      "developer": "Agave Games",
+      "url": "https://apps.apple.com/us/app/id6758662578",
+      "first_seen": "2026-12-04",
+      "charts": [
+        {
+          "category": "Games",
+          "rank": 85
+        }
+      ],
+      "rating_count": 64007
+    },
+    {
+      "id": "6743368869",
+      "rank": 86,
+      "name": "Draft Showdown",
+      "developer": "Voodoo",
+      "url": "https://apps.apple.com/us/app/id6743368869",
+      "first_seen": "2026-12-04",
+      "charts": [
+        {
+          "category": "Games",
+          "rank": 86
+        }
+      ],
+      "rating_count": 19120
+    },
+    {
+      "id": "466053027",
+      "rank": 32,
+      "name": "Golf Channel",
+      "developer": "Versant Media LLC",
+      "url": "https://apps.apple.com/us/app/id466053027",
+      "first_seen": "2026-12-04",
+      "charts": [
+        {
+          "category": "Sports",
+          "rank": 32
+        }
+      ],
+      "rating_count": 31561
+    },
+    {
+      "id": "6749735847",
+      "rank": 70,
+      "name": "Samla",
+      "developer": "Mobee Event Apps",
+      "url": "https://apps.apple.com/us/app/id6749735847",
+      "first_seen": "2026-12-04",
+      "charts": [
+        {
+          "category": "Sports",
+          "rank": 70
+        }
+      ],
+      "rating_count": 1
+    },
+    {
+      "id": "6464912996",
+      "rank": 78,
+      "name": "MatBoss",
+      "developer": "MatBoss LLC",
+      "url": "https://apps.apple.com/us/app/id6464912996",
+      "first_seen": "2026-12-04",
+      "charts": [
+        {
+          "category": "Sports",
+          "rank": 78
+        }
+      ],
+      "rating_count": 67
+    },
+    {
+      "id": "940247939",
+      "rank": 46,
+      "name": "TurboTax: File Your Tax Return",
+      "developer": "Intuit Inc.",
+      "url": "https://apps.apple.com/us/app/id940247939",
+      "first_seen": "2026-12-04",
+      "charts": [
+        {
+          "category": "Finance",
+          "rank": 46
+        }
+      ],
+      "rating_count": 937789
+    },
+    {
+      "id": "6475184213",
+      "rank": 68,
+      "name": "Multiple Accounts: Dual Spaces",
+      "developer": "Kokila Ukani",
+      "url": "https://apps.apple.com/us/app/id6475184213",
+      "first_seen": "2026-12-04",
+      "charts": [
+        {
+          "category": "Social Networking",
+          "rank": 68
+        }
+      ],
+      "rating_count": 5397
+    },
+    {
+      "id": "6749520048",
+      "rank": 77,
+      "name": "SeenU",
+      "developer": "SeenU Inc",
+      "url": "https://apps.apple.com/us/app/id6749520048",
+      "first_seen": "2026-12-04",
+      "charts": [
+        {
+          "category": "Social Networking",
+          "rank": 77
+        }
+      ],
+      "rating_count": 374
+    },
+    {
+      "id": "945077360",
+      "rank": 33,
+      "name": "Sling: Live TV, Sports & News",
+      "developer": "Sling TV, LLC",
+      "url": "https://apps.apple.com/us/app/id945077360",
+      "first_seen": "2026-12-04",
+      "charts": [
+        {
+          "category": "Entertainment",
+          "rank": 33
+        }
+      ],
+      "rating_count": 255184
+    },
+    {
+      "id": "1303269455",
+      "rank": 64,
+      "name": "Poop Map - Pin and Track",
+      "developer": "Poop OU",
+      "url": "https://apps.apple.com/us/app/id1303269455",
+      "first_seen": "2026-12-04",
+      "charts": [
+        {
+          "category": "Entertainment",
+          "rank": 64
+        }
+      ],
+      "rating_count": 64490
     }
   ],
   "errors": {},
@@ -160,5 +220,5 @@
       "current_available": true
     }
   },
-  "ratings_checked_at": "2026-12-03T09:17:22.606086+01:00"
+  "ratings_checked_at": "2026-12-04T09:17:16.499733+01:00"
 }
