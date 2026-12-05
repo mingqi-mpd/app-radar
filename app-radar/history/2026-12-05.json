@@ -1,0 +1,239 @@
+{
+  "date": "2026-12-05",
+  "timezone": "Europe/Rome",
+  "country": "US",
+  "device": "iPhone",
+  "chart": "Top Free",
+  "rule": "rolling-30-day-absence",
+  "window_days": 30,
+  "started_on": "2026-09-28",
+  "baseline_date": "2026-09-28",
+  "comparison_from": "2026-11-05",
+  "comparison_to": "2026-12-04",
+  "retained_from": "2026-11-06",
+  "history_days": 30,
+  "complete_history_days": 30,
+  "incomplete_history_dates": [],
+  "unrecorded_history_days": 0,
+  "complete": true,
+  "is_baseline": false,
+  "observed_count": 795,
+  "leads": [
+    {
+      "id": "6816880322",
+      "rank": 87,
+      "name": "Cash Advance - ACE Cash",
+      "developer": "ACE FINANCIAL SOLUTIONS",
+      "url": "https://apps.apple.com/us/app/id6816880322",
+      "first_seen": "2026-12-05",
+      "charts": [
+        {
+          "category": "Finance",
+          "rank": 87
+        }
+      ],
+      "rating_count": 280
+    },
+    {
+      "id": "1433961188",
+      "rank": 94,
+      "name": "Principal®",
+      "developer": "Principal Financial Group",
+      "url": "https://apps.apple.com/us/app/id1433961188",
+      "first_seen": "2026-12-05",
+      "charts": [
+        {
+          "category": "Finance",
+          "rank": 94
+        }
+      ],
+      "rating_count": 242671
+    },
+    {
+      "id": "6833912437",
+      "rank": 50,
+      "name": "Voltora Charge Diary",
+      "developer": "Hoang Ngoc Van",
+      "url": "https://apps.apple.com/us/app/id6833912437",
+      "first_seen": "2026-12-05",
+      "charts": [
+        {
+          "category": "Utilities",
+          "rank": 50
+        }
+      ],
+      "rating_count": 1
+    },
+    {
+      "id": "6772486056",
+      "rank": 67,
+      "name": "Voxa : Translator App",
+      "developer": "Vertigo SL",
+      "url": "https://apps.apple.com/us/app/id6772486056",
+      "first_seen": "2026-12-05",
+      "charts": [
+        {
+          "category": "Utilities",
+          "rank": 67
+        }
+      ],
+      "rating_count": 30
+    },
+    {
+      "id": "1035199024",
+      "rank": 99,
+      "name": "Kika Keyboard: Custom Themes",
+      "developer": "Cheese Mobile, Inc.",
+      "url": "https://apps.apple.com/us/app/id1035199024",
+      "first_seen": "2026-12-05",
+      "charts": [
+        {
+          "category": "Utilities",
+          "rank": 99
+        }
+      ],
+      "rating_count": 333906
+    },
+    {
+      "id": "6461573098",
+      "rank": 79,
+      "name": "Disney Pinnacle by Dapper Labs",
+      "developer": "Dapper Labs, Inc.",
+      "url": "https://apps.apple.com/us/app/id6461573098",
+      "first_seen": "2026-12-05",
+      "charts": [
+        {
+          "category": "Entertainment",
+          "rank": 79
+        }
+      ],
+      "rating_count": 158
+    },
+    {
+      "id": "6837833588",
+      "rank": 91,
+      "name": "Texel – Game Emulator",
+      "developer": "Hernan Rosario",
+      "url": "https://apps.apple.com/us/app/id6837833588",
+      "first_seen": "2026-12-05",
+      "charts": [
+        {
+          "category": "Entertainment",
+          "rank": 91
+        }
+      ],
+      "rating_count": 19
+    },
+    {
+      "id": "819479141",
+      "rank": 89,
+      "name": "Baccarat - Casino Style",
+      "developer": "Phonato Studios",
+      "url": "https://apps.apple.com/us/app/id819479141",
+      "first_seen": "2026-12-05",
+      "charts": [
+        {
+          "category": "Casino",
+          "rank": 89
+        }
+      ],
+      "rating_count": 18186
+    },
+    {
+      "id": "6740222844",
+      "rank": 100,
+      "name": "Vegas Craze Casino",
+      "developer": "PLAYLINKS Corp.",
+      "url": "https://apps.apple.com/us/app/id6740222844",
+      "first_seen": "2026-12-05",
+      "charts": [
+        {
+          "category": "Casino",
+          "rank": 100
+        }
+      ],
+      "rating_count": 1124
+    },
+    {
+      "id": "6792873640",
+      "rank": 65,
+      "name": "TP Tracking & Results",
+      "developer": "Dilltree Inc",
+      "url": "https://apps.apple.com/us/app/id6792873640",
+      "first_seen": "2026-12-05",
+      "charts": [
+        {
+          "category": "Sports",
+          "rank": 65
+        }
+      ],
+      "rating_count": 5
+    },
+    {
+      "id": "6476713008",
+      "rank": 88,
+      "name": "Overnght",
+      "developer": "Overnght Plus LLC",
+      "url": "https://apps.apple.com/us/app/id6476713008",
+      "first_seen": "2026-12-05",
+      "charts": [
+        {
+          "category": "Sports",
+          "rank": 88
+        }
+      ],
+      "rating_count": 22
+    },
+    {
+      "id": "1588121551",
+      "rank": 95,
+      "name": "The ACC App",
+      "developer": "Atlantic Coast Conference",
+      "url": "https://apps.apple.com/us/app/id1588121551",
+      "first_seen": "2026-12-05",
+      "charts": [
+        {
+          "category": "Sports",
+          "rank": 95
+        }
+      ],
+      "rating_count": 58
+    }
+  ],
+  "errors": {},
+  "coverage": {
+    "Games": {
+      "ready": true,
+      "current_available": true
+    },
+    "Finance": {
+      "ready": true,
+      "current_available": true
+    },
+    "Shopping": {
+      "ready": true,
+      "current_available": true
+    },
+    "Casino": {
+      "ready": true,
+      "current_available": true
+    },
+    "Sports": {
+      "ready": true,
+      "current_available": true
+    },
+    "Social Networking": {
+      "ready": true,
+      "current_available": true
+    },
+    "Utilities": {
+      "ready": true,
+      "current_available": true
+    },
+    "Entertainment": {
+      "ready": true,
+      "current_available": true
+    }
+  },
+  "ratings_checked_at": "2026-12-05T09:17:16.932927+01:00"
+}
