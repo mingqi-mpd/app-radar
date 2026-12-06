@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "timezone": "Europe/Rome",
   "country": "US",
   "device": "iPhone",
@@ -8,196 +8,241 @@
   "window_days": 30,
   "started_on": "2026-09-28",
   "baseline_date": "2026-09-28",
-  "comparison_from": "2026-11-05",
-  "comparison_to": "2026-12-04",
-  "retained_from": "2026-11-06",
+  "comparison_from": "2026-11-06",
+  "comparison_to": "2026-12-05",
+  "retained_from": "2026-11-07",
   "history_days": 30,
   "complete_history_days": 30,
   "incomplete_history_dates": [],
   "unrecorded_history_days": 0,
   "complete": true,
   "is_baseline": false,
-  "observed_count": 795,
+  "observed_count": 796,
   "leads": [
     {
-      "id": "6816880322",
-      "rank": 87,
-      "name": "Cash Advance - ACE Cash",
-      "developer": "ACE FINANCIAL SOLUTIONS",
-      "url": "https://apps.apple.com/us/app/id6816880322",
-      "first_seen": "2026-12-05",
+      "id": "6747033069",
+      "rank": 68,
+      "name": "Shoot & Hide",
+      "developer": "Crazy Labs",
+      "url": "https://apps.apple.com/us/app/id6747033069",
+      "first_seen": "2026-12-06",
       "charts": [
         {
-          "category": "Finance",
-          "rank": 87
+          "category": "Games",
+          "rank": 68
         }
       ],
-      "rating_count": 280
+      "rating_count": 12765
     },
     {
-      "id": "1433961188",
-      "rank": 94,
-      "name": "Principal®",
-      "developer": "Principal Financial Group",
-      "url": "https://apps.apple.com/us/app/id1433961188",
-      "first_seen": "2026-12-05",
+      "id": "6761390014",
+      "rank": 89,
+      "name": "Undo: Get Cash, Pay Later",
+      "developer": "Kikoff Inc.",
+      "url": "https://apps.apple.com/us/app/id6761390014",
+      "first_seen": "2026-12-06",
       "charts": [
         {
           "category": "Finance",
+          "rank": 89
+        }
+      ],
+      "rating_count": 47
+    },
+    {
+      "id": "6752585718",
+      "rank": 97,
+      "name": "Kled: Earn Money for Your Data",
+      "developer": "Nitrility Inc.",
+      "url": "https://apps.apple.com/us/app/id6752585718",
+      "first_seen": "2026-12-06",
+      "charts": [
+        {
+          "category": "Finance",
+          "rank": 97
+        }
+      ],
+      "rating_count": 2096
+    },
+    {
+      "id": "6739003511",
+      "rank": 52,
+      "name": "Ruck - Gay Dating & Chat",
+      "developer": "Ruck Social LTD",
+      "url": "https://apps.apple.com/us/app/id6739003511",
+      "first_seen": "2026-12-06",
+      "charts": [
+        {
+          "category": "Social Networking",
+          "rank": 52
+        }
+      ],
+      "rating_count": 0
+    },
+    {
+      "id": "1523457550",
+      "rank": 84,
+      "name": "Moj: Short Drama & Reels",
+      "developer": "MOHALLA TECH PRIVATE LIMITED",
+      "url": "https://apps.apple.com/us/app/id1523457550",
+      "first_seen": "2026-12-06",
+      "charts": [
+        {
+          "category": "Social Networking",
+          "rank": 84
+        }
+      ],
+      "rating_count": 4554
+    },
+    {
+      "id": "6741347396",
+      "rank": 80,
+      "name": "Coverd Arcade: Premium Games",
+      "developer": "Coverd, Inc.",
+      "url": "https://apps.apple.com/us/app/id6741347396",
+      "first_seen": "2026-12-06",
+      "charts": [
+        {
+          "category": "Casino",
+          "rank": 80
+        }
+      ],
+      "rating_count": 5979
+    },
+    {
+      "id": "620353386",
+      "rank": 92,
+      "name": "Roulette - Casino Style",
+      "developer": "Rnf Technologies",
+      "url": "https://apps.apple.com/us/app/id620353386",
+      "first_seen": "2026-12-06",
+      "charts": [
+        {
+          "category": "Casino",
+          "rank": 92
+        }
+      ],
+      "rating_count": 31993
+    },
+    {
+      "id": "1191337971",
+      "rank": 44,
+      "name": "Food Lion",
+      "developer": "Food Lion, LLC",
+      "url": "https://apps.apple.com/us/app/id1191337971",
+      "first_seen": "2026-12-06",
+      "charts": [
+        {
+          "category": "Shopping",
+          "rank": 44
+        }
+      ],
+      "rating_count": 156845
+    },
+    {
+      "id": "6504277100",
+      "rank": 94,
+      "name": "Callie: Make Gifting Unique",
+      "developer": "INSPIRE X HK LIMITED",
+      "url": "https://apps.apple.com/us/app/id6504277100",
+      "first_seen": "2026-12-06",
+      "charts": [
+        {
+          "category": "Shopping",
           "rank": 94
         }
       ],
-      "rating_count": 242671
+      "rating_count": 1969
     },
     {
-      "id": "6833912437",
-      "rank": 50,
-      "name": "Voltora Charge Diary",
-      "developer": "Hoang Ngoc Van",
-      "url": "https://apps.apple.com/us/app/id6833912437",
-      "first_seen": "2026-12-05",
+      "id": "1048640130",
+      "rank": 67,
+      "name": "Maratón Valencia",
+      "developer": "SOCIEDAD DEPORTIVA CORRECAMINOS DE VALENCIA",
+      "url": "https://apps.apple.com/us/app/id1048640130",
+      "first_seen": "2026-12-06",
       "charts": [
         {
-          "category": "Utilities",
-          "rank": 50
+          "category": "Sports",
+          "rank": 67
+        }
+      ],
+      "rating_count": 15
+    },
+    {
+      "id": "6749966939",
+      "rank": 69,
+      "name": "PWHL App: Live Scores & News",
+      "developer": "Sasha Moak",
+      "url": "https://apps.apple.com/us/app/id6749966939",
+      "first_seen": "2026-12-06",
+      "charts": [
+        {
+          "category": "Sports",
+          "rank": 69
+        }
+      ],
+      "rating_count": 48
+    },
+    {
+      "id": "6737444209",
+      "rank": 76,
+      "name": "PWHL Fan",
+      "developer": "Nick Barfoot",
+      "url": "https://apps.apple.com/us/app/id6737444209",
+      "first_seen": "2026-12-06",
+      "charts": [
+        {
+          "category": "Sports",
+          "rank": 76
+        }
+      ],
+      "rating_count": 653
+    },
+    {
+      "id": "1502049294",
+      "rank": 83,
+      "name": "NASP® Portal",
+      "developer": "National Archery in the Schools Program, INC.",
+      "url": "https://apps.apple.com/us/app/id1502049294",
+      "first_seen": "2026-12-06",
+      "charts": [
+        {
+          "category": "Sports",
+          "rank": 83
+        }
+      ],
+      "rating_count": 39
+    },
+    {
+      "id": "6840244393",
+      "rank": 99,
+      "name": "Cupped: Duck Hunting Forecast",
+      "developer": "Ryan Scheinman",
+      "url": "https://apps.apple.com/us/app/id6840244393",
+      "first_seen": "2026-12-06",
+      "charts": [
+        {
+          "category": "Sports",
+          "rank": 99
         }
       ],
       "rating_count": 1
     },
     {
-      "id": "6772486056",
-      "rank": 67,
-      "name": "Voxa : Translator App",
-      "developer": "Vertigo SL",
-      "url": "https://apps.apple.com/us/app/id6772486056",
-      "first_seen": "2026-12-05",
-      "charts": [
-        {
-          "category": "Utilities",
-          "rank": 67
-        }
-      ],
-      "rating_count": 30
-    },
-    {
-      "id": "1035199024",
-      "rank": 99,
-      "name": "Kika Keyboard: Custom Themes",
-      "developer": "Cheese Mobile, Inc.",
-      "url": "https://apps.apple.com/us/app/id1035199024",
-      "first_seen": "2026-12-05",
-      "charts": [
-        {
-          "category": "Utilities",
-          "rank": 99
-        }
-      ],
-      "rating_count": 333906
-    },
-    {
-      "id": "6461573098",
-      "rank": 79,
-      "name": "Disney Pinnacle by Dapper Labs",
-      "developer": "Dapper Labs, Inc.",
-      "url": "https://apps.apple.com/us/app/id6461573098",
-      "first_seen": "2026-12-05",
-      "charts": [
-        {
-          "category": "Entertainment",
-          "rank": 79
-        }
-      ],
-      "rating_count": 158
-    },
-    {
-      "id": "6837833588",
-      "rank": 91,
-      "name": "Texel – Game Emulator",
-      "developer": "Hernan Rosario",
-      "url": "https://apps.apple.com/us/app/id6837833588",
-      "first_seen": "2026-12-05",
-      "charts": [
-        {
-          "category": "Entertainment",
-          "rank": 91
-        }
-      ],
-      "rating_count": 19
-    },
-    {
-      "id": "819479141",
-      "rank": 89,
-      "name": "Baccarat - Casino Style",
-      "developer": "Phonato Studios",
-      "url": "https://apps.apple.com/us/app/id819479141",
-      "first_seen": "2026-12-05",
-      "charts": [
-        {
-          "category": "Casino",
-          "rank": 89
-        }
-      ],
-      "rating_count": 18186
-    },
-    {
-      "id": "6740222844",
+      "id": "6667094618",
       "rank": 100,
-      "name": "Vegas Craze Casino",
-      "developer": "PLAYLINKS Corp.",
-      "url": "https://apps.apple.com/us/app/id6740222844",
-      "first_seen": "2026-12-05",
+      "name": "ScoreCat",
+      "developer": "ScoreCat",
+      "url": "https://apps.apple.com/us/app/id6667094618",
+      "first_seen": "2026-12-06",
       "charts": [
         {
-          "category": "Casino",
+          "category": "Sports",
           "rank": 100
         }
       ],
-      "rating_count": 1124
-    },
-    {
-      "id": "6792873640",
-      "rank": 65,
-      "name": "TP Tracking & Results",
-      "developer": "Dilltree Inc",
-      "url": "https://apps.apple.com/us/app/id6792873640",
-      "first_seen": "2026-12-05",
-      "charts": [
-        {
-          "category": "Sports",
-          "rank": 65
-        }
-      ],
-      "rating_count": 5
-    },
-    {
-      "id": "6476713008",
-      "rank": 88,
-      "name": "Overnght",
-      "developer": "Overnght Plus LLC",
-      "url": "https://apps.apple.com/us/app/id6476713008",
-      "first_seen": "2026-12-05",
-      "charts": [
-        {
-          "category": "Sports",
-          "rank": 88
-        }
-      ],
-      "rating_count": 22
-    },
-    {
-      "id": "1588121551",
-      "rank": 95,
-      "name": "The ACC App",
-      "developer": "Atlantic Coast Conference",
-      "url": "https://apps.apple.com/us/app/id1588121551",
-      "first_seen": "2026-12-05",
-      "charts": [
-        {
-          "category": "Sports",
-          "rank": 95
-        }
-      ],
-      "rating_count": 58
+      "rating_count": 99
     }
   ],
   "errors": {},
@@ -235,5 +280,5 @@
       "current_available": true
     }
   },
-  "ratings_checked_at": "2026-12-05T09:17:16.932927+01:00"
+  "ratings_checked_at": "2026-12-06T09:17:16.806319+01:00"
 }
