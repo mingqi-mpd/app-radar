@@ -1,0 +1,194 @@
+{
+  "date": "2026-12-07",
+  "timezone": "Europe/Rome",
+  "country": "US",
+  "device": "iPhone",
+  "chart": "Top Free",
+  "rule": "rolling-30-day-absence",
+  "window_days": 30,
+  "started_on": "2026-09-28",
+  "baseline_date": "2026-09-28",
+  "comparison_from": "2026-11-07",
+  "comparison_to": "2026-12-06",
+  "retained_from": "2026-11-08",
+  "history_days": 30,
+  "complete_history_days": 30,
+  "incomplete_history_dates": [],
+  "unrecorded_history_days": 0,
+  "complete": true,
+  "is_baseline": false,
+  "observed_count": 796,
+  "leads": [
+    {
+      "id": "6782400986",
+      "rank": 18,
+      "name": "Play Any",
+      "developer": "CROSSAPP LP",
+      "url": "https://apps.apple.com/us/app/id6782400986",
+      "first_seen": "2026-12-07",
+      "charts": [
+        {
+          "category": "Games",
+          "rank": 18
+        }
+      ],
+      "rating_count": 2767
+    },
+    {
+      "id": "6820968108",
+      "rank": 87,
+      "name": "Hexa Word!",
+      "developer": "Agave Plus",
+      "url": "https://apps.apple.com/us/app/id6820968108",
+      "first_seen": "2026-12-07",
+      "charts": [
+        {
+          "category": "Games",
+          "rank": 87
+        }
+      ],
+      "rating_count": 2763
+    },
+    {
+      "id": "6745692355",
+      "rank": 96,
+      "name": "Connect Master - Match Puzzle",
+      "developer": "ROOFTOP GAMES OYUN TEKNOLOJILERI ANONIM SIRKETI",
+      "url": "https://apps.apple.com/us/app/id6745692355",
+      "first_seen": "2026-12-07",
+      "charts": [
+        {
+          "category": "Games",
+          "rank": 96
+        }
+      ],
+      "rating_count": 15977
+    },
+    {
+      "id": "6744336187",
+      "rank": 93,
+      "name": "Scorability",
+      "developer": "Scorability, Inc.",
+      "url": "https://apps.apple.com/us/app/id6744336187",
+      "first_seen": "2026-12-07",
+      "charts": [
+        {
+          "category": "Sports",
+          "rank": 93
+        }
+      ],
+      "rating_count": 26
+    },
+    {
+      "id": "6737781368",
+      "rank": 99,
+      "name": "Inmate Canteen",
+      "developer": "Three Square Market",
+      "url": "https://apps.apple.com/us/app/id6737781368",
+      "first_seen": "2026-12-07",
+      "charts": [
+        {
+          "category": "Social Networking",
+          "rank": 99
+        }
+      ],
+      "rating_count": 100
+    },
+    {
+      "id": "417356701",
+      "rank": 78,
+      "name": "Talking John Dog",
+      "developer": "Kaufcom GmbH",
+      "url": "https://apps.apple.com/us/app/id417356701",
+      "first_seen": "2026-12-07",
+      "charts": [
+        {
+          "category": "Entertainment",
+          "rank": 78
+        }
+      ],
+      "rating_count": 105
+    },
+    {
+      "id": "6751911077",
+      "rank": 91,
+      "name": "منصة امين",
+      "developer": "Iraqi National Security Service",
+      "url": "https://apps.apple.com/us/app/id6751911077",
+      "first_seen": "2026-12-07",
+      "charts": [
+        {
+          "category": "Utilities",
+          "rank": 91
+        }
+      ],
+      "rating_count": 33
+    },
+    {
+      "id": "6761452136",
+      "rank": 93,
+      "name": "Cast To TV Screen Mirror",
+      "developer": "Heer Patel",
+      "url": "https://apps.apple.com/us/app/id6761452136",
+      "first_seen": "2026-12-07",
+      "charts": [
+        {
+          "category": "Utilities",
+          "rank": 93
+        }
+      ],
+      "rating_count": 86
+    },
+    {
+      "id": "6447293797",
+      "rank": 99,
+      "name": "البطاقة التموينية",
+      "developer": "PMO",
+      "url": "https://apps.apple.com/us/app/id6447293797",
+      "first_seen": "2026-12-07",
+      "charts": [
+        {
+          "category": "Utilities",
+          "rank": 99
+        }
+      ],
+      "rating_count": 2888
+    }
+  ],
+  "errors": {},
+  "coverage": {
+    "Games": {
+      "ready": true,
+      "current_available": true
+    },
+    "Finance": {
+      "ready": true,
+      "current_available": true
+    },
+    "Shopping": {
+      "ready": true,
+      "current_available": true
+    },
+    "Casino": {
+      "ready": true,
+      "current_available": true
+    },
+    "Sports": {
+      "ready": true,
+      "current_available": true
+    },
+    "Social Networking": {
+      "ready": true,
+      "current_available": true
+    },
+    "Utilities": {
+      "ready": true,
+      "current_available": true
+    },
+    "Entertainment": {
+      "ready": true,
+      "current_available": true
+    }
+  },
+  "ratings_checked_at": "2026-12-07T09:17:28.774105+01:00"
+}
