@@ -1,0 +1,194 @@
+{
+  "date": "2026-12-08",
+  "timezone": "Europe/Rome",
+  "country": "US",
+  "device": "iPhone",
+  "chart": "Top Free",
+  "rule": "rolling-30-day-absence",
+  "window_days": 30,
+  "started_on": "2026-09-28",
+  "baseline_date": "2026-09-28",
+  "comparison_from": "2026-11-08",
+  "comparison_to": "2026-12-07",
+  "retained_from": "2026-11-09",
+  "history_days": 30,
+  "complete_history_days": 30,
+  "incomplete_history_dates": [],
+  "unrecorded_history_days": 0,
+  "complete": true,
+  "is_baseline": false,
+  "observed_count": 795,
+  "leads": [
+    {
+      "id": "893677096",
+      "rank": 90,
+      "name": "Plants vs. Zombies™",
+      "developer": "Electronic Arts",
+      "url": "https://apps.apple.com/us/app/id893677096",
+      "first_seen": "2026-12-08",
+      "charts": [
+        {
+          "category": "Games",
+          "rank": 90
+        }
+      ],
+      "rating_count": 948573
+    },
+    {
+      "id": "6839730611",
+      "rank": 33,
+      "name": "PoIyBuzz: Characters",
+      "developer": "Nazar Hnatyuk",
+      "url": "https://apps.apple.com/us/app/id6839730611",
+      "first_seen": "2026-12-08",
+      "charts": [
+        {
+          "category": "Utilities",
+          "rank": 33
+        }
+      ],
+      "rating_count": 8
+    },
+    {
+      "id": "6765955053",
+      "rank": 95,
+      "name": "SoulPal: AI Social Media",
+      "developer": "Yasin Simsek",
+      "url": "https://apps.apple.com/us/app/id6765955053",
+      "first_seen": "2026-12-08",
+      "charts": [
+        {
+          "category": "Entertainment",
+          "rank": 95
+        }
+      ],
+      "rating_count": 91
+    },
+    {
+      "id": "6822613230",
+      "rank": 85,
+      "name": "Divine Treasure",
+      "developer": "Xinuo Team",
+      "url": "https://apps.apple.com/us/app/id6822613230",
+      "first_seen": "2026-12-08",
+      "charts": [
+        {
+          "category": "Casino",
+          "rank": 85
+        }
+      ],
+      "rating_count": 12
+    },
+    {
+      "id": "6749341906",
+      "rank": 86,
+      "name": "Offsuit: Blackjack 21",
+      "developer": "Offsuit Games, Inc.",
+      "url": "https://apps.apple.com/us/app/id6749341906",
+      "first_seen": "2026-12-08",
+      "charts": [
+        {
+          "category": "Casino",
+          "rank": 86
+        }
+      ],
+      "rating_count": 122
+    },
+    {
+      "id": "1527960097",
+      "rank": 64,
+      "name": "Juice Reel: Sports Bet Tracker",
+      "developer": "Juice Integration, INC.",
+      "url": "https://apps.apple.com/us/app/id1527960097",
+      "first_seen": "2026-12-08",
+      "charts": [
+        {
+          "category": "Sports",
+          "rank": 64
+        }
+      ],
+      "rating_count": 4908
+    },
+    {
+      "id": "409307935",
+      "rank": 93,
+      "name": "Golf GameBook: Scorecard & GPS",
+      "developer": "GameBook Oy",
+      "url": "https://apps.apple.com/us/app/id409307935",
+      "first_seen": "2026-12-08",
+      "charts": [
+        {
+          "category": "Sports",
+          "rank": 93
+        }
+      ],
+      "rating_count": 2332
+    },
+    {
+      "id": "1358191105",
+      "rank": 93,
+      "name": "Photo Print: CVS Quick Prints",
+      "developer": "PlusMinusOne, Inc.",
+      "url": "https://apps.apple.com/us/app/id1358191105",
+      "first_seen": "2026-12-08",
+      "charts": [
+        {
+          "category": "Shopping",
+          "rank": 93
+        }
+      ],
+      "rating_count": 93955
+    },
+    {
+      "id": "1574381867",
+      "rank": 98,
+      "name": "DTLR ®",
+      "developer": "DTLR HOLDING, INC",
+      "url": "https://apps.apple.com/us/app/id1574381867",
+      "first_seen": "2026-12-08",
+      "charts": [
+        {
+          "category": "Shopping",
+          "rank": 98
+        }
+      ],
+      "rating_count": 22535
+    }
+  ],
+  "errors": {},
+  "coverage": {
+    "Games": {
+      "ready": true,
+      "current_available": true
+    },
+    "Finance": {
+      "ready": true,
+      "current_available": true
+    },
+    "Shopping": {
+      "ready": true,
+      "current_available": true
+    },
+    "Casino": {
+      "ready": true,
+      "current_available": true
+    },
+    "Sports": {
+      "ready": true,
+      "current_available": true
+    },
+    "Social Networking": {
+      "ready": true,
+      "current_available": true
+    },
+    "Utilities": {
+      "ready": true,
+      "current_available": true
+    },
+    "Entertainment": {
+      "ready": true,
+      "current_available": true
+    }
+  },
+  "ratings_checked_at": "2026-12-08T09:17:18.679680+01:00"
+}

@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "timezone": "Europe/Rome",
   "country": "US",
   "device": "iPhone",
@@ -8,151 +8,151 @@
   "window_days": 30,
   "started_on": "2026-09-28",
   "baseline_date": "2026-09-28",
-  "comparison_from": "2026-11-07",
-  "comparison_to": "2026-12-06",
-  "retained_from": "2026-11-08",
+  "comparison_from": "2026-11-08",
+  "comparison_to": "2026-12-07",
+  "retained_from": "2026-11-09",
   "history_days": 30,
   "complete_history_days": 30,
   "incomplete_history_dates": [],
   "unrecorded_history_days": 0,
   "complete": true,
   "is_baseline": false,
-  "observed_count": 796,
+  "observed_count": 795,
   "leads": [
     {
-      "id": "6782400986",
-      "rank": 18,
-      "name": "Play Any",
-      "developer": "CROSSAPP LP",
-      "url": "https://apps.apple.com/us/app/id6782400986",
-      "first_seen": "2026-12-07",
+      "id": "893677096",
+      "rank": 90,
+      "name": "Plants vs. Zombies™",
+      "developer": "Electronic Arts",
+      "url": "https://apps.apple.com/us/app/id893677096",
+      "first_seen": "2026-12-08",
       "charts": [
         {
           "category": "Games",
-          "rank": 18
+          "rank": 90
         }
       ],
-      "rating_count": 2767
+      "rating_count": 948573
     },
     {
-      "id": "6820968108",
-      "rank": 87,
-      "name": "Hexa Word!",
-      "developer": "Agave Plus",
-      "url": "https://apps.apple.com/us/app/id6820968108",
-      "first_seen": "2026-12-07",
+      "id": "6839730611",
+      "rank": 33,
+      "name": "PoIyBuzz: Characters",
+      "developer": "Nazar Hnatyuk",
+      "url": "https://apps.apple.com/us/app/id6839730611",
+      "first_seen": "2026-12-08",
       "charts": [
         {
-          "category": "Games",
-          "rank": 87
+          "category": "Utilities",
+          "rank": 33
         }
       ],
-      "rating_count": 2763
+      "rating_count": 8
     },
     {
-      "id": "6745692355",
-      "rank": 96,
-      "name": "Connect Master - Match Puzzle",
-      "developer": "ROOFTOP GAMES OYUN TEKNOLOJILERI ANONIM SIRKETI",
-      "url": "https://apps.apple.com/us/app/id6745692355",
-      "first_seen": "2026-12-07",
+      "id": "6765955053",
+      "rank": 95,
+      "name": "SoulPal: AI Social Media",
+      "developer": "Yasin Simsek",
+      "url": "https://apps.apple.com/us/app/id6765955053",
+      "first_seen": "2026-12-08",
       "charts": [
         {
-          "category": "Games",
-          "rank": 96
+          "category": "Entertainment",
+          "rank": 95
         }
       ],
-      "rating_count": 15977
+      "rating_count": 91
     },
     {
-      "id": "6744336187",
+      "id": "6822613230",
+      "rank": 85,
+      "name": "Divine Treasure",
+      "developer": "Xinuo Team",
+      "url": "https://apps.apple.com/us/app/id6822613230",
+      "first_seen": "2026-12-08",
+      "charts": [
+        {
+          "category": "Casino",
+          "rank": 85
+        }
+      ],
+      "rating_count": 12
+    },
+    {
+      "id": "6749341906",
+      "rank": 86,
+      "name": "Offsuit: Blackjack 21",
+      "developer": "Offsuit Games, Inc.",
+      "url": "https://apps.apple.com/us/app/id6749341906",
+      "first_seen": "2026-12-08",
+      "charts": [
+        {
+          "category": "Casino",
+          "rank": 86
+        }
+      ],
+      "rating_count": 122
+    },
+    {
+      "id": "1527960097",
+      "rank": 64,
+      "name": "Juice Reel: Sports Bet Tracker",
+      "developer": "Juice Integration, INC.",
+      "url": "https://apps.apple.com/us/app/id1527960097",
+      "first_seen": "2026-12-08",
+      "charts": [
+        {
+          "category": "Sports",
+          "rank": 64
+        }
+      ],
+      "rating_count": 4908
+    },
+    {
+      "id": "409307935",
       "rank": 93,
-      "name": "Scorability",
-      "developer": "Scorability, Inc.",
-      "url": "https://apps.apple.com/us/app/id6744336187",
-      "first_seen": "2026-12-07",
+      "name": "Golf GameBook: Scorecard & GPS",
+      "developer": "GameBook Oy",
+      "url": "https://apps.apple.com/us/app/id409307935",
+      "first_seen": "2026-12-08",
       "charts": [
         {
           "category": "Sports",
           "rank": 93
         }
       ],
-      "rating_count": 26
+      "rating_count": 2332
     },
     {
-      "id": "6737781368",
-      "rank": 99,
-      "name": "Inmate Canteen",
-      "developer": "Three Square Market",
-      "url": "https://apps.apple.com/us/app/id6737781368",
-      "first_seen": "2026-12-07",
-      "charts": [
-        {
-          "category": "Social Networking",
-          "rank": 99
-        }
-      ],
-      "rating_count": 100
-    },
-    {
-      "id": "417356701",
-      "rank": 78,
-      "name": "Talking John Dog",
-      "developer": "Kaufcom GmbH",
-      "url": "https://apps.apple.com/us/app/id417356701",
-      "first_seen": "2026-12-07",
-      "charts": [
-        {
-          "category": "Entertainment",
-          "rank": 78
-        }
-      ],
-      "rating_count": 105
-    },
-    {
-      "id": "6751911077",
-      "rank": 91,
-      "name": "منصة امين",
-      "developer": "Iraqi National Security Service",
-      "url": "https://apps.apple.com/us/app/id6751911077",
-      "first_seen": "2026-12-07",
-      "charts": [
-        {
-          "category": "Utilities",
-          "rank": 91
-        }
-      ],
-      "rating_count": 33
-    },
-    {
-      "id": "6761452136",
+      "id": "1358191105",
       "rank": 93,
-      "name": "Cast To TV Screen Mirror",
-      "developer": "Heer Patel",
-      "url": "https://apps.apple.com/us/app/id6761452136",
-      "first_seen": "2026-12-07",
+      "name": "Photo Print: CVS Quick Prints",
+      "developer": "PlusMinusOne, Inc.",
+      "url": "https://apps.apple.com/us/app/id1358191105",
+      "first_seen": "2026-12-08",
       "charts": [
         {
-          "category": "Utilities",
+          "category": "Shopping",
           "rank": 93
         }
       ],
-      "rating_count": 86
+      "rating_count": 93955
     },
     {
-      "id": "6447293797",
-      "rank": 99,
-      "name": "البطاقة التموينية",
-      "developer": "PMO",
-      "url": "https://apps.apple.com/us/app/id6447293797",
-      "first_seen": "2026-12-07",
+      "id": "1574381867",
+      "rank": 98,
+      "name": "DTLR ®",
+      "developer": "DTLR HOLDING, INC",
+      "url": "https://apps.apple.com/us/app/id1574381867",
+      "first_seen": "2026-12-08",
       "charts": [
         {
-          "category": "Utilities",
-          "rank": 99
+          "category": "Shopping",
+          "rank": 98
         }
       ],
-      "rating_count": 2888
+      "rating_count": 22535
     }
   ],
   "errors": {},
@@ -190,5 +190,5 @@
       "current_available": true
     }
   },
-  "ratings_checked_at": "2026-12-07T09:17:28.774105+01:00"
+  "ratings_checked_at": "2026-12-08T09:17:18.679680+01:00"
 }
