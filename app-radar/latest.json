@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "timezone": "Europe/Rome",
   "country": "US",
   "device": "iPhone",
@@ -8,9 +8,9 @@
   "window_days": 30,
   "started_on": "2026-09-28",
   "baseline_date": "2026-09-28",
-  "comparison_from": "2026-11-08",
-  "comparison_to": "2026-12-07",
-  "retained_from": "2026-11-09",
+  "comparison_from": "2026-11-09",
+  "comparison_to": "2026-12-08",
+  "retained_from": "2026-11-10",
   "history_days": 30,
   "complete_history_days": 30,
   "incomplete_history_dates": [],
@@ -20,139 +20,259 @@
   "observed_count": 795,
   "leads": [
     {
-      "id": "893677096",
-      "rank": 90,
-      "name": "Plants vs. Zombies™",
-      "developer": "Electronic Arts",
-      "url": "https://apps.apple.com/us/app/id893677096",
-      "first_seen": "2026-12-08",
+      "id": "6793253392",
+      "rank": 59,
+      "name": "Self-Help Federal Mobile",
+      "developer": "Self-Help Federal Credit Union",
+      "url": "https://apps.apple.com/us/app/id6793253392",
+      "first_seen": "2026-12-09",
       "charts": [
         {
-          "category": "Games",
-          "rank": 90
+          "category": "Finance",
+          "rank": 59
         }
       ],
-      "rating_count": 948573
+      "rating_count": 0
     },
     {
-      "id": "6839730611",
-      "rank": 33,
-      "name": "PoIyBuzz: Characters",
-      "developer": "Nazar Hnatyuk",
-      "url": "https://apps.apple.com/us/app/id6839730611",
-      "first_seen": "2026-12-08",
-      "charts": [
-        {
-          "category": "Utilities",
-          "rank": 33
-        }
-      ],
-      "rating_count": 8
-    },
-    {
-      "id": "6765955053",
-      "rank": 95,
-      "name": "SoulPal: AI Social Media",
-      "developer": "Yasin Simsek",
-      "url": "https://apps.apple.com/us/app/id6765955053",
-      "first_seen": "2026-12-08",
-      "charts": [
-        {
-          "category": "Entertainment",
-          "rank": 95
-        }
-      ],
-      "rating_count": 91
-    },
-    {
-      "id": "6822613230",
-      "rank": 85,
-      "name": "Divine Treasure",
-      "developer": "Xinuo Team",
-      "url": "https://apps.apple.com/us/app/id6822613230",
-      "first_seen": "2026-12-08",
-      "charts": [
-        {
-          "category": "Casino",
-          "rank": 85
-        }
-      ],
-      "rating_count": 12
-    },
-    {
-      "id": "6749341906",
-      "rank": 86,
-      "name": "Offsuit: Blackjack 21",
-      "developer": "Offsuit Games, Inc.",
-      "url": "https://apps.apple.com/us/app/id6749341906",
-      "first_seen": "2026-12-08",
-      "charts": [
-        {
-          "category": "Casino",
-          "rank": 86
-        }
-      ],
-      "rating_count": 122
-    },
-    {
-      "id": "1527960097",
-      "rank": 64,
-      "name": "Juice Reel: Sports Bet Tracker",
-      "developer": "Juice Integration, INC.",
-      "url": "https://apps.apple.com/us/app/id1527960097",
-      "first_seen": "2026-12-08",
-      "charts": [
-        {
-          "category": "Sports",
-          "rank": 64
-        }
-      ],
-      "rating_count": 4908
-    },
-    {
-      "id": "409307935",
-      "rank": 93,
-      "name": "Golf GameBook: Scorecard & GPS",
-      "developer": "GameBook Oy",
-      "url": "https://apps.apple.com/us/app/id409307935",
-      "first_seen": "2026-12-08",
-      "charts": [
-        {
-          "category": "Sports",
-          "rank": 93
-        }
-      ],
-      "rating_count": 2332
-    },
-    {
-      "id": "1358191105",
-      "rank": 93,
-      "name": "Photo Print: CVS Quick Prints",
-      "developer": "PlusMinusOne, Inc.",
-      "url": "https://apps.apple.com/us/app/id1358191105",
-      "first_seen": "2026-12-08",
-      "charts": [
-        {
-          "category": "Shopping",
-          "rank": 93
-        }
-      ],
-      "rating_count": 93955
-    },
-    {
-      "id": "1574381867",
+      "id": "734130700",
       "rank": 98,
-      "name": "DTLR ®",
-      "developer": "DTLR HOLDING, INC",
-      "url": "https://apps.apple.com/us/app/id1574381867",
-      "first_seen": "2026-12-08",
+      "name": "GoFundMe: Fundraise and Give",
+      "developer": "GoFundMe Inc.",
+      "url": "https://apps.apple.com/us/app/id734130700",
+      "first_seen": "2026-12-09",
       "charts": [
         {
-          "category": "Shopping",
+          "category": "Finance",
           "rank": 98
         }
       ],
-      "rating_count": 22535
+      "rating_count": 49581
+    },
+    {
+      "id": "6746809137",
+      "rank": 100,
+      "name": "Instacart Shopper Rewards",
+      "developer": "Branch Messenger Inc.",
+      "url": "https://apps.apple.com/us/app/id6746809137",
+      "first_seen": "2026-12-09",
+      "charts": [
+        {
+          "category": "Finance",
+          "rank": 100
+        }
+      ],
+      "rating_count": 788
+    },
+    {
+      "id": "6450834358",
+      "rank": 95,
+      "name": "Sunday City: Life Simulator",
+      "developer": "Kefir",
+      "url": "https://apps.apple.com/us/app/id6450834358",
+      "first_seen": "2026-12-09",
+      "charts": [
+        {
+          "category": "Games",
+          "rank": 95
+        }
+      ],
+      "rating_count": 9235
+    },
+    {
+      "id": "6811146200",
+      "rank": 83,
+      "name": "KoraPlus: Football Scores",
+      "developer": "HALIMA EL GHIFARI",
+      "url": "https://apps.apple.com/us/app/id6811146200",
+      "first_seen": "2026-12-09",
+      "charts": [
+        {
+          "category": "Sports",
+          "rank": 83
+        }
+      ],
+      "rating_count": 131
+    },
+    {
+      "id": "1585841527",
+      "rank": 99,
+      "name": "TOD by beIN",
+      "developer": "TOD for Advertising and Trade",
+      "url": "https://apps.apple.com/us/app/id1585841527",
+      "first_seen": "2026-12-09",
+      "charts": [
+        {
+          "category": "Sports",
+          "rank": 99
+        }
+      ],
+      "rating_count": 3600
+    },
+    {
+      "id": "1450480822",
+      "rank": 71,
+      "name": "iMe: Telegram AI Messenger",
+      "developer": "IME LAB - FZCO",
+      "url": "https://apps.apple.com/us/app/id1450480822",
+      "first_seen": "2026-12-09",
+      "charts": [
+        {
+          "category": "Social Networking",
+          "rank": 71
+        }
+      ],
+      "rating_count": 10107
+    },
+    {
+      "id": "6817998131",
+      "rank": 79,
+      "name": "Mink - The Furry App",
+      "developer": "Minks LLC",
+      "url": "https://apps.apple.com/us/app/id6817998131",
+      "first_seen": "2026-12-09",
+      "charts": [
+        {
+          "category": "Social Networking",
+          "rank": 79
+        }
+      ],
+      "rating_count": 4
+    },
+    {
+      "id": "6761244568",
+      "rank": 82,
+      "name": "Omigo: Character & AI Chat",
+      "developer": "Maidocha",
+      "url": "https://apps.apple.com/us/app/id6761244568",
+      "first_seen": "2026-12-09",
+      "charts": [
+        {
+          "category": "Entertainment",
+          "rank": 82
+        }
+      ],
+      "rating_count": 79
+    },
+    {
+      "id": "6759097893",
+      "rank": 84,
+      "name": "mochii - Emochi alternative",
+      "developer": "Rica Harz",
+      "url": "https://apps.apple.com/us/app/id6759097893",
+      "first_seen": "2026-12-09",
+      "charts": [
+        {
+          "category": "Entertainment",
+          "rank": 84
+        }
+      ],
+      "rating_count": 1261
+    },
+    {
+      "id": "6467520779",
+      "rank": 86,
+      "name": "Sakura - Chat with AI Bots",
+      "developer": "Sakura AI, LLC",
+      "url": "https://apps.apple.com/us/app/id6467520779",
+      "first_seen": "2026-12-09",
+      "charts": [
+        {
+          "category": "Entertainment",
+          "rank": 86
+        }
+      ],
+      "rating_count": 24432
+    },
+    {
+      "id": "6759058430",
+      "rank": 93,
+      "name": "DigitalSoul: AI Character Chat",
+      "developer": "Itmatter Inc.",
+      "url": "https://apps.apple.com/us/app/id6759058430",
+      "first_seen": "2026-12-09",
+      "charts": [
+        {
+          "category": "Entertainment",
+          "rank": 93
+        }
+      ],
+      "rating_count": 481
+    },
+    {
+      "id": "6828757876",
+      "rank": 94,
+      "name": "Enchanted Town Slots : Jackpot",
+      "developer": "MAGNITECH INTEGRATED SYSTEMS SRL",
+      "url": "https://apps.apple.com/us/app/id6828757876",
+      "first_seen": "2026-12-09",
+      "charts": [
+        {
+          "category": "Casino",
+          "rank": 94
+        }
+      ],
+      "rating_count": 6
+    },
+    {
+      "id": "1216135390",
+      "rank": 85,
+      "name": "Second Phone Number - 2Number",
+      "developer": "BPMobile",
+      "url": "https://apps.apple.com/us/app/id1216135390",
+      "first_seen": "2026-12-09",
+      "charts": [
+        {
+          "category": "Utilities",
+          "rank": 85
+        }
+      ],
+      "rating_count": 135846
+    },
+    {
+      "id": "6756433205",
+      "rank": 92,
+      "name": "Honorlock",
+      "developer": "Honorlock",
+      "url": "https://apps.apple.com/us/app/id6756433205",
+      "first_seen": "2026-12-09",
+      "charts": [
+        {
+          "category": "Utilities",
+          "rank": 92
+        }
+      ],
+      "rating_count": 524
+    },
+    {
+      "id": "1514154600",
+      "rank": 93,
+      "name": "Rylo: Live Call Captioning",
+      "developer": "Rylo",
+      "url": "https://apps.apple.com/us/app/id1514154600",
+      "first_seen": "2026-12-09",
+      "charts": [
+        {
+          "category": "Utilities",
+          "rank": 93
+        }
+      ],
+      "rating_count": 5340
+    },
+    {
+      "id": "6473001076",
+      "rank": 100,
+      "name": "GOFO DRIVER",
+      "developer": "GOFO INC.",
+      "url": "https://apps.apple.com/us/app/id6473001076",
+      "first_seen": "2026-12-09",
+      "charts": [
+        {
+          "category": "Utilities",
+          "rank": 100
+        }
+      ],
+      "rating_count": 248
     }
   ],
   "errors": {},
@@ -190,5 +310,5 @@
       "current_available": true
     }
   },
-  "ratings_checked_at": "2026-12-08T09:17:18.679680+01:00"
+  "ratings_checked_at": "2026-12-09T09:17:23.160458+01:00"
 }
