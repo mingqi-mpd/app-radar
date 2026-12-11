@@ -1,0 +1,209 @@
+{
+  "date": "2026-12-11",
+  "timezone": "Europe/Rome",
+  "country": "US",
+  "device": "iPhone",
+  "chart": "Top Free",
+  "rule": "rolling-30-day-absence",
+  "window_days": 30,
+  "started_on": "2026-09-28",
+  "baseline_date": "2026-09-28",
+  "comparison_from": "2026-11-11",
+  "comparison_to": "2026-12-10",
+  "retained_from": "2026-11-12",
+  "history_days": 30,
+  "complete_history_days": 30,
+  "incomplete_history_dates": [],
+  "unrecorded_history_days": 0,
+  "complete": true,
+  "is_baseline": false,
+  "observed_count": 793,
+  "leads": [
+    {
+      "id": "6840278270",
+      "rank": 91,
+      "name": "Marigold 777",
+      "developer": "Minesweeper",
+      "url": "https://apps.apple.com/us/app/id6840278270",
+      "first_seen": "2026-12-11",
+      "charts": [
+        {
+          "category": "Casino",
+          "rank": 91
+        }
+      ],
+      "rating_count": 1
+    },
+    {
+      "id": "1325232713",
+      "rank": 90,
+      "name": "Hibbett - Sneakers & Clothing",
+      "developer": "Hibbett Sports",
+      "url": "https://apps.apple.com/us/app/id1325232713",
+      "first_seen": "2026-12-11",
+      "charts": [
+        {
+          "category": "Shopping",
+          "rank": 90
+        }
+      ],
+      "rating_count": 100581
+    },
+    {
+      "id": "1202704136",
+      "rank": 94,
+      "name": "Print Photos: Easy Photo Print",
+      "developer": "PlusMinusOne, Inc.",
+      "url": "https://apps.apple.com/us/app/id1202704136",
+      "first_seen": "2026-12-11",
+      "charts": [
+        {
+          "category": "Shopping",
+          "rank": 94
+        }
+      ],
+      "rating_count": 118036
+    },
+    {
+      "id": "1455882235",
+      "rank": 17,
+      "name": "LHSAA Live",
+      "developer": "Louisiana High School Athletic Association",
+      "url": "https://apps.apple.com/us/app/id1455882235",
+      "first_seen": "2026-12-11",
+      "charts": [
+        {
+          "category": "Sports",
+          "rank": 17
+        }
+      ],
+      "rating_count": 43
+    },
+    {
+      "id": "550269821",
+      "rank": 83,
+      "name": "New England Patriots",
+      "developer": "New England Patriots",
+      "url": "https://apps.apple.com/us/app/id550269821",
+      "first_seen": "2026-12-11",
+      "charts": [
+        {
+          "category": "Sports",
+          "rank": 83
+        }
+      ],
+      "rating_count": 586
+    },
+    {
+      "id": "6759834335",
+      "rank": 89,
+      "name": "Powchasers",
+      "developer": "MMOD, Inc",
+      "url": "https://apps.apple.com/us/app/id6759834335",
+      "first_seen": "2026-12-11",
+      "charts": [
+        {
+          "category": "Sports",
+          "rank": 89
+        }
+      ],
+      "rating_count": 4
+    },
+    {
+      "id": "6801714627",
+      "rank": 78,
+      "name": "Speaker Care & Water Eject",
+      "developer": "Son Le Hong",
+      "url": "https://apps.apple.com/us/app/id6801714627",
+      "first_seen": "2026-12-11",
+      "charts": [
+        {
+          "category": "Utilities",
+          "rank": 78
+        }
+      ],
+      "rating_count": 1
+    },
+    {
+      "id": "1441195209",
+      "rank": 82,
+      "name": "WireGuard",
+      "developer": "WireGuard Development Team",
+      "url": "https://apps.apple.com/us/app/id1441195209",
+      "first_seen": "2026-12-11",
+      "charts": [
+        {
+          "category": "Utilities",
+          "rank": 82
+        }
+      ],
+      "rating_count": 1056
+    },
+    {
+      "id": "921827126",
+      "rank": 99,
+      "name": "Case Tracker for USCIS & NVC",
+      "developer": "ImmiVision, LLC",
+      "url": "https://apps.apple.com/us/app/id921827126",
+      "first_seen": "2026-12-11",
+      "charts": [
+        {
+          "category": "Utilities",
+          "rank": 99
+        }
+      ],
+      "rating_count": 326284
+    },
+    {
+      "id": "6738833494",
+      "rank": 86,
+      "name": "MiniDrama: Stream Short Dramas",
+      "developer": "CHANGDU TECHNOLOGY (USA) CO.,LTD.",
+      "url": "https://apps.apple.com/us/app/id6738833494",
+      "first_seen": "2026-12-11",
+      "charts": [
+        {
+          "category": "Entertainment",
+          "rank": 86
+        }
+      ],
+      "rating_count": 1322
+    }
+  ],
+  "errors": {},
+  "coverage": {
+    "Games": {
+      "ready": true,
+      "current_available": true
+    },
+    "Finance": {
+      "ready": true,
+      "current_available": true
+    },
+    "Shopping": {
+      "ready": true,
+      "current_available": true
+    },
+    "Casino": {
+      "ready": true,
+      "current_available": true
+    },
+    "Sports": {
+      "ready": true,
+      "current_available": true
+    },
+    "Social Networking": {
+      "ready": true,
+      "current_available": true
+    },
+    "Utilities": {
+      "ready": true,
+      "current_available": true
+    },
+    "Entertainment": {
+      "ready": true,
+      "current_available": true
+    }
+  },
+  "ratings_checked_at": "2026-12-11T09:17:17.836129+01:00"
+}
