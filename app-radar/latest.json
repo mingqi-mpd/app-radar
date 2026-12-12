@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "timezone": "Europe/Rome",
   "country": "US",
   "device": "iPhone",
@@ -8,166 +8,226 @@
   "window_days": 30,
   "started_on": "2026-09-28",
   "baseline_date": "2026-09-28",
-  "comparison_from": "2026-11-11",
-  "comparison_to": "2026-12-10",
-  "retained_from": "2026-11-12",
+  "comparison_from": "2026-11-12",
+  "comparison_to": "2026-12-11",
+  "retained_from": "2026-11-13",
   "history_days": 30,
   "complete_history_days": 30,
   "incomplete_history_dates": [],
   "unrecorded_history_days": 0,
   "complete": true,
   "is_baseline": false,
-  "observed_count": 793,
+  "observed_count": 792,
   "leads": [
     {
-      "id": "6840278270",
-      "rank": 91,
-      "name": "Marigold 777",
-      "developer": "Minesweeper",
-      "url": "https://apps.apple.com/us/app/id6840278270",
-      "first_seen": "2026-12-11",
+      "id": "1562200496",
+      "rank": 100,
+      "name": "Freedom Mortgage",
+      "developer": "Freedom Mortgage",
+      "url": "https://apps.apple.com/us/app/id1562200496",
+      "first_seen": "2026-12-12",
+      "charts": [
+        {
+          "category": "Finance",
+          "rank": 100
+        }
+      ],
+      "rating_count": 111332
+    },
+    {
+      "id": "911130812",
+      "rank": 84,
+      "name": "Nike SNKRS: Sneakers & Apparel",
+      "developer": "Nike, Inc",
+      "url": "https://apps.apple.com/us/app/id911130812",
+      "first_seen": "2026-12-12",
+      "charts": [
+        {
+          "category": "Shopping",
+          "rank": 84
+        }
+      ],
+      "rating_count": 1420204
+    },
+    {
+      "id": "6810180817",
+      "rank": 98,
+      "name": "Wild Fortune",
+      "developer": "Cloudmill Studios",
+      "url": "https://apps.apple.com/us/app/id6810180817",
+      "first_seen": "2026-12-12",
       "charts": [
         {
           "category": "Casino",
-          "rank": 91
+          "rank": 98
         }
       ],
-      "rating_count": 1
+      "rating_count": 3332
     },
     {
-      "id": "1325232713",
-      "rank": 90,
-      "name": "Hibbett - Sneakers & Clothing",
-      "developer": "Hibbett Sports",
-      "url": "https://apps.apple.com/us/app/id1325232713",
-      "first_seen": "2026-12-11",
+      "id": "6820070749",
+      "rank": 58,
+      "name": "GTL: Getting Out Communication",
+      "developer": "Katharina Weber",
+      "url": "https://apps.apple.com/us/app/id6820070749",
+      "first_seen": "2026-12-12",
       "charts": [
         {
-          "category": "Shopping",
-          "rank": 90
+          "category": "Social Networking",
+          "rank": 58
         }
       ],
-      "rating_count": 100581
+      "rating_count": 33
     },
     {
-      "id": "1202704136",
-      "rank": 94,
-      "name": "Print Photos: Easy Photo Print",
-      "developer": "PlusMinusOne, Inc.",
-      "url": "https://apps.apple.com/us/app/id1202704136",
-      "first_seen": "2026-12-11",
-      "charts": [
-        {
-          "category": "Shopping",
-          "rank": 94
-        }
-      ],
-      "rating_count": 118036
-    },
-    {
-      "id": "1455882235",
-      "rank": 17,
-      "name": "LHSAA Live",
-      "developer": "Louisiana High School Athletic Association",
-      "url": "https://apps.apple.com/us/app/id1455882235",
-      "first_seen": "2026-12-11",
+      "id": "1451882736",
+      "rank": 70,
+      "name": "RUNFARUSA",
+      "developer": "Dilltree Inc",
+      "url": "https://apps.apple.com/us/app/id1451882736",
+      "first_seen": "2026-12-12",
       "charts": [
         {
           "category": "Sports",
-          "rank": 17
+          "rank": 70
         }
       ],
-      "rating_count": 43
+      "rating_count": 545
     },
     {
-      "id": "550269821",
-      "rank": 83,
-      "name": "New England Patriots",
-      "developer": "New England Patriots",
-      "url": "https://apps.apple.com/us/app/id550269821",
-      "first_seen": "2026-12-11",
-      "charts": [
-        {
-          "category": "Sports",
-          "rank": 83
-        }
-      ],
-      "rating_count": 586
-    },
-    {
-      "id": "6759834335",
-      "rank": 89,
-      "name": "Powchasers",
-      "developer": "MMOD, Inc",
-      "url": "https://apps.apple.com/us/app/id6759834335",
-      "first_seen": "2026-12-11",
-      "charts": [
-        {
-          "category": "Sports",
-          "rank": 89
-        }
-      ],
-      "rating_count": 4
-    },
-    {
-      "id": "6801714627",
-      "rank": 78,
-      "name": "Speaker Care & Water Eject",
-      "developer": "Son Le Hong",
-      "url": "https://apps.apple.com/us/app/id6801714627",
-      "first_seen": "2026-12-11",
-      "charts": [
-        {
-          "category": "Utilities",
-          "rank": 78
-        }
-      ],
-      "rating_count": 1
-    },
-    {
-      "id": "1441195209",
+      "id": "6451190245",
       "rank": 82,
-      "name": "WireGuard",
-      "developer": "WireGuard Development Team",
-      "url": "https://apps.apple.com/us/app/id1441195209",
-      "first_seen": "2026-12-11",
+      "name": "Splash Sports: Survivor & DFS",
+      "developer": "BetterPool, LLC (dba Splash)",
+      "url": "https://apps.apple.com/us/app/id6451190245",
+      "first_seen": "2026-12-12",
       "charts": [
         {
-          "category": "Utilities",
+          "category": "Sports",
           "rank": 82
         }
       ],
-      "rating_count": 1056
+      "rating_count": 44006
     },
     {
-      "id": "921827126",
-      "rank": 99,
-      "name": "Case Tracker for USCIS & NVC",
-      "developer": "ImmiVision, LLC",
-      "url": "https://apps.apple.com/us/app/id921827126",
-      "first_seen": "2026-12-11",
+      "id": "6758292278",
+      "rank": 90,
+      "name": "Silver Palace",
+      "developer": "ELEMENTA GAMES PTE. LTD.",
+      "url": "https://apps.apple.com/us/app/id6758292278",
+      "first_seen": "2026-12-12",
       "charts": [
         {
-          "category": "Utilities",
-          "rank": 99
+          "category": "Games",
+          "rank": 90
         }
       ],
-      "rating_count": 326284
+      "rating_count": 303
     },
     {
-      "id": "6738833494",
-      "rank": 86,
-      "name": "MiniDrama: Stream Short Dramas",
-      "developer": "CHANGDU TECHNOLOGY (USA) CO.,LTD.",
-      "url": "https://apps.apple.com/us/app/id6738833494",
-      "first_seen": "2026-12-11",
+      "id": "6813771955",
+      "rank": 100,
+      "name": "Word Eden: Relaxing Puzzles",
+      "developer": "GlimmerJoy Limited",
+      "url": "https://apps.apple.com/us/app/id6813771955",
+      "first_seen": "2026-12-12",
+      "charts": [
+        {
+          "category": "Games",
+          "rank": 100
+        }
+      ],
+      "rating_count": 2019
+    },
+    {
+      "id": "6751108799",
+      "rank": 94,
+      "name": "Mirrify - Screen Mirroring",
+      "developer": "Kaushik Mayani",
+      "url": "https://apps.apple.com/us/app/id6751108799",
+      "first_seen": "2026-12-12",
       "charts": [
         {
           "category": "Entertainment",
-          "rank": 86
+          "rank": 94
         }
       ],
-      "rating_count": 1322
+      "rating_count": 27
+    },
+    {
+      "id": "843423849",
+      "rank": 98,
+      "name": "Tixr - Event Tickets",
+      "developer": "Tixr, Inc.",
+      "url": "https://apps.apple.com/us/app/id843423849",
+      "first_seen": "2026-12-12",
+      "charts": [
+        {
+          "category": "Entertainment",
+          "rank": 98
+        }
+      ],
+      "rating_count": 14889
+    },
+    {
+      "id": "6816602142",
+      "rank": 46,
+      "name": "Hourline: World Clock Widgets",
+      "developer": "成琦 李",
+      "url": "https://apps.apple.com/us/app/id6816602142",
+      "first_seen": "2026-12-12",
+      "charts": [
+        {
+          "category": "Utilities",
+          "rank": 46
+        }
+      ],
+      "rating_count": 77
+    },
+    {
+      "id": "6741686691",
+      "rank": 88,
+      "name": "Tin Can - Companion App",
+      "developer": "Tin Can",
+      "url": "https://apps.apple.com/us/app/id6741686691",
+      "first_seen": "2026-12-12",
+      "charts": [
+        {
+          "category": "Utilities",
+          "rank": 88
+        }
+      ],
+      "rating_count": 330
+    },
+    {
+      "id": "6773911925",
+      "rank": 92,
+      "name": "CarConnect Digital Car Key",
+      "developer": "LOOP MOBILE FZCO",
+      "url": "https://apps.apple.com/us/app/id6773911925",
+      "first_seen": "2026-12-12",
+      "charts": [
+        {
+          "category": "Utilities",
+          "rank": 92
+        }
+      ],
+      "rating_count": 2757
+    },
+    {
+      "id": "6839504034",
+      "rank": 97,
+      "name": "MBoard - Burmese Keyboard",
+      "developer": "Ei Maung",
+      "url": "https://apps.apple.com/us/app/id6839504034",
+      "first_seen": "2026-12-12",
+      "charts": [
+        {
+          "category": "Utilities",
+          "rank": 97
+        }
+      ],
+      "rating_count": 42
     }
   ],
   "errors": {},
@@ -205,5 +265,5 @@
       "current_available": true
     }
   },
-  "ratings_checked_at": "2026-12-11T09:17:17.836129+01:00"
+  "ratings_checked_at": "2026-12-12T09:17:15.828440+01:00"
 }

@@ -1,0 +1,269 @@
+{
+  "date": "2026-12-12",
+  "timezone": "Europe/Rome",
+  "country": "US",
+  "device": "iPhone",
+  "chart": "Top Free",
+  "rule": "rolling-30-day-absence",
+  "window_days": 30,
+  "started_on": "2026-09-28",
+  "baseline_date": "2026-09-28",
+  "comparison_from": "2026-11-12",
+  "comparison_to": "2026-12-11",
+  "retained_from": "2026-11-13",
+  "history_days": 30,
+  "complete_history_days": 30,
+  "incomplete_history_dates": [],
+  "unrecorded_history_days": 0,
+  "complete": true,
+  "is_baseline": false,
+  "observed_count": 792,
+  "leads": [
+    {
+      "id": "1562200496",
+      "rank": 100,
+      "name": "Freedom Mortgage",
+      "developer": "Freedom Mortgage",
+      "url": "https://apps.apple.com/us/app/id1562200496",
+      "first_seen": "2026-12-12",
+      "charts": [
+        {
+          "category": "Finance",
+          "rank": 100
+        }
+      ],
+      "rating_count": 111332
+    },
+    {
+      "id": "911130812",
+      "rank": 84,
+      "name": "Nike SNKRS: Sneakers & Apparel",
+      "developer": "Nike, Inc",
+      "url": "https://apps.apple.com/us/app/id911130812",
+      "first_seen": "2026-12-12",
+      "charts": [
+        {
+          "category": "Shopping",
+          "rank": 84
+        }
+      ],
+      "rating_count": 1420204
+    },
+    {
+      "id": "6810180817",
+      "rank": 98,
+      "name": "Wild Fortune",
+      "developer": "Cloudmill Studios",
+      "url": "https://apps.apple.com/us/app/id6810180817",
+      "first_seen": "2026-12-12",
+      "charts": [
+        {
+          "category": "Casino",
+          "rank": 98
+        }
+      ],
+      "rating_count": 3332
+    },
+    {
+      "id": "6820070749",
+      "rank": 58,
+      "name": "GTL: Getting Out Communication",
+      "developer": "Katharina Weber",
+      "url": "https://apps.apple.com/us/app/id6820070749",
+      "first_seen": "2026-12-12",
+      "charts": [
+        {
+          "category": "Social Networking",
+          "rank": 58
+        }
+      ],
+      "rating_count": 33
+    },
+    {
+      "id": "1451882736",
+      "rank": 70,
+      "name": "RUNFARUSA",
+      "developer": "Dilltree Inc",
+      "url": "https://apps.apple.com/us/app/id1451882736",
+      "first_seen": "2026-12-12",
+      "charts": [
+        {
+          "category": "Sports",
+          "rank": 70
+        }
+      ],
+      "rating_count": 545
+    },
+    {
+      "id": "6451190245",
+      "rank": 82,
+      "name": "Splash Sports: Survivor & DFS",
+      "developer": "BetterPool, LLC (dba Splash)",
+      "url": "https://apps.apple.com/us/app/id6451190245",
+      "first_seen": "2026-12-12",
+      "charts": [
+        {
+          "category": "Sports",
+          "rank": 82
+        }
+      ],
+      "rating_count": 44006
+    },
+    {
+      "id": "6758292278",
+      "rank": 90,
+      "name": "Silver Palace",
+      "developer": "ELEMENTA GAMES PTE. LTD.",
+      "url": "https://apps.apple.com/us/app/id6758292278",
+      "first_seen": "2026-12-12",
+      "charts": [
+        {
+          "category": "Games",
+          "rank": 90
+        }
+      ],
+      "rating_count": 303
+    },
+    {
+      "id": "6813771955",
+      "rank": 100,
+      "name": "Word Eden: Relaxing Puzzles",
+      "developer": "GlimmerJoy Limited",
+      "url": "https://apps.apple.com/us/app/id6813771955",
+      "first_seen": "2026-12-12",
+      "charts": [
+        {
+          "category": "Games",
+          "rank": 100
+        }
+      ],
+      "rating_count": 2019
+    },
+    {
+      "id": "6751108799",
+      "rank": 94,
+      "name": "Mirrify - Screen Mirroring",
+      "developer": "Kaushik Mayani",
+      "url": "https://apps.apple.com/us/app/id6751108799",
+      "first_seen": "2026-12-12",
+      "charts": [
+        {
+          "category": "Entertainment",
+          "rank": 94
+        }
+      ],
+      "rating_count": 27
+    },
+    {
+      "id": "843423849",
+      "rank": 98,
+      "name": "Tixr - Event Tickets",
+      "developer": "Tixr, Inc.",
+      "url": "https://apps.apple.com/us/app/id843423849",
+      "first_seen": "2026-12-12",
+      "charts": [
+        {
+          "category": "Entertainment",
+          "rank": 98
+        }
+      ],
+      "rating_count": 14889
+    },
+    {
+      "id": "6816602142",
+      "rank": 46,
+      "name": "Hourline: World Clock Widgets",
+      "developer": "成琦 李",
+      "url": "https://apps.apple.com/us/app/id6816602142",
+      "first_seen": "2026-12-12",
+      "charts": [
+        {
+          "category": "Utilities",
+          "rank": 46
+        }
+      ],
+      "rating_count": 77
+    },
+    {
+      "id": "6741686691",
+      "rank": 88,
+      "name": "Tin Can - Companion App",
+      "developer": "Tin Can",
+      "url": "https://apps.apple.com/us/app/id6741686691",
+      "first_seen": "2026-12-12",
+      "charts": [
+        {
+          "category": "Utilities",
+          "rank": 88
+        }
+      ],
+      "rating_count": 330
+    },
+    {
+      "id": "6773911925",
+      "rank": 92,
+      "name": "CarConnect Digital Car Key",
+      "developer": "LOOP MOBILE FZCO",
+      "url": "https://apps.apple.com/us/app/id6773911925",
+      "first_seen": "2026-12-12",
+      "charts": [
+        {
+          "category": "Utilities",
+          "rank": 92
+        }
+      ],
+      "rating_count": 2757
+    },
+    {
+      "id": "6839504034",
+      "rank": 97,
+      "name": "MBoard - Burmese Keyboard",
+      "developer": "Ei Maung",
+      "url": "https://apps.apple.com/us/app/id6839504034",
+      "first_seen": "2026-12-12",
+      "charts": [
+        {
+          "category": "Utilities",
+          "rank": 97
+        }
+      ],
+      "rating_count": 42
+    }
+  ],
+  "errors": {},
+  "coverage": {
+    "Games": {
+      "ready": true,
+      "current_available": true
+    },
+    "Finance": {
+      "ready": true,
+      "current_available": true
+    },
+    "Shopping": {
+      "ready": true,
+      "current_available": true
+    },
+    "Casino": {
+      "ready": true,
+      "current_available": true
+    },
+    "Sports": {
+      "ready": true,
+      "current_available": true
+    },
+    "Social Networking": {
+      "ready": true,
+      "current_available": true
+    },
+    "Utilities": {
+      "ready": true,
+      "current_available": true
+    },
+    "Entertainment": {
+      "ready": true,
+      "current_available": true
+    }
+  },
+  "ratings_checked_at": "2026-12-12T09:17:15.828440+01:00"
+}
