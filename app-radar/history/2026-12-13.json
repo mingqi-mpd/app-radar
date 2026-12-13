@@ -1,0 +1,224 @@
+{
+  "date": "2026-12-13",
+  "timezone": "Europe/Rome",
+  "country": "US",
+  "device": "iPhone",
+  "chart": "Top Free",
+  "rule": "rolling-30-day-absence",
+  "window_days": 30,
+  "started_on": "2026-09-28",
+  "baseline_date": "2026-09-28",
+  "comparison_from": "2026-11-13",
+  "comparison_to": "2026-12-12",
+  "retained_from": "2026-11-14",
+  "history_days": 30,
+  "complete_history_days": 30,
+  "incomplete_history_dates": [],
+  "unrecorded_history_days": 0,
+  "complete": true,
+  "is_baseline": false,
+  "observed_count": 796,
+  "leads": [
+    {
+      "id": "1593417965",
+      "rank": 97,
+      "name": "OneBlinc Cash Advance",
+      "developer": "Oneblinc",
+      "url": "https://apps.apple.com/us/app/id1593417965",
+      "first_seen": "2026-12-13",
+      "charts": [
+        {
+          "category": "Finance",
+          "rank": 97
+        }
+      ],
+      "rating_count": 16862
+    },
+    {
+      "id": "6532601126",
+      "rank": 84,
+      "name": "That’s My Seat – Logic Puzzle",
+      "developer": "ROOFTOP GAMES OYUN TEKNOLOJILERI ANONIM SIRKETI",
+      "url": "https://apps.apple.com/us/app/id6532601126",
+      "first_seen": "2026-12-13",
+      "charts": [
+        {
+          "category": "Games",
+          "rank": 84
+        }
+      ],
+      "rating_count": 81067
+    },
+    {
+      "id": "6775941016",
+      "rank": 96,
+      "name": "Tiny Ride",
+      "developer": "Crazy Labs",
+      "url": "https://apps.apple.com/us/app/id6775941016",
+      "first_seen": "2026-12-13",
+      "charts": [
+        {
+          "category": "Games",
+          "rank": 96
+        }
+      ],
+      "rating_count": 4544
+    },
+    {
+      "id": "1660909604",
+      "rank": 69,
+      "name": "Dion",
+      "developer": "Inverzio",
+      "url": "https://apps.apple.com/us/app/id1660909604",
+      "first_seen": "2026-12-13",
+      "charts": [
+        {
+          "category": "Social Networking",
+          "rank": 69
+        }
+      ],
+      "rating_count": 886
+    },
+    {
+      "id": "1457761131",
+      "rank": 28,
+      "name": "Sportstats Tracker",
+      "developer": "Dilltree Inc",
+      "url": "https://apps.apple.com/us/app/id1457761131",
+      "first_seen": "2026-12-13",
+      "charts": [
+        {
+          "category": "Sports",
+          "rank": 28
+        }
+      ],
+      "rating_count": 188
+    },
+    {
+      "id": "6751053891",
+      "rank": 82,
+      "name": "NYCRUNS Events",
+      "developer": "Dilltree Inc",
+      "url": "https://apps.apple.com/us/app/id6751053891",
+      "first_seen": "2026-12-13",
+      "charts": [
+        {
+          "category": "Sports",
+          "rank": 82
+        }
+      ],
+      "rating_count": 56
+    },
+    {
+      "id": "508217833",
+      "rank": 91,
+      "name": "MiLB",
+      "developer": "MLB",
+      "url": "https://apps.apple.com/us/app/id508217833",
+      "first_seen": "2026-12-13",
+      "charts": [
+        {
+          "category": "Sports",
+          "rank": 91
+        }
+      ],
+      "rating_count": 40657
+    },
+    {
+      "id": "6757358549",
+      "rank": 99,
+      "name": "Sports Card Scanner: SPcard",
+      "developer": "Core AI",
+      "url": "https://apps.apple.com/us/app/id6757358549",
+      "first_seen": "2026-12-13",
+      "charts": [
+        {
+          "category": "Sports",
+          "rank": 99
+        }
+      ],
+      "rating_count": 1019
+    },
+    {
+      "id": "1336223555",
+      "rank": 100,
+      "name": "Toptracer Range",
+      "developer": "Topgolf Sweden AB",
+      "url": "https://apps.apple.com/us/app/id1336223555",
+      "first_seen": "2026-12-13",
+      "charts": [
+        {
+          "category": "Sports",
+          "rank": 100
+        }
+      ],
+      "rating_count": 12897
+    },
+    {
+      "id": "1629410476",
+      "rank": 72,
+      "name": "Flash Doc Scanner - PDF Maker",
+      "developer": "JOYWE NETWORK TECH LIMITED",
+      "url": "https://apps.apple.com/us/app/id1629410476",
+      "first_seen": "2026-12-13",
+      "charts": [
+        {
+          "category": "Utilities",
+          "rank": 72
+        }
+      ],
+      "rating_count": 12
+    },
+    {
+      "id": "1583952894",
+      "rank": 89,
+      "name": "Fahlo Animal Tracker",
+      "developer": "Fahlo",
+      "url": "https://apps.apple.com/us/app/id1583952894",
+      "first_seen": "2026-12-13",
+      "charts": [
+        {
+          "category": "Entertainment",
+          "rank": 89
+        }
+      ],
+      "rating_count": 396807
+    }
+  ],
+  "errors": {},
+  "coverage": {
+    "Games": {
+      "ready": true,
+      "current_available": true
+    },
+    "Finance": {
+      "ready": true,
+      "current_available": true
+    },
+    "Shopping": {
+      "ready": true,
+      "current_available": true
+    },
+    "Casino": {
+      "ready": true,
+      "current_available": true
+    },
+    "Sports": {
+      "ready": true,
+      "current_available": true
+    },
+    "Social Networking": {
+      "ready": true,
+      "current_available": true
+    },
+    "Utilities": {
+      "ready": true,
+      "current_available": true
+    },
+    "Entertainment": {
+      "ready": true,
+      "current_available": true
+    }
+  },
+  "ratings_checked_at": "2026-12-13T09:17:16.065725+01:00"
+}
