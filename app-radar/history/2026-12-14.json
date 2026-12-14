@@ -1,0 +1,284 @@
+{
+  "date": "2026-12-14",
+  "timezone": "Europe/Rome",
+  "country": "US",
+  "device": "iPhone",
+  "chart": "Top Free",
+  "rule": "rolling-30-day-absence",
+  "window_days": 30,
+  "started_on": "2026-09-28",
+  "baseline_date": "2026-09-28",
+  "comparison_from": "2026-11-14",
+  "comparison_to": "2026-12-13",
+  "retained_from": "2026-11-15",
+  "history_days": 30,
+  "complete_history_days": 30,
+  "incomplete_history_dates": [],
+  "unrecorded_history_days": 0,
+  "complete": true,
+  "is_baseline": false,
+  "observed_count": 797,
+  "leads": [
+    {
+      "id": "6762116641",
+      "rank": 38,
+      "name": "SoPure Mahjong: Tile Match",
+      "developer": "SOHI PTE. LTD.",
+      "url": "https://apps.apple.com/us/app/id6762116641",
+      "first_seen": "2026-12-14",
+      "charts": [
+        {
+          "category": "Games",
+          "rank": 38
+        }
+      ],
+      "rating_count": 2052
+    },
+    {
+      "id": "1407852246",
+      "rank": 92,
+      "name": "Happy Color® – Color by Number",
+      "developer": "X-Flow",
+      "url": "https://apps.apple.com/us/app/id1407852246",
+      "first_seen": "2026-12-14",
+      "charts": [
+        {
+          "category": "Games",
+          "rank": 92
+        }
+      ],
+      "rating_count": 3465487
+    },
+    {
+      "id": "6741567125",
+      "rank": 96,
+      "name": "Clash of Critters",
+      "developer": "Farlight Games",
+      "url": "https://apps.apple.com/us/app/id6741567125",
+      "first_seen": "2026-12-14",
+      "charts": [
+        {
+          "category": "Games",
+          "rank": 96
+        }
+      ],
+      "rating_count": 59757
+    },
+    {
+      "id": "6791946629",
+      "rank": 98,
+      "name": "Nut Stack: Sort Puzzle",
+      "developer": "Nova Games Technology Limited",
+      "url": "https://apps.apple.com/us/app/id6791946629",
+      "first_seen": "2026-12-14",
+      "charts": [
+        {
+          "category": "Games",
+          "rank": 98
+        }
+      ],
+      "rating_count": 9805
+    },
+    {
+      "id": "409829925",
+      "rank": 60,
+      "name": "Green Bay Packers",
+      "developer": "Green Bay Packers",
+      "url": "https://apps.apple.com/us/app/id409829925",
+      "first_seen": "2026-12-14",
+      "charts": [
+        {
+          "category": "Sports",
+          "rank": 60
+        }
+      ],
+      "rating_count": 145615
+    },
+    {
+      "id": "563617073",
+      "rank": 84,
+      "name": "Miami Dolphins",
+      "developer": "Miami Dolphins, LTD.",
+      "url": "https://apps.apple.com/us/app/id563617073",
+      "first_seen": "2026-12-14",
+      "charts": [
+        {
+          "category": "Sports",
+          "rank": 84
+        }
+      ],
+      "rating_count": 1677
+    },
+    {
+      "id": "1183891423",
+      "rank": 95,
+      "name": "Aspen Snowmass App",
+      "developer": "Aspen Skiing Company",
+      "url": "https://apps.apple.com/us/app/id1183891423",
+      "first_seen": "2026-12-14",
+      "charts": [
+        {
+          "category": "Sports",
+          "rank": 95
+        }
+      ],
+      "rating_count": 12415
+    },
+    {
+      "id": "6824329262",
+      "rank": 96,
+      "name": "Hops: Jump Higher",
+      "developer": "Michael Ovcharenko",
+      "url": "https://apps.apple.com/us/app/id6824329262",
+      "first_seen": "2026-12-14",
+      "charts": [
+        {
+          "category": "Sports",
+          "rank": 96
+        }
+      ],
+      "rating_count": 24
+    },
+    {
+      "id": "6817294102",
+      "rank": 81,
+      "name": "FetLife",
+      "developer": "BitLove Inc.",
+      "url": "https://apps.apple.com/us/app/id6817294102",
+      "first_seen": "2026-12-14",
+      "charts": [
+        {
+          "category": "Social Networking",
+          "rank": 81
+        }
+      ],
+      "rating_count": 4
+    },
+    {
+      "id": "6471879502",
+      "rank": 82,
+      "name": "Swiftgram: Telegram mod client",
+      "developer": "Akentech Ltd",
+      "url": "https://apps.apple.com/us/app/id6471879502",
+      "first_seen": "2026-12-14",
+      "charts": [
+        {
+          "category": "Social Networking",
+          "rank": 82
+        }
+      ],
+      "rating_count": 705
+    },
+    {
+      "id": "6836433658",
+      "rank": 1,
+      "name": "Teens",
+      "developer": "IVY APPS",
+      "url": "https://apps.apple.com/us/app/id6836433658",
+      "first_seen": "2026-12-14",
+      "charts": [
+        {
+          "category": "Entertainment",
+          "rank": 1
+        }
+      ],
+      "rating_count": 0
+    },
+    {
+      "id": "6835472224",
+      "rank": 88,
+      "name": "Ome TV: Teman Nonton",
+      "developer": "Kirani Wulandari",
+      "url": "https://apps.apple.com/us/app/id6835472224",
+      "first_seen": "2026-12-14",
+      "charts": [
+        {
+          "category": "Entertainment",
+          "rank": 88
+        }
+      ],
+      "rating_count": 1
+    },
+    {
+      "id": "6801006288",
+      "rank": 96,
+      "name": "CoinDrama",
+      "developer": "YS Culture Limited",
+      "url": "https://apps.apple.com/us/app/id6801006288",
+      "first_seen": "2026-12-14",
+      "charts": [
+        {
+          "category": "Entertainment",
+          "rank": 96
+        }
+      ],
+      "rating_count": 5687
+    },
+    {
+      "id": "1619030760",
+      "rank": 98,
+      "name": "zeta - AI Story Chat",
+      "developer": "Scatter Lab, Inc.",
+      "url": "https://apps.apple.com/us/app/id1619030760",
+      "first_seen": "2026-12-14",
+      "charts": [
+        {
+          "category": "Entertainment",
+          "rank": 98
+        }
+      ],
+      "rating_count": 53320
+    },
+    {
+      "id": "1016814119",
+      "rank": 73,
+      "name": "Phone Guardian Safe Mobile VPN",
+      "developer": "Distimo",
+      "url": "https://apps.apple.com/us/app/id1016814119",
+      "first_seen": "2026-12-14",
+      "charts": [
+        {
+          "category": "Utilities",
+          "rank": 73
+        }
+      ],
+      "rating_count": 41940
+    }
+  ],
+  "errors": {},
+  "coverage": {
+    "Games": {
+      "ready": true,
+      "current_available": true
+    },
+    "Finance": {
+      "ready": true,
+      "current_available": true
+    },
+    "Shopping": {
+      "ready": true,
+      "current_available": true
+    },
+    "Casino": {
+      "ready": true,
+      "current_available": true
+    },
+    "Sports": {
+      "ready": true,
+      "current_available": true
+    },
+    "Social Networking": {
+      "ready": true,
+      "current_available": true
+    },
+    "Utilities": {
+      "ready": true,
+      "current_available": true
+    },
+    "Entertainment": {
+      "ready": true,
+      "current_available": true
+    }
+  },
+  "ratings_checked_at": "2026-12-14T09:17:18.784606+01:00"
+}
