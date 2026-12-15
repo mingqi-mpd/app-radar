@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "timezone": "Europe/Rome",
   "country": "US",
   "device": "iPhone",
@@ -8,241 +8,181 @@
   "window_days": 30,
   "started_on": "2026-09-28",
   "baseline_date": "2026-09-28",
-  "comparison_from": "2026-11-14",
-  "comparison_to": "2026-12-13",
-  "retained_from": "2026-11-15",
+  "comparison_from": "2026-11-15",
+  "comparison_to": "2026-12-14",
+  "retained_from": "2026-11-16",
   "history_days": 30,
   "complete_history_days": 30,
   "incomplete_history_dates": [],
   "unrecorded_history_days": 0,
   "complete": true,
   "is_baseline": false,
-  "observed_count": 797,
+  "observed_count": 795,
   "leads": [
     {
-      "id": "6762116641",
-      "rank": 38,
-      "name": "SoPure Mahjong: Tile Match",
-      "developer": "SOHI PTE. LTD.",
-      "url": "https://apps.apple.com/us/app/id6762116641",
-      "first_seen": "2026-12-14",
+      "id": "6821785163",
+      "rank": 79,
+      "name": "Mahjong Tile Blast",
+      "developer": "Taidou Qianfan (beijing)Technology Co.,Ltd",
+      "url": "https://apps.apple.com/us/app/id6821785163",
+      "first_seen": "2026-12-15",
       "charts": [
         {
           "category": "Games",
-          "rank": 38
+          "rank": 79
         }
       ],
-      "rating_count": 2052
+      "rating_count": 23315
     },
     {
-      "id": "1407852246",
+      "id": "312325565",
       "rank": 92,
-      "name": "Happy Color® – Color by Number",
-      "developer": "X-Flow",
-      "url": "https://apps.apple.com/us/app/id1407852246",
-      "first_seen": "2026-12-14",
+      "name": "USAA Mobile",
+      "developer": "USAA",
+      "url": "https://apps.apple.com/us/app/id312325565",
+      "first_seen": "2026-12-15",
       "charts": [
         {
-          "category": "Games",
+          "category": "Finance",
           "rank": 92
         }
       ],
-      "rating_count": 3465487
+      "rating_count": 2408105
     },
     {
-      "id": "6741567125",
-      "rank": 96,
-      "name": "Clash of Critters",
-      "developer": "Farlight Games",
-      "url": "https://apps.apple.com/us/app/id6741567125",
-      "first_seen": "2026-12-14",
+      "id": "1508025073",
+      "rank": 100,
+      "name": "Fidelity Health®",
+      "developer": "Fidelity Investments",
+      "url": "https://apps.apple.com/us/app/id1508025073",
+      "first_seen": "2026-12-15",
       "charts": [
         {
-          "category": "Games",
+          "category": "Finance",
+          "rank": 100
+        }
+      ],
+      "rating_count": 29715
+    },
+    {
+      "id": "6756119747",
+      "rank": 96,
+      "name": "Scratch Party: Earn Real Money",
+      "developer": "MAGIC PLAY YAZILIM LIMITED SIRKETI",
+      "url": "https://apps.apple.com/us/app/id6756119747",
+      "first_seen": "2026-12-15",
+      "charts": [
+        {
+          "category": "Casino",
           "rank": 96
         }
       ],
-      "rating_count": 59757
+      "rating_count": 492
     },
     {
-      "id": "6791946629",
-      "rank": 98,
-      "name": "Nut Stack: Sort Puzzle",
-      "developer": "Nova Games Technology Limited",
-      "url": "https://apps.apple.com/us/app/id6791946629",
-      "first_seen": "2026-12-14",
+      "id": "629019487",
+      "rank": 46,
+      "name": "Remote, Mouse and Keyboard",
+      "developer": "Remote Sunrise LTD",
+      "url": "https://apps.apple.com/us/app/id629019487",
+      "first_seen": "2026-12-15",
       "charts": [
         {
-          "category": "Games",
-          "rank": 98
+          "category": "Utilities",
+          "rank": 46
         }
       ],
-      "rating_count": 9805
+      "rating_count": 14636
     },
     {
-      "id": "409829925",
-      "rank": 60,
-      "name": "Green Bay Packers",
-      "developer": "Green Bay Packers",
-      "url": "https://apps.apple.com/us/app/id409829925",
-      "first_seen": "2026-12-14",
-      "charts": [
-        {
-          "category": "Sports",
-          "rank": 60
-        }
-      ],
-      "rating_count": 145615
-    },
-    {
-      "id": "563617073",
-      "rank": 84,
-      "name": "Miami Dolphins",
-      "developer": "Miami Dolphins, LTD.",
-      "url": "https://apps.apple.com/us/app/id563617073",
-      "first_seen": "2026-12-14",
-      "charts": [
-        {
-          "category": "Sports",
-          "rank": 84
-        }
-      ],
-      "rating_count": 1677
-    },
-    {
-      "id": "1183891423",
-      "rank": 95,
-      "name": "Aspen Snowmass App",
-      "developer": "Aspen Skiing Company",
-      "url": "https://apps.apple.com/us/app/id1183891423",
-      "first_seen": "2026-12-14",
-      "charts": [
-        {
-          "category": "Sports",
-          "rank": 95
-        }
-      ],
-      "rating_count": 12415
-    },
-    {
-      "id": "6824329262",
-      "rank": 96,
-      "name": "Hops: Jump Higher",
-      "developer": "Michael Ovcharenko",
-      "url": "https://apps.apple.com/us/app/id6824329262",
-      "first_seen": "2026-12-14",
-      "charts": [
-        {
-          "category": "Sports",
-          "rank": 96
-        }
-      ],
-      "rating_count": 24
-    },
-    {
-      "id": "6817294102",
-      "rank": 81,
-      "name": "FetLife",
-      "developer": "BitLove Inc.",
-      "url": "https://apps.apple.com/us/app/id6817294102",
-      "first_seen": "2026-12-14",
-      "charts": [
-        {
-          "category": "Social Networking",
-          "rank": 81
-        }
-      ],
-      "rating_count": 4
-    },
-    {
-      "id": "6471879502",
-      "rank": 82,
-      "name": "Swiftgram: Telegram mod client",
-      "developer": "Akentech Ltd",
-      "url": "https://apps.apple.com/us/app/id6471879502",
-      "first_seen": "2026-12-14",
-      "charts": [
-        {
-          "category": "Social Networking",
-          "rank": 82
-        }
-      ],
-      "rating_count": 705
-    },
-    {
-      "id": "6836433658",
-      "rank": 1,
-      "name": "Teens",
-      "developer": "IVY APPS",
-      "url": "https://apps.apple.com/us/app/id6836433658",
-      "first_seen": "2026-12-14",
-      "charts": [
-        {
-          "category": "Entertainment",
-          "rank": 1
-        }
-      ],
-      "rating_count": 0
-    },
-    {
-      "id": "6835472224",
-      "rank": 88,
-      "name": "Ome TV: Teman Nonton",
-      "developer": "Kirani Wulandari",
-      "url": "https://apps.apple.com/us/app/id6835472224",
-      "first_seen": "2026-12-14",
-      "charts": [
-        {
-          "category": "Entertainment",
-          "rank": 88
-        }
-      ],
-      "rating_count": 1
-    },
-    {
-      "id": "6801006288",
-      "rank": 96,
-      "name": "CoinDrama",
-      "developer": "YS Culture Limited",
-      "url": "https://apps.apple.com/us/app/id6801006288",
-      "first_seen": "2026-12-14",
-      "charts": [
-        {
-          "category": "Entertainment",
-          "rank": 96
-        }
-      ],
-      "rating_count": 5687
-    },
-    {
-      "id": "1619030760",
-      "rank": 98,
-      "name": "zeta - AI Story Chat",
-      "developer": "Scatter Lab, Inc.",
-      "url": "https://apps.apple.com/us/app/id1619030760",
-      "first_seen": "2026-12-14",
-      "charts": [
-        {
-          "category": "Entertainment",
-          "rank": 98
-        }
-      ],
-      "rating_count": 53320
-    },
-    {
-      "id": "1016814119",
+      "id": "6760792738",
       "rank": 73,
-      "name": "Phone Guardian Safe Mobile VPN",
-      "developer": "Distimo",
-      "url": "https://apps.apple.com/us/app/id1016814119",
-      "first_seen": "2026-12-14",
+      "name": "Exo VPN - Fast & Secure",
+      "developer": "Exo Company",
+      "url": "https://apps.apple.com/us/app/id6760792738",
+      "first_seen": "2026-12-15",
       "charts": [
         {
           "category": "Utilities",
           "rank": 73
         }
       ],
-      "rating_count": 41940
+      "rating_count": 3472
+    },
+    {
+      "id": "6844247263",
+      "rank": 89,
+      "name": "Monkey: Talk with Friends",
+      "developer": "GILES ASQUITH",
+      "url": "https://apps.apple.com/us/app/id6844247263",
+      "first_seen": "2026-12-15",
+      "charts": [
+        {
+          "category": "Utilities",
+          "rank": 89
+        }
+      ],
+      "rating_count": 10
+    },
+    {
+      "id": "6469059818",
+      "rank": 79,
+      "name": "Colorado Avalanche",
+      "developer": "KROENKE SPORTS & ENTERTAINMENT",
+      "url": "https://apps.apple.com/us/app/id6469059818",
+      "first_seen": "2026-12-15",
+      "charts": [
+        {
+          "category": "Sports",
+          "rank": 79
+        }
+      ],
+      "rating_count": 52
+    },
+    {
+      "id": "1634803703",
+      "rank": 89,
+      "name": "ParlayPlay - Picks & Packs",
+      "developer": "ParlayPlay Inc",
+      "url": "https://apps.apple.com/us/app/id1634803703",
+      "first_seen": "2026-12-15",
+      "charts": [
+        {
+          "category": "Sports",
+          "rank": 89
+        }
+      ],
+      "rating_count": 6558
+    },
+    {
+      "id": "6756749002",
+      "rank": 90,
+      "name": "MeetYourClass: College Friends",
+      "developer": "MeetYourClass Inc.",
+      "url": "https://apps.apple.com/us/app/id6756749002",
+      "first_seen": "2026-12-15",
+      "charts": [
+        {
+          "category": "Social Networking",
+          "rank": 90
+        }
+      ],
+      "rating_count": 224
+    },
+    {
+      "id": "6740768613",
+      "rank": 71,
+      "name": "IPTV Smart Player, Live Stream",
+      "developer": "Muhammad Uzair Ajmal",
+      "url": "https://apps.apple.com/us/app/id6740768613",
+      "first_seen": "2026-12-15",
+      "charts": [
+        {
+          "category": "Entertainment",
+          "rank": 71
+        }
+      ],
+      "rating_count": 7
     }
   ],
   "errors": {},
@@ -280,5 +220,5 @@
       "current_available": true
     }
   },
-  "ratings_checked_at": "2026-12-14T09:17:18.784606+01:00"
+  "ratings_checked_at": "2026-12-15T09:17:16.862740+01:00"
 }
