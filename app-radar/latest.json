@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "timezone": "Europe/Rome",
   "country": "US",
   "device": "iPhone",
@@ -8,181 +8,256 @@
   "window_days": 30,
   "started_on": "2026-09-28",
   "baseline_date": "2026-09-28",
-  "comparison_from": "2026-11-17",
-  "comparison_to": "2026-12-16",
-  "retained_from": "2026-11-18",
+  "comparison_from": "2026-11-18",
+  "comparison_to": "2026-12-17",
+  "retained_from": "2026-11-19",
   "history_days": 30,
   "complete_history_days": 30,
   "incomplete_history_dates": [],
   "unrecorded_history_days": 0,
   "complete": true,
   "is_baseline": false,
-  "observed_count": 793,
+  "observed_count": 794,
   "leads": [
     {
-      "id": "6835616314",
-      "rank": 65,
-      "name": "Skate-It!",
-      "developer": "Roman Shkredov",
-      "url": "https://apps.apple.com/us/app/id6835616314",
-      "first_seen": "2026-12-17",
+      "id": "6829861794",
+      "rank": 76,
+      "name": "Google Finance",
+      "developer": "Google",
+      "url": "https://apps.apple.com/us/app/id6829861794",
+      "first_seen": "2026-12-18",
+      "charts": [
+        {
+          "category": "Finance",
+          "rank": 76
+        }
+      ],
+      "rating_count": 0
+    },
+    {
+      "id": "6797715356",
+      "rank": 88,
+      "name": "Base Demolish",
+      "developer": "Voodoo",
+      "url": "https://apps.apple.com/us/app/id6797715356",
+      "first_seen": "2026-12-18",
       "charts": [
         {
           "category": "Games",
-          "rank": 65
+          "rank": 88
         }
       ],
-      "rating_count": 124
+      "rating_count": 1598
     },
     {
-      "id": "1532828502",
-      "rank": 92,
-      "name": "Hapi: Invest in U.S. Stocks",
-      "developer": "Hapi Corp.",
-      "url": "https://apps.apple.com/us/app/id1532828502",
-      "first_seen": "2026-12-17",
+      "id": "6767403818",
+      "rank": 74,
+      "name": "SparkzLive",
+      "developer": "SparkzLive LLC",
+      "url": "https://apps.apple.com/us/app/id6767403818",
+      "first_seen": "2026-12-18",
       "charts": [
         {
-          "category": "Finance",
-          "rank": 92
+          "category": "Social Networking",
+          "rank": 74
         }
       ],
-      "rating_count": 1153
+      "rating_count": 27
     },
     {
-      "id": "814456780",
+      "id": "6476054514",
+      "rank": 84,
+      "name": "Finsta: Chats with value",
+      "developer": "Solutionize LTD",
+      "url": "https://apps.apple.com/us/app/id6476054514",
+      "first_seen": "2026-12-18",
+      "charts": [
+        {
+          "category": "Social Networking",
+          "rank": 84
+        }
+      ],
+      "rating_count": 382
+    },
+    {
+      "id": "1556110613",
+      "rank": 98,
+      "name": "CorrectPay",
+      "developer": "Tyler Technologies, Inc",
+      "url": "https://apps.apple.com/us/app/id1556110613",
+      "first_seen": "2026-12-18",
+      "charts": [
+        {
+          "category": "Social Networking",
+          "rank": 98
+        }
+      ],
+      "rating_count": 179
+    },
+    {
+      "id": "664573705",
       "rank": 95,
-      "name": "Nu: Everyday mobile banking",
-      "developer": "NU PAGAMENTOS S/A INSTITUICAO DE PAGAMENTO",
-      "url": "https://apps.apple.com/us/app/id814456780",
-      "first_seen": "2026-12-17",
+      "name": "Supreme",
+      "developer": "Supreme New York",
+      "url": "https://apps.apple.com/us/app/id664573705",
+      "first_seen": "2026-12-18",
       "charts": [
         {
-          "category": "Finance",
+          "category": "Shopping",
           "rank": 95
         }
       ],
-      "rating_count": 27296
+      "rating_count": 2153
     },
     {
-      "id": "6835151491",
+      "id": "6744054912",
       "rank": 89,
-      "name": "Pipe Solve",
-      "developer": "Legacy Supply Co LLC",
-      "url": "https://apps.apple.com/us/app/id6835151491",
-      "first_seen": "2026-12-17",
+      "name": "PlayStar LIVE Real Money NJ",
+      "developer": "Playstar LTD",
+      "url": "https://apps.apple.com/us/app/id6744054912",
+      "first_seen": "2026-12-18",
       "charts": [
         {
-          "category": "Utilities",
+          "category": "Casino",
           "rank": 89
         }
       ],
-      "rating_count": 6
+      "rating_count": 17
     },
     {
-      "id": "6807012134",
+      "id": "1232080731",
       "rank": 94,
-      "name": "Phone Buddy: Storage & Safety",
-      "developer": "XPARK ADTECH LIMITED",
-      "url": "https://apps.apple.com/us/app/id6807012134",
-      "first_seen": "2026-12-17",
+      "name": "Dominoes Gold - Win Real Money",
+      "developer": "Skillz Inc.",
+      "url": "https://apps.apple.com/us/app/id1232080731",
+      "first_seen": "2026-12-18",
+      "charts": [
+        {
+          "category": "Casino",
+          "rank": 94
+        }
+      ],
+      "rating_count": 35950
+    },
+    {
+      "id": "1223931626",
+      "rank": 51,
+      "name": "Panini Direct",
+      "developer": "Panini America, Inc.",
+      "url": "https://apps.apple.com/us/app/id1223931626",
+      "first_seen": "2026-12-18",
+      "charts": [
+        {
+          "category": "Sports",
+          "rank": 51
+        }
+      ],
+      "rating_count": 568
+    },
+    {
+      "id": "6752688952",
+      "rank": 69,
+      "name": "GearGiver",
+      "developer": "Greater Equality Sports LLC",
+      "url": "https://apps.apple.com/us/app/id6752688952",
+      "first_seen": "2026-12-18",
+      "charts": [
+        {
+          "category": "Sports",
+          "rank": 69
+        }
+      ],
+      "rating_count": 12
+    },
+    {
+      "id": "6829310526",
+      "rank": 94,
+      "name": "HoopRead: Basketball IQ",
+      "developer": "Aleksandr Luginin",
+      "url": "https://apps.apple.com/us/app/id6829310526",
+      "first_seen": "2026-12-18",
+      "charts": [
+        {
+          "category": "Sports",
+          "rank": 94
+        }
+      ],
+      "rating_count": 3
+    },
+    {
+      "id": "1011285354",
+      "rank": 59,
+      "name": "TheaterEars",
+      "developer": "Theater Ears, LLC",
+      "url": "https://apps.apple.com/us/app/id1011285354",
+      "first_seen": "2026-12-18",
+      "charts": [
+        {
+          "category": "Entertainment",
+          "rank": 59
+        }
+      ],
+      "rating_count": 59864
+    },
+    {
+      "id": "6673916573",
+      "rank": 87,
+      "name": "Rotten Tomatoes - Movies & TV",
+      "developer": "Fandango",
+      "url": "https://apps.apple.com/us/app/id6673916573",
+      "first_seen": "2026-12-18",
+      "charts": [
+        {
+          "category": "Entertainment",
+          "rank": 87
+        }
+      ],
+      "rating_count": 26311
+    },
+    {
+      "id": "6745795698",
+      "rank": 97,
+      "name": "VIZIO WatchFree+",
+      "developer": "VIZIO",
+      "url": "https://apps.apple.com/us/app/id6745795698",
+      "first_seen": "2026-12-18",
+      "charts": [
+        {
+          "category": "Entertainment",
+          "rank": 97
+        }
+      ],
+      "rating_count": 2
+    },
+    {
+      "id": "6791563102",
+      "rank": 61,
+      "name": "Wallux : Wallpapers & Widgets",
+      "developer": "荣 王",
+      "url": "https://apps.apple.com/us/app/id6791563102",
+      "first_seen": "2026-12-18",
       "charts": [
         {
           "category": "Utilities",
-          "rank": 94
+          "rank": 61
         }
       ],
-      "rating_count": 76
+      "rating_count": 32
     },
     {
-      "id": "491796218",
-      "rank": 55,
-      "name": "GHIN: Handicap Index® & GPS",
-      "developer": "United States Golf Association",
-      "url": "https://apps.apple.com/us/app/id491796218",
-      "first_seen": "2026-12-17",
+      "id": "6843383845",
+      "rank": 73,
+      "name": "PocketDownload: Video Saver",
+      "developer": "维平 郭",
+      "url": "https://apps.apple.com/us/app/id6843383845",
+      "first_seen": "2026-12-18",
       "charts": [
         {
-          "category": "Sports",
-          "rank": 55
+          "category": "Utilities",
+          "rank": 73
         }
       ],
-      "rating_count": 20942
-    },
-    {
-      "id": "6752355055",
-      "rank": 94,
-      "name": "Philadelphia Flyers App",
-      "developer": "Comcast Spectacor, LLC",
-      "url": "https://apps.apple.com/us/app/id6752355055",
-      "first_seen": "2026-12-17",
-      "charts": [
-        {
-          "category": "Sports",
-          "rank": 94
-        }
-      ],
-      "rating_count": 76
-    },
-    {
-      "id": "6838003720",
-      "rank": 68,
-      "name": "WAiNK: Open World Auto Scanner",
-      "developer": "AppAd",
-      "url": "https://apps.apple.com/us/app/id6838003720",
-      "first_seen": "2026-12-17",
-      "charts": [
-        {
-          "category": "Entertainment",
-          "rank": 68
-        }
-      ],
-      "rating_count": 23
-    },
-    {
-      "id": "1599497175",
-      "rank": 93,
-      "name": "Tonight's Conversation",
-      "developer": "Ace Metaphor Productions LLC",
-      "url": "https://apps.apple.com/us/app/id1599497175",
-      "first_seen": "2026-12-17",
-      "charts": [
-        {
-          "category": "Entertainment",
-          "rank": 93
-        }
-      ],
-      "rating_count": 5635
-    },
-    {
-      "id": "6477780950",
-      "rank": 94,
-      "name": "PICKEM Rip Packs & Casino",
-      "developer": "Joyloop Inc",
-      "url": "https://apps.apple.com/us/app/id6477780950",
-      "first_seen": "2026-12-17",
-      "charts": [
-        {
-          "category": "Casino",
-          "rank": 94
-        }
-      ],
-      "rating_count": 4399
-    },
-    {
-      "id": "6784124376",
-      "rank": 100,
-      "name": "Royal Slots-Vegas Real Casino",
-      "developer": "Palm Entertainment Limited,.",
-      "url": "https://apps.apple.com/us/app/id6784124376",
-      "first_seen": "2026-12-17",
-      "charts": [
-        {
-          "category": "Casino",
-          "rank": 100
-        }
-      ],
-      "rating_count": 338
+      "rating_count": 0
     }
   ],
   "errors": {},
@@ -220,5 +295,5 @@
       "current_available": true
     }
   },
-  "ratings_checked_at": "2026-12-17T09:17:13.493978+01:00"
+  "ratings_checked_at": "2026-12-18T09:17:21.598565+01:00"
 }
