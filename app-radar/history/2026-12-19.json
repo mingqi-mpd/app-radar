@@ -1,0 +1,299 @@
+{
+  "date": "2026-12-19",
+  "timezone": "Europe/Rome",
+  "country": "US",
+  "device": "iPhone",
+  "chart": "Top Free",
+  "rule": "rolling-30-day-absence",
+  "window_days": 30,
+  "started_on": "2026-09-28",
+  "baseline_date": "2026-09-28",
+  "comparison_from": "2026-11-19",
+  "comparison_to": "2026-12-18",
+  "retained_from": "2026-11-20",
+  "history_days": 30,
+  "complete_history_days": 30,
+  "incomplete_history_dates": [],
+  "unrecorded_history_days": 0,
+  "complete": true,
+  "is_baseline": false,
+  "observed_count": 796,
+  "leads": [
+    {
+      "id": "6838203800",
+      "rank": 97,
+      "name": "Yarn Sort Craze!",
+      "developer": "Brave HK Limited",
+      "url": "https://apps.apple.com/us/app/id6838203800",
+      "first_seen": "2026-12-19",
+      "charts": [
+        {
+          "category": "Games",
+          "rank": 97
+        }
+      ],
+      "rating_count": 9
+    },
+    {
+      "id": "6835926109",
+      "rank": 98,
+      "name": "Tidy Room Buster: Clean Puzzle",
+      "developer": "UNICO STUDIO",
+      "url": "https://apps.apple.com/us/app/id6835926109",
+      "first_seen": "2026-12-19",
+      "charts": [
+        {
+          "category": "Games",
+          "rank": 98
+        }
+      ],
+      "rating_count": 1626
+    },
+    {
+      "id": "6830115738",
+      "rank": 99,
+      "name": "Bolt Out: Screw Match",
+      "developer": "TesterMAX",
+      "url": "https://apps.apple.com/us/app/id6830115738",
+      "first_seen": "2026-12-19",
+      "charts": [
+        {
+          "category": "Games",
+          "rank": 99
+        }
+      ],
+      "rating_count": 75
+    },
+    {
+      "id": "1197354394",
+      "rank": 100,
+      "name": "Daily Themed Crossword Puzzles",
+      "developer": "PlaySimple Games Pte Ltd",
+      "url": "https://apps.apple.com/us/app/id1197354394",
+      "first_seen": "2026-12-19",
+      "charts": [
+        {
+          "category": "Games",
+          "rank": 100
+        }
+      ],
+      "rating_count": 149621
+    },
+    {
+      "id": "6818636108",
+      "rank": 65,
+      "name": "TreePal: Christmas Tree Notes",
+      "developer": "BARIS SEMERCI",
+      "url": "https://apps.apple.com/us/app/id6818636108",
+      "first_seen": "2026-12-19",
+      "charts": [
+        {
+          "category": "Social Networking",
+          "rank": 65
+        }
+      ],
+      "rating_count": 9
+    },
+    {
+      "id": "6670320575",
+      "rank": 70,
+      "name": "PeerPop: Friends & Events",
+      "developer": "PeerPop",
+      "url": "https://apps.apple.com/us/app/id6670320575",
+      "first_seen": "2026-12-19",
+      "charts": [
+        {
+          "category": "Social Networking",
+          "rank": 70
+        }
+      ],
+      "rating_count": 41
+    },
+    {
+      "id": "6450934458",
+      "rank": 83,
+      "name": "Cara: Art & Social",
+      "developer": "Cara Project",
+      "url": "https://apps.apple.com/us/app/id6450934458",
+      "first_seen": "2026-12-19",
+      "charts": [
+        {
+          "category": "Social Networking",
+          "rank": 83
+        }
+      ],
+      "rating_count": 768
+    },
+    {
+      "id": "6740897723",
+      "rank": 89,
+      "name": "عين العراق AynIQ",
+      "developer": "Moiiq",
+      "url": "https://apps.apple.com/us/app/id6740897723",
+      "first_seen": "2026-12-19",
+      "charts": [
+        {
+          "category": "Utilities",
+          "rank": 89
+        }
+      ],
+      "rating_count": 1659
+    },
+    {
+      "id": "6740924814",
+      "rank": 96,
+      "name": "Hard Rock Jackpot Planet Slots",
+      "developer": "Hard Rock Games",
+      "url": "https://apps.apple.com/us/app/id6740924814",
+      "first_seen": "2026-12-19",
+      "charts": [
+        {
+          "category": "Casino",
+          "rank": 96
+        }
+      ],
+      "rating_count": 365
+    },
+    {
+      "id": "1480805172",
+      "rank": 100,
+      "name": "Cash Tornado™ Slots - Casino",
+      "developer": "Zeroo Gravity Games LLC",
+      "url": "https://apps.apple.com/us/app/id1480805172",
+      "first_seen": "2026-12-19",
+      "charts": [
+        {
+          "category": "Casino",
+          "rank": 100
+        }
+      ],
+      "rating_count": 184500
+    },
+    {
+      "id": "6834241480",
+      "rank": 71,
+      "name": "Short Folio",
+      "developer": "WUATKEY RAZAYUL",
+      "url": "https://apps.apple.com/us/app/id6834241480",
+      "first_seen": "2026-12-19",
+      "charts": [
+        {
+          "category": "Entertainment",
+          "rank": 71
+        }
+      ],
+      "rating_count": 1
+    },
+    {
+      "id": "6761963411",
+      "rank": 86,
+      "name": "Nova Drama",
+      "developer": "Ihsan Ozturkmen",
+      "url": "https://apps.apple.com/us/app/id6761963411",
+      "first_seen": "2026-12-19",
+      "charts": [
+        {
+          "category": "Entertainment",
+          "rank": 86
+        }
+      ],
+      "rating_count": 11324
+    },
+    {
+      "id": "900347973",
+      "rank": 60,
+      "name": "Tennessee Athletics",
+      "developer": "IMG College, LLC",
+      "url": "https://apps.apple.com/us/app/id900347973",
+      "first_seen": "2026-12-19",
+      "charts": [
+        {
+          "category": "Sports",
+          "rank": 60
+        }
+      ],
+      "rating_count": 1337
+    },
+    {
+      "id": "6749450176",
+      "rank": 84,
+      "name": "Covers: Scores, Picks and Odds",
+      "developer": "CS Media LTD",
+      "url": "https://apps.apple.com/us/app/id6749450176",
+      "first_seen": "2026-12-19",
+      "charts": [
+        {
+          "category": "Sports",
+          "rank": 84
+        }
+      ],
+      "rating_count": 709
+    },
+    {
+      "id": "489278925",
+      "rank": 96,
+      "name": "Minnesota Wild",
+      "developer": "Minnesota Wild Hockey Club LP",
+      "url": "https://apps.apple.com/us/app/id489278925",
+      "first_seen": "2026-12-19",
+      "charts": [
+        {
+          "category": "Sports",
+          "rank": 96
+        }
+      ],
+      "rating_count": 228
+    },
+    {
+      "id": "6817630701",
+      "rank": 99,
+      "name": "Nifty - Meet Crews & Chat",
+      "developer": "Chinaza Celestina Ofoma",
+      "url": "https://apps.apple.com/us/app/id6817630701",
+      "first_seen": "2026-12-19",
+      "charts": [
+        {
+          "category": "Sports",
+          "rank": 99
+        }
+      ],
+      "rating_count": 17
+    }
+  ],
+  "errors": {},
+  "coverage": {
+    "Games": {
+      "ready": true,
+      "current_available": true
+    },
+    "Finance": {
+      "ready": true,
+      "current_available": true
+    },
+    "Shopping": {
+      "ready": true,
+      "current_available": true
+    },
+    "Casino": {
+      "ready": true,
+      "current_available": true
+    },
+    "Sports": {
+      "ready": true,
+      "current_available": true
+    },
+    "Social Networking": {
+      "ready": true,
+      "current_available": true
+    },
+    "Utilities": {
+      "ready": true,
+      "current_available": true
+    },
+    "Entertainment": {
+      "ready": true,
+      "current_available": true
+    }
+  },
+  "ratings_checked_at": "2026-12-19T09:17:20.045651+01:00"
+}
