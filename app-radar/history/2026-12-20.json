@@ -1,0 +1,239 @@
+{
+  "date": "2026-12-20",
+  "timezone": "Europe/Rome",
+  "country": "US",
+  "device": "iPhone",
+  "chart": "Top Free",
+  "rule": "rolling-30-day-absence",
+  "window_days": 30,
+  "started_on": "2026-09-28",
+  "baseline_date": "2026-09-28",
+  "comparison_from": "2026-11-20",
+  "comparison_to": "2026-12-19",
+  "retained_from": "2026-11-21",
+  "history_days": 30,
+  "complete_history_days": 30,
+  "incomplete_history_dates": [],
+  "unrecorded_history_days": 0,
+  "complete": true,
+  "is_baseline": false,
+  "observed_count": 796,
+  "leads": [
+    {
+      "id": "6833645852",
+      "rank": 70,
+      "name": "A Button",
+      "developer": "Heseri Games Inc",
+      "url": "https://apps.apple.com/us/app/id6833645852",
+      "first_seen": "2026-12-20",
+      "charts": [
+        {
+          "category": "Games",
+          "rank": 70
+        }
+      ],
+      "rating_count": 357
+    },
+    {
+      "id": "6504122823",
+      "rank": 99,
+      "name": "Epic Plane Evolution",
+      "developer": "Voodoo",
+      "url": "https://apps.apple.com/us/app/id6504122823",
+      "first_seen": "2026-12-20",
+      "charts": [
+        {
+          "category": "Games",
+          "rank": 99
+        }
+      ],
+      "rating_count": 208298
+    },
+    {
+      "id": "460494135",
+      "rank": 25,
+      "name": "Watch TNT",
+      "developer": "TNT",
+      "url": "https://apps.apple.com/us/app/id460494135",
+      "first_seen": "2026-12-20",
+      "charts": [
+        {
+          "category": "Entertainment",
+          "rank": 25
+        }
+      ],
+      "rating_count": 30420
+    },
+    {
+      "id": "6502377840",
+      "rank": 86,
+      "name": "MiraiMind - Your Own Character",
+      "developer": "HELLO GROUP JAPAN CO., LTD.",
+      "url": "https://apps.apple.com/us/app/id6502377840",
+      "first_seen": "2026-12-20",
+      "charts": [
+        {
+          "category": "Entertainment",
+          "rank": 86
+        }
+      ],
+      "rating_count": 741
+    },
+    {
+      "id": "1412039719",
+      "rank": 92,
+      "name": "Yoto: Music, Stories, Sleep",
+      "developer": "Yoto Ltd",
+      "url": "https://apps.apple.com/us/app/id1412039719",
+      "first_seen": "2026-12-20",
+      "charts": [
+        {
+          "category": "Entertainment",
+          "rank": 92
+        }
+      ],
+      "rating_count": 32737
+    },
+    {
+      "id": "462780547",
+      "rank": 100,
+      "name": "Watch TBS",
+      "developer": "Turner Broadcasting System, Inc.",
+      "url": "https://apps.apple.com/us/app/id462780547",
+      "first_seen": "2026-12-20",
+      "charts": [
+        {
+          "category": "Entertainment",
+          "rank": 100
+        }
+      ],
+      "rating_count": 11928
+    },
+    {
+      "id": "6804558711",
+      "rank": 73,
+      "name": "Outstanding Clean",
+      "developer": "PIECES OF WOOD CO., LIMITED",
+      "url": "https://apps.apple.com/us/app/id6804558711",
+      "first_seen": "2026-12-20",
+      "charts": [
+        {
+          "category": "Utilities",
+          "rank": 73
+        }
+      ],
+      "rating_count": 11
+    },
+    {
+      "id": "1538548013",
+      "rank": 99,
+      "name": "AiMOR",
+      "developer": "HOTSALES GLOBAL TRADE LLC",
+      "url": "https://apps.apple.com/us/app/id1538548013",
+      "first_seen": "2026-12-20",
+      "charts": [
+        {
+          "category": "Utilities",
+          "rank": 99
+        }
+      ],
+      "rating_count": 18010
+    },
+    {
+      "id": "6774613434",
+      "rank": 21,
+      "name": "sprout.spot",
+      "developer": "Sprout Spot, LLC",
+      "url": "https://apps.apple.com/us/app/id6774613434",
+      "first_seen": "2026-12-20",
+      "charts": [
+        {
+          "category": "Social Networking",
+          "rank": 21
+        }
+      ],
+      "rating_count": 233
+    },
+    {
+      "id": "6846941446",
+      "rank": 100,
+      "name": "Two Strangers: Meet Friends",
+      "developer": "Dr. Duck and His Friends Technology Co.",
+      "url": "https://apps.apple.com/us/app/id6846941446",
+      "first_seen": "2026-12-20",
+      "charts": [
+        {
+          "category": "Social Networking",
+          "rank": 100
+        }
+      ],
+      "rating_count": 7
+    },
+    {
+      "id": "286058814",
+      "rank": 88,
+      "name": "Yahoo Sports: Scores and News",
+      "developer": "Yahoo",
+      "url": "https://apps.apple.com/us/app/id286058814",
+      "first_seen": "2026-12-20",
+      "charts": [
+        {
+          "category": "Sports",
+          "rank": 88
+        }
+      ],
+      "rating_count": 70213
+    },
+    {
+      "id": "6821205678",
+      "rank": 100,
+      "name": "SnowPal - Ski and Snowboard",
+      "developer": "TalkUp LLC",
+      "url": "https://apps.apple.com/us/app/id6821205678",
+      "first_seen": "2026-12-20",
+      "charts": [
+        {
+          "category": "Sports",
+          "rank": 100
+        }
+      ],
+      "rating_count": 42
+    }
+  ],
+  "errors": {},
+  "coverage": {
+    "Games": {
+      "ready": true,
+      "current_available": true
+    },
+    "Finance": {
+      "ready": true,
+      "current_available": true
+    },
+    "Shopping": {
+      "ready": true,
+      "current_available": true
+    },
+    "Casino": {
+      "ready": true,
+      "current_available": true
+    },
+    "Sports": {
+      "ready": true,
+      "current_available": true
+    },
+    "Social Networking": {
+      "ready": true,
+      "current_available": true
+    },
+    "Utilities": {
+      "ready": true,
+      "current_available": true
+    },
+    "Entertainment": {
+      "ready": true,
+      "current_available": true
+    }
+  },
+  "ratings_checked_at": "2026-12-20T09:17:30.496226+01:00"
+}
