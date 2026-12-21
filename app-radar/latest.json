@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "timezone": "Europe/Rome",
   "country": "US",
   "device": "iPhone",
@@ -8,196 +8,211 @@
   "window_days": 30,
   "started_on": "2026-09-28",
   "baseline_date": "2026-09-28",
-  "comparison_from": "2026-11-20",
-  "comparison_to": "2026-12-19",
-  "retained_from": "2026-11-21",
+  "comparison_from": "2026-11-21",
+  "comparison_to": "2026-12-20",
+  "retained_from": "2026-11-22",
   "history_days": 30,
   "complete_history_days": 30,
   "incomplete_history_dates": [],
   "unrecorded_history_days": 0,
   "complete": true,
   "is_baseline": false,
-  "observed_count": 796,
+  "observed_count": 795,
   "leads": [
     {
-      "id": "6833645852",
-      "rank": 70,
-      "name": "A Button",
-      "developer": "Heseri Games Inc",
-      "url": "https://apps.apple.com/us/app/id6833645852",
-      "first_seen": "2026-12-20",
+      "id": "6477413486",
+      "rank": 91,
+      "name": "Level Devil - NOT A Troll Game",
+      "developer": "WebVentures B.V.",
+      "url": "https://apps.apple.com/us/app/id6477413486",
+      "first_seen": "2026-12-21",
       "charts": [
         {
           "category": "Games",
-          "rank": 70
+          "rank": 91
         }
       ],
-      "rating_count": 357
+      "rating_count": 69952
     },
     {
-      "id": "6504122823",
-      "rank": 99,
-      "name": "Epic Plane Evolution",
-      "developer": "Voodoo",
-      "url": "https://apps.apple.com/us/app/id6504122823",
-      "first_seen": "2026-12-20",
+      "id": "6737496781",
+      "rank": 95,
+      "name": "Tonk 12: Tunk Rummy ZingPlay",
+      "developer": "ZINGPLAY INTERNATIONAL PTE. LTD",
+      "url": "https://apps.apple.com/us/app/id6737496781",
+      "first_seen": "2026-12-21",
       "charts": [
         {
-          "category": "Games",
-          "rank": 99
+          "category": "Casino",
+          "rank": 95
         }
       ],
-      "rating_count": 208298
+      "rating_count": 5428
     },
     {
-      "id": "460494135",
-      "rank": 25,
-      "name": "Watch TNT",
-      "developer": "TNT",
-      "url": "https://apps.apple.com/us/app/id460494135",
-      "first_seen": "2026-12-20",
+      "id": "1270164837",
+      "rank": 83,
+      "name": "SoLo Funds: Lend, Borrow, Bank",
+      "developer": "SoLo Funds Inc.",
+      "url": "https://apps.apple.com/us/app/id1270164837",
+      "first_seen": "2026-12-21",
       "charts": [
         {
-          "category": "Entertainment",
-          "rank": 25
+          "category": "Finance",
+          "rank": 83
         }
       ],
-      "rating_count": 30420
+      "rating_count": 44160
     },
     {
-      "id": "6502377840",
-      "rank": 86,
-      "name": "MiraiMind - Your Own Character",
-      "developer": "HELLO GROUP JAPAN CO., LTD.",
-      "url": "https://apps.apple.com/us/app/id6502377840",
-      "first_seen": "2026-12-20",
+      "id": "6756896490",
+      "rank": 97,
+      "name": "Boost Money: Fast Cash Advance",
+      "developer": "Upgrade, Inc.",
+      "url": "https://apps.apple.com/us/app/id6756896490",
+      "first_seen": "2026-12-21",
       "charts": [
         {
-          "category": "Entertainment",
-          "rank": 86
+          "category": "Finance",
+          "rank": 97
         }
       ],
-      "rating_count": 741
+      "rating_count": 410
     },
     {
-      "id": "1412039719",
+      "id": "1192480582",
       "rank": 92,
-      "name": "Yoto: Music, Stories, Sleep",
-      "developer": "Yoto Ltd",
-      "url": "https://apps.apple.com/us/app/id1412039719",
-      "first_seen": "2026-12-20",
+      "name": "Garmin Golf",
+      "developer": "Garmin",
+      "url": "https://apps.apple.com/us/app/id1192480582",
+      "first_seen": "2026-12-21",
       "charts": [
         {
-          "category": "Entertainment",
+          "category": "Sports",
           "rank": 92
         }
       ],
-      "rating_count": 32737
+      "rating_count": 7364
     },
     {
-      "id": "462780547",
-      "rank": 100,
-      "name": "Watch TBS",
-      "developer": "Turner Broadcasting System, Inc.",
-      "url": "https://apps.apple.com/us/app/id462780547",
-      "first_seen": "2026-12-20",
+      "id": "462021947",
+      "rank": 94,
+      "name": "Carolina Panthers Mobile",
+      "developer": "YinzCam, Incorporated",
+      "url": "https://apps.apple.com/us/app/id462021947",
+      "first_seen": "2026-12-21",
+      "charts": [
+        {
+          "category": "Sports",
+          "rank": 94
+        }
+      ],
+      "rating_count": 18903
+    },
+    {
+      "id": "6785595923",
+      "rank": 75,
+      "name": "That Glasgow Witch",
+      "developer": "CRAOIBHE-CAORAINN LTD",
+      "url": "https://apps.apple.com/us/app/id6785595923",
+      "first_seen": "2026-12-21",
+      "charts": [
+        {
+          "category": "Social Networking",
+          "rank": 75
+        }
+      ],
+      "rating_count": 1323
+    },
+    {
+      "id": "949731866",
+      "rank": 80,
+      "name": "NurseGrid Nurse Shift Calendar",
+      "developer": "HcT2 co",
+      "url": "https://apps.apple.com/us/app/id949731866",
+      "first_seen": "2026-12-21",
+      "charts": [
+        {
+          "category": "Social Networking",
+          "rank": 80
+        }
+      ],
+      "rating_count": 154975
+    },
+    {
+      "id": "6836651755",
+      "rank": 61,
+      "name": "PolyBuzz AI Character Chat App",
+      "developer": "Kamp Heeren",
+      "url": "https://apps.apple.com/us/app/id6836651755",
+      "first_seen": "2026-12-21",
       "charts": [
         {
           "category": "Entertainment",
-          "rank": 100
+          "rank": 61
         }
       ],
-      "rating_count": 11928
+      "rating_count": 20
     },
     {
-      "id": "6804558711",
-      "rank": 73,
-      "name": "Outstanding Clean",
-      "developer": "PIECES OF WOOD CO., LIMITED",
-      "url": "https://apps.apple.com/us/app/id6804558711",
-      "first_seen": "2026-12-20",
+      "id": "6759721531",
+      "rank": 28,
+      "name": "Vita - Core Station",
+      "developer": "PRABHU DOO",
+      "url": "https://apps.apple.com/us/app/id6759721531",
+      "first_seen": "2026-12-21",
       "charts": [
         {
           "category": "Utilities",
-          "rank": 73
+          "rank": 28
         }
       ],
-      "rating_count": 11
+      "rating_count": 3717
     },
     {
-      "id": "1538548013",
-      "rank": 99,
-      "name": "AiMOR",
-      "developer": "HOTSALES GLOBAL TRADE LLC",
-      "url": "https://apps.apple.com/us/app/id1538548013",
-      "first_seen": "2026-12-20",
+      "id": "6832495857",
+      "rank": 95,
+      "name": "Tidivra: Storage Cleaner",
+      "developer": "GREEN CODE NETWORK TECHNOLOGY LIMITED",
+      "url": "https://apps.apple.com/us/app/id6832495857",
+      "first_seen": "2026-12-21",
       "charts": [
         {
           "category": "Utilities",
-          "rank": 99
+          "rank": 95
         }
       ],
-      "rating_count": 18010
+      "rating_count": 3
     },
     {
-      "id": "6774613434",
-      "rank": 21,
-      "name": "sprout.spot",
-      "developer": "Sprout Spot, LLC",
-      "url": "https://apps.apple.com/us/app/id6774613434",
-      "first_seen": "2026-12-20",
+      "id": "6740265553",
+      "rank": 97,
+      "name": "AI Cleanup Kit-Storage Cleaner",
+      "developer": "Adalgiso Schiavone",
+      "url": "https://apps.apple.com/us/app/id6740265553",
+      "first_seen": "2026-12-21",
       "charts": [
         {
-          "category": "Social Networking",
-          "rank": 21
+          "category": "Utilities",
+          "rank": 97
         }
       ],
-      "rating_count": 233
+      "rating_count": 265
     },
     {
-      "id": "6846941446",
+      "id": "1592740556",
       "rank": 100,
-      "name": "Two Strangers: Meet Friends",
-      "developer": "Dr. Duck and His Friends Technology Co.",
-      "url": "https://apps.apple.com/us/app/id6846941446",
-      "first_seen": "2026-12-20",
+      "name": "Fun Print",
+      "developer": "Shenzhen Miaoxuewang Technology Co. Ltd",
+      "url": "https://apps.apple.com/us/app/id1592740556",
+      "first_seen": "2026-12-21",
       "charts": [
         {
-          "category": "Social Networking",
+          "category": "Utilities",
           "rank": 100
         }
       ],
-      "rating_count": 7
-    },
-    {
-      "id": "286058814",
-      "rank": 88,
-      "name": "Yahoo Sports: Scores and News",
-      "developer": "Yahoo",
-      "url": "https://apps.apple.com/us/app/id286058814",
-      "first_seen": "2026-12-20",
-      "charts": [
-        {
-          "category": "Sports",
-          "rank": 88
-        }
-      ],
-      "rating_count": 70213
-    },
-    {
-      "id": "6821205678",
-      "rank": 100,
-      "name": "SnowPal - Ski and Snowboard",
-      "developer": "TalkUp LLC",
-      "url": "https://apps.apple.com/us/app/id6821205678",
-      "first_seen": "2026-12-20",
-      "charts": [
-        {
-          "category": "Sports",
-          "rank": 100
-        }
-      ],
-      "rating_count": 42
+      "rating_count": 523
     }
   ],
   "errors": {},
@@ -235,5 +250,5 @@
       "current_available": true
     }
   },
-  "ratings_checked_at": "2026-12-20T09:17:30.496226+01:00"
+  "ratings_checked_at": "2026-12-21T09:17:31.276208+01:00"
 }

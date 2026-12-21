@@ -1,0 +1,254 @@
+{
+  "date": "2026-12-21",
+  "timezone": "Europe/Rome",
+  "country": "US",
+  "device": "iPhone",
+  "chart": "Top Free",
+  "rule": "rolling-30-day-absence",
+  "window_days": 30,
+  "started_on": "2026-09-28",
+  "baseline_date": "2026-09-28",
+  "comparison_from": "2026-11-21",
+  "comparison_to": "2026-12-20",
+  "retained_from": "2026-11-22",
+  "history_days": 30,
+  "complete_history_days": 30,
+  "incomplete_history_dates": [],
+  "unrecorded_history_days": 0,
+  "complete": true,
+  "is_baseline": false,
+  "observed_count": 795,
+  "leads": [
+    {
+      "id": "6477413486",
+      "rank": 91,
+      "name": "Level Devil - NOT A Troll Game",
+      "developer": "WebVentures B.V.",
+      "url": "https://apps.apple.com/us/app/id6477413486",
+      "first_seen": "2026-12-21",
+      "charts": [
+        {
+          "category": "Games",
+          "rank": 91
+        }
+      ],
+      "rating_count": 69952
+    },
+    {
+      "id": "6737496781",
+      "rank": 95,
+      "name": "Tonk 12: Tunk Rummy ZingPlay",
+      "developer": "ZINGPLAY INTERNATIONAL PTE. LTD",
+      "url": "https://apps.apple.com/us/app/id6737496781",
+      "first_seen": "2026-12-21",
+      "charts": [
+        {
+          "category": "Casino",
+          "rank": 95
+        }
+      ],
+      "rating_count": 5428
+    },
+    {
+      "id": "1270164837",
+      "rank": 83,
+      "name": "SoLo Funds: Lend, Borrow, Bank",
+      "developer": "SoLo Funds Inc.",
+      "url": "https://apps.apple.com/us/app/id1270164837",
+      "first_seen": "2026-12-21",
+      "charts": [
+        {
+          "category": "Finance",
+          "rank": 83
+        }
+      ],
+      "rating_count": 44160
+    },
+    {
+      "id": "6756896490",
+      "rank": 97,
+      "name": "Boost Money: Fast Cash Advance",
+      "developer": "Upgrade, Inc.",
+      "url": "https://apps.apple.com/us/app/id6756896490",
+      "first_seen": "2026-12-21",
+      "charts": [
+        {
+          "category": "Finance",
+          "rank": 97
+        }
+      ],
+      "rating_count": 410
+    },
+    {
+      "id": "1192480582",
+      "rank": 92,
+      "name": "Garmin Golf",
+      "developer": "Garmin",
+      "url": "https://apps.apple.com/us/app/id1192480582",
+      "first_seen": "2026-12-21",
+      "charts": [
+        {
+          "category": "Sports",
+          "rank": 92
+        }
+      ],
+      "rating_count": 7364
+    },
+    {
+      "id": "462021947",
+      "rank": 94,
+      "name": "Carolina Panthers Mobile",
+      "developer": "YinzCam, Incorporated",
+      "url": "https://apps.apple.com/us/app/id462021947",
+      "first_seen": "2026-12-21",
+      "charts": [
+        {
+          "category": "Sports",
+          "rank": 94
+        }
+      ],
+      "rating_count": 18903
+    },
+    {
+      "id": "6785595923",
+      "rank": 75,
+      "name": "That Glasgow Witch",
+      "developer": "CRAOIBHE-CAORAINN LTD",
+      "url": "https://apps.apple.com/us/app/id6785595923",
+      "first_seen": "2026-12-21",
+      "charts": [
+        {
+          "category": "Social Networking",
+          "rank": 75
+        }
+      ],
+      "rating_count": 1323
+    },
+    {
+      "id": "949731866",
+      "rank": 80,
+      "name": "NurseGrid Nurse Shift Calendar",
+      "developer": "HcT2 co",
+      "url": "https://apps.apple.com/us/app/id949731866",
+      "first_seen": "2026-12-21",
+      "charts": [
+        {
+          "category": "Social Networking",
+          "rank": 80
+        }
+      ],
+      "rating_count": 154975
+    },
+    {
+      "id": "6836651755",
+      "rank": 61,
+      "name": "PolyBuzz AI Character Chat App",
+      "developer": "Kamp Heeren",
+      "url": "https://apps.apple.com/us/app/id6836651755",
+      "first_seen": "2026-12-21",
+      "charts": [
+        {
+          "category": "Entertainment",
+          "rank": 61
+        }
+      ],
+      "rating_count": 20
+    },
+    {
+      "id": "6759721531",
+      "rank": 28,
+      "name": "Vita - Core Station",
+      "developer": "PRABHU DOO",
+      "url": "https://apps.apple.com/us/app/id6759721531",
+      "first_seen": "2026-12-21",
+      "charts": [
+        {
+          "category": "Utilities",
+          "rank": 28
+        }
+      ],
+      "rating_count": 3717
+    },
+    {
+      "id": "6832495857",
+      "rank": 95,
+      "name": "Tidivra: Storage Cleaner",
+      "developer": "GREEN CODE NETWORK TECHNOLOGY LIMITED",
+      "url": "https://apps.apple.com/us/app/id6832495857",
+      "first_seen": "2026-12-21",
+      "charts": [
+        {
+          "category": "Utilities",
+          "rank": 95
+        }
+      ],
+      "rating_count": 3
+    },
+    {
+      "id": "6740265553",
+      "rank": 97,
+      "name": "AI Cleanup Kit-Storage Cleaner",
+      "developer": "Adalgiso Schiavone",
+      "url": "https://apps.apple.com/us/app/id6740265553",
+      "first_seen": "2026-12-21",
+      "charts": [
+        {
+          "category": "Utilities",
+          "rank": 97
+        }
+      ],
+      "rating_count": 265
+    },
+    {
+      "id": "1592740556",
+      "rank": 100,
+      "name": "Fun Print",
+      "developer": "Shenzhen Miaoxuewang Technology Co. Ltd",
+      "url": "https://apps.apple.com/us/app/id1592740556",
+      "first_seen": "2026-12-21",
+      "charts": [
+        {
+          "category": "Utilities",
+          "rank": 100
+        }
+      ],
+      "rating_count": 523
+    }
+  ],
+  "errors": {},
+  "coverage": {
+    "Games": {
+      "ready": true,
+      "current_available": true
+    },
+    "Finance": {
+      "ready": true,
+      "current_available": true
+    },
+    "Shopping": {
+      "ready": true,
+      "current_available": true
+    },
+    "Casino": {
+      "ready": true,
+      "current_available": true
+    },
+    "Sports": {
+      "ready": true,
+      "current_available": true
+    },
+    "Social Networking": {
+      "ready": true,
+      "current_available": true
+    },
+    "Utilities": {
+      "ready": true,
+      "current_available": true
+    },
+    "Entertainment": {
+      "ready": true,
+      "current_available": true
+    }
+  },
+  "ratings_checked_at": "2026-12-21T09:17:31.276208+01:00"
+}
