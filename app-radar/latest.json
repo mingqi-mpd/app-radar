@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "timezone": "Europe/Rome",
   "country": "US",
   "device": "iPhone",
@@ -8,211 +8,226 @@
   "window_days": 30,
   "started_on": "2026-09-28",
   "baseline_date": "2026-09-28",
-  "comparison_from": "2026-11-21",
-  "comparison_to": "2026-12-20",
-  "retained_from": "2026-11-22",
+  "comparison_from": "2026-11-22",
+  "comparison_to": "2026-12-21",
+  "retained_from": "2026-11-23",
   "history_days": 30,
   "complete_history_days": 30,
   "incomplete_history_dates": [],
   "unrecorded_history_days": 0,
   "complete": true,
   "is_baseline": false,
-  "observed_count": 795,
+  "observed_count": 796,
   "leads": [
     {
-      "id": "6477413486",
-      "rank": 91,
-      "name": "Level Devil - NOT A Troll Game",
-      "developer": "WebVentures B.V.",
-      "url": "https://apps.apple.com/us/app/id6477413486",
-      "first_seen": "2026-12-21",
-      "charts": [
-        {
-          "category": "Games",
-          "rank": 91
-        }
-      ],
-      "rating_count": 69952
-    },
-    {
-      "id": "6737496781",
-      "rank": 95,
-      "name": "Tonk 12: Tunk Rummy ZingPlay",
-      "developer": "ZINGPLAY INTERNATIONAL PTE. LTD",
-      "url": "https://apps.apple.com/us/app/id6737496781",
-      "first_seen": "2026-12-21",
+      "id": "877638937",
+      "rank": 94,
+      "name": "Governor of Poker - Holdem",
+      "developer": "Playtika LTD",
+      "url": "https://apps.apple.com/us/app/id877638937",
+      "first_seen": "2026-12-22",
       "charts": [
         {
           "category": "Casino",
-          "rank": 95
-        }
-      ],
-      "rating_count": 5428
-    },
-    {
-      "id": "1270164837",
-      "rank": 83,
-      "name": "SoLo Funds: Lend, Borrow, Bank",
-      "developer": "SoLo Funds Inc.",
-      "url": "https://apps.apple.com/us/app/id1270164837",
-      "first_seen": "2026-12-21",
-      "charts": [
-        {
-          "category": "Finance",
-          "rank": 83
-        }
-      ],
-      "rating_count": 44160
-    },
-    {
-      "id": "6756896490",
-      "rank": 97,
-      "name": "Boost Money: Fast Cash Advance",
-      "developer": "Upgrade, Inc.",
-      "url": "https://apps.apple.com/us/app/id6756896490",
-      "first_seen": "2026-12-21",
-      "charts": [
-        {
-          "category": "Finance",
-          "rank": 97
-        }
-      ],
-      "rating_count": 410
-    },
-    {
-      "id": "1192480582",
-      "rank": 92,
-      "name": "Garmin Golf",
-      "developer": "Garmin",
-      "url": "https://apps.apple.com/us/app/id1192480582",
-      "first_seen": "2026-12-21",
-      "charts": [
-        {
-          "category": "Sports",
-          "rank": 92
-        }
-      ],
-      "rating_count": 7364
-    },
-    {
-      "id": "462021947",
-      "rank": 94,
-      "name": "Carolina Panthers Mobile",
-      "developer": "YinzCam, Incorporated",
-      "url": "https://apps.apple.com/us/app/id462021947",
-      "first_seen": "2026-12-21",
-      "charts": [
-        {
-          "category": "Sports",
           "rank": 94
         }
       ],
-      "rating_count": 18903
+      "rating_count": 25060
     },
     {
-      "id": "6785595923",
-      "rank": 75,
-      "name": "That Glasgow Witch",
-      "developer": "CRAOIBHE-CAORAINN LTD",
-      "url": "https://apps.apple.com/us/app/id6785595923",
-      "first_seen": "2026-12-21",
+      "id": "6504755426",
+      "rank": 96,
+      "name": "HeadOn - Body Cam Shooter Game",
+      "developer": "INSTA Games",
+      "url": "https://apps.apple.com/us/app/id6504755426",
+      "first_seen": "2026-12-22",
       "charts": [
         {
-          "category": "Social Networking",
-          "rank": 75
+          "category": "Games",
+          "rank": 96
         }
       ],
-      "rating_count": 1323
+      "rating_count": 8314
     },
     {
-      "id": "949731866",
-      "rank": 80,
-      "name": "NurseGrid Nurse Shift Calendar",
-      "developer": "HcT2 co",
-      "url": "https://apps.apple.com/us/app/id949731866",
-      "first_seen": "2026-12-21",
+      "id": "1611213371",
+      "rank": 83,
+      "name": "Next Level Sports",
+      "developer": "Next Level Sports",
+      "url": "https://apps.apple.com/us/app/id1611213371",
+      "first_seen": "2026-12-22",
       "charts": [
         {
-          "category": "Social Networking",
-          "rank": 80
-        }
-      ],
-      "rating_count": 154975
-    },
-    {
-      "id": "6836651755",
-      "rank": 61,
-      "name": "PolyBuzz AI Character Chat App",
-      "developer": "Kamp Heeren",
-      "url": "https://apps.apple.com/us/app/id6836651755",
-      "first_seen": "2026-12-21",
-      "charts": [
-        {
-          "category": "Entertainment",
-          "rank": 61
+          "category": "Sports",
+          "rank": 83
         }
       ],
       "rating_count": 20
     },
     {
-      "id": "6759721531",
-      "rank": 28,
-      "name": "Vita - Core Station",
-      "developer": "PRABHU DOO",
-      "url": "https://apps.apple.com/us/app/id6759721531",
-      "first_seen": "2026-12-21",
+      "id": "6775571369",
+      "rank": 85,
+      "name": "MW+",
+      "developer": "Kiswe Mobile",
+      "url": "https://apps.apple.com/us/app/id6775571369",
+      "first_seen": "2026-12-22",
       "charts": [
         {
-          "category": "Utilities",
-          "rank": 28
+          "category": "Sports",
+          "rank": 85
         }
       ],
-      "rating_count": 3717
+      "rating_count": 53
     },
     {
-      "id": "6832495857",
+      "id": "578834522",
       "rank": 95,
-      "name": "Tidivra: Storage Cleaner",
-      "developer": "GREEN CODE NETWORK TECHNOLOGY LIMITED",
-      "url": "https://apps.apple.com/us/app/id6832495857",
-      "first_seen": "2026-12-21",
+      "name": "LA Lakers Official App",
+      "developer": "The Los Angeles Lakers, Inc.",
+      "url": "https://apps.apple.com/us/app/id578834522",
+      "first_seen": "2026-12-22",
       "charts": [
         {
-          "category": "Utilities",
+          "category": "Sports",
           "rank": 95
         }
       ],
-      "rating_count": 3
+      "rating_count": 22860
     },
     {
-      "id": "6740265553",
-      "rank": 97,
-      "name": "AI Cleanup Kit-Storage Cleaner",
-      "developer": "Adalgiso Schiavone",
-      "url": "https://apps.apple.com/us/app/id6740265553",
-      "first_seen": "2026-12-21",
+      "id": "411930498",
+      "rank": 98,
+      "name": "GolfNow Book TeeTimes Golf GPS",
+      "developer": "GolfNow.com",
+      "url": "https://apps.apple.com/us/app/id411930498",
+      "first_seen": "2026-12-22",
       "charts": [
         {
-          "category": "Utilities",
-          "rank": 97
+          "category": "Sports",
+          "rank": 98
         }
       ],
-      "rating_count": 265
+      "rating_count": 111913
     },
     {
-      "id": "1592740556",
-      "rank": 100,
-      "name": "Fun Print",
-      "developer": "Shenzhen Miaoxuewang Technology Co. Ltd",
-      "url": "https://apps.apple.com/us/app/id1592740556",
-      "first_seen": "2026-12-21",
+      "id": "1564725856",
+      "rank": 64,
+      "name": "Clockout—Meet Ambitious People",
+      "developer": "Clockout INC.",
+      "url": "https://apps.apple.com/us/app/id1564725856",
+      "first_seen": "2026-12-22",
+      "charts": [
+        {
+          "category": "Social Networking",
+          "rank": 64
+        }
+      ],
+      "rating_count": 8087
+    },
+    {
+      "id": "6756911575",
+      "rank": 81,
+      "name": "Unrepostify: Repost Remover",
+      "developer": "INNOVATIVE DIGITAL TECHNOLOGIES LIMITED",
+      "url": "https://apps.apple.com/us/app/id6756911575",
+      "first_seen": "2026-12-22",
+      "charts": [
+        {
+          "category": "Social Networking",
+          "rank": 81
+        }
+      ],
+      "rating_count": 4600
+    },
+    {
+      "id": "6778906085",
+      "rank": 88,
+      "name": "RepostWipe: Repost Remover",
+      "developer": "AppStation LLC",
+      "url": "https://apps.apple.com/us/app/id6778906085",
+      "first_seen": "2026-12-22",
+      "charts": [
+        {
+          "category": "Social Networking",
+          "rank": 88
+        }
+      ],
+      "rating_count": 720
+    },
+    {
+      "id": "6843937714",
+      "rank": 62,
+      "name": "Battery Flow Sense",
+      "developer": "Doan Duc Anh",
+      "url": "https://apps.apple.com/us/app/id6843937714",
+      "first_seen": "2026-12-22",
       "charts": [
         {
           "category": "Utilities",
+          "rank": 62
+        }
+      ],
+      "rating_count": 85
+    },
+    {
+      "id": "6758107727",
+      "rank": 91,
+      "name": "Phone Cleaner: Clean Up Phone",
+      "developer": "Hoang Vixtor",
+      "url": "https://apps.apple.com/us/app/id6758107727",
+      "first_seen": "2026-12-22",
+      "charts": [
+        {
+          "category": "Utilities",
+          "rank": 91
+        }
+      ],
+      "rating_count": 893
+    },
+    {
+      "id": "6783668979",
+      "rank": 98,
+      "name": "Wordbox: Text,Voice&Translate",
+      "developer": "思斯 黄",
+      "url": "https://apps.apple.com/us/app/id6783668979",
+      "first_seen": "2026-12-22",
+      "charts": [
+        {
+          "category": "Utilities",
+          "rank": 98
+        }
+      ],
+      "rating_count": 7
+    },
+    {
+      "id": "6836153624",
+      "rank": 96,
+      "name": "Scroll Wrapped",
+      "developer": "Leo Glenister",
+      "url": "https://apps.apple.com/us/app/id6836153624",
+      "first_seen": "2026-12-22",
+      "charts": [
+        {
+          "category": "Entertainment",
+          "rank": 96
+        }
+      ],
+      "rating_count": 1
+    },
+    {
+      "id": "6498713494",
+      "rank": 100,
+      "name": "My Drama - Stream Short Dramas",
+      "developer": "Holy Water Limited",
+      "url": "https://apps.apple.com/us/app/id6498713494",
+      "first_seen": "2026-12-22",
+      "charts": [
+        {
+          "category": "Entertainment",
           "rank": 100
         }
       ],
-      "rating_count": 523
+      "rating_count": 56324
     }
   ],
   "errors": {},
@@ -250,5 +265,5 @@
       "current_available": true
     }
   },
-  "ratings_checked_at": "2026-12-21T09:17:31.276208+01:00"
+  "ratings_checked_at": "2026-12-22T09:17:20.617088+01:00"
 }
