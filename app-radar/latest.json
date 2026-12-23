@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "timezone": "Europe/Rome",
   "country": "US",
   "device": "iPhone",
@@ -8,9 +8,9 @@
   "window_days": 30,
   "started_on": "2026-09-28",
   "baseline_date": "2026-09-28",
-  "comparison_from": "2026-11-22",
-  "comparison_to": "2026-12-21",
-  "retained_from": "2026-11-23",
+  "comparison_from": "2026-11-23",
+  "comparison_to": "2026-12-22",
+  "retained_from": "2026-11-24",
   "history_days": 30,
   "complete_history_days": 30,
   "incomplete_history_dates": [],
@@ -20,214 +20,169 @@
   "observed_count": 796,
   "leads": [
     {
-      "id": "877638937",
-      "rank": 94,
-      "name": "Governor of Poker - Holdem",
-      "developer": "Playtika LTD",
-      "url": "https://apps.apple.com/us/app/id877638937",
-      "first_seen": "2026-12-22",
+      "id": "6821154817",
+      "rank": 47,
+      "name": "Jazz Youth",
+      "developer": "Utah Jazz",
+      "url": "https://apps.apple.com/us/app/id6821154817",
+      "first_seen": "2026-12-23",
       "charts": [
         {
-          "category": "Casino",
-          "rank": 94
+          "category": "Sports",
+          "rank": 47
         }
       ],
-      "rating_count": 25060
+      "rating_count": 1
     },
     {
-      "id": "6504755426",
-      "rank": 96,
-      "name": "HeadOn - Body Cam Shooter Game",
-      "developer": "INSTA Games",
-      "url": "https://apps.apple.com/us/app/id6504755426",
-      "first_seen": "2026-12-22",
+      "id": "6756574496",
+      "rank": 63,
+      "name": "Rapsodo Golf",
+      "developer": "Rapsodo Pte Ltd",
+      "url": "https://apps.apple.com/us/app/id6756574496",
+      "first_seen": "2026-12-23",
       "charts": [
         {
-          "category": "Games",
-          "rank": 96
+          "category": "Sports",
+          "rank": 63
         }
       ],
-      "rating_count": 8314
+      "rating_count": 28
     },
     {
-      "id": "1611213371",
+      "id": "1635463237",
       "rank": 83,
-      "name": "Next Level Sports",
-      "developer": "Next Level Sports",
-      "url": "https://apps.apple.com/us/app/id1611213371",
-      "first_seen": "2026-12-22",
+      "name": "Ballistics Report",
+      "developer": "Favasian Products",
+      "url": "https://apps.apple.com/us/app/id1635463237",
+      "first_seen": "2026-12-23",
       "charts": [
         {
           "category": "Sports",
           "rank": 83
         }
       ],
-      "rating_count": 20
+      "rating_count": 391
     },
     {
-      "id": "6775571369",
-      "rank": 85,
-      "name": "MW+",
-      "developer": "Kiswe Mobile",
-      "url": "https://apps.apple.com/us/app/id6775571369",
-      "first_seen": "2026-12-22",
+      "id": "6836525967",
+      "rank": 89,
+      "name": "Luckora Casino | Slots Games",
+      "developer": "SAID EDIT LTD",
+      "url": "https://apps.apple.com/us/app/id6836525967",
+      "first_seen": "2026-12-23",
       "charts": [
         {
-          "category": "Sports",
-          "rank": 85
+          "category": "Casino",
+          "rank": 89
         }
       ],
-      "rating_count": 53
+      "rating_count": 0
     },
     {
-      "id": "578834522",
-      "rank": 95,
-      "name": "LA Lakers Official App",
-      "developer": "The Los Angeles Lakers, Inc.",
-      "url": "https://apps.apple.com/us/app/id578834522",
-      "first_seen": "2026-12-22",
+      "id": "916869395",
+      "rank": 99,
+      "name": "Wizard of Oz Slots Games",
+      "developer": "Zynga Inc.",
+      "url": "https://apps.apple.com/us/app/id916869395",
+      "first_seen": "2026-12-23",
       "charts": [
         {
-          "category": "Sports",
-          "rank": 95
+          "category": "Casino",
+          "rank": 99
         }
       ],
-      "rating_count": 22860
+      "rating_count": 75378
     },
     {
-      "id": "411930498",
-      "rank": 98,
-      "name": "GolfNow Book TeeTimes Golf GPS",
-      "developer": "GolfNow.com",
-      "url": "https://apps.apple.com/us/app/id411930498",
-      "first_seen": "2026-12-22",
-      "charts": [
-        {
-          "category": "Sports",
-          "rank": 98
-        }
-      ],
-      "rating_count": 111913
-    },
-    {
-      "id": "1564725856",
-      "rank": 64,
-      "name": "Clockout—Meet Ambitious People",
-      "developer": "Clockout INC.",
-      "url": "https://apps.apple.com/us/app/id1564725856",
-      "first_seen": "2026-12-22",
+      "id": "6780193588",
+      "rank": 83,
+      "name": "Monkey Run's LIT Meet & Chat",
+      "developer": "Monkey Run LLC",
+      "url": "https://apps.apple.com/us/app/id6780193588",
+      "first_seen": "2026-12-23",
       "charts": [
         {
           "category": "Social Networking",
-          "rank": 64
+          "rank": 83
         }
       ],
-      "rating_count": 8087
+      "rating_count": 1553
     },
     {
-      "id": "6756911575",
-      "rank": 81,
-      "name": "Unrepostify: Repost Remover",
-      "developer": "INNOVATIVE DIGITAL TECHNOLOGIES LIMITED",
-      "url": "https://apps.apple.com/us/app/id6756911575",
-      "first_seen": "2026-12-22",
+      "id": "6849102977",
+      "rank": 13,
+      "name": "Light Wars AR Laser Tag Party",
+      "developer": "MagicLabSolutions",
+      "url": "https://apps.apple.com/us/app/id6849102977",
+      "first_seen": "2026-12-23",
       "charts": [
         {
-          "category": "Social Networking",
-          "rank": 81
+          "category": "Games",
+          "rank": 13
         }
       ],
-      "rating_count": 4600
+      "rating_count": 9
     },
     {
-      "id": "6778906085",
-      "rank": 88,
-      "name": "RepostWipe: Repost Remover",
-      "developer": "AppStation LLC",
-      "url": "https://apps.apple.com/us/app/id6778906085",
-      "first_seen": "2026-12-22",
+      "id": "6848654139",
+      "rank": 60,
+      "name": "AR Warzone: Laser Tag",
+      "developer": "Turbine Apps",
+      "url": "https://apps.apple.com/us/app/id6848654139",
+      "first_seen": "2026-12-23",
       "charts": [
         {
-          "category": "Social Networking",
-          "rank": 88
-        }
-      ],
-      "rating_count": 720
-    },
-    {
-      "id": "6843937714",
-      "rank": 62,
-      "name": "Battery Flow Sense",
-      "developer": "Doan Duc Anh",
-      "url": "https://apps.apple.com/us/app/id6843937714",
-      "first_seen": "2026-12-22",
-      "charts": [
-        {
-          "category": "Utilities",
-          "rank": 62
-        }
-      ],
-      "rating_count": 85
-    },
-    {
-      "id": "6758107727",
-      "rank": 91,
-      "name": "Phone Cleaner: Clean Up Phone",
-      "developer": "Hoang Vixtor",
-      "url": "https://apps.apple.com/us/app/id6758107727",
-      "first_seen": "2026-12-22",
-      "charts": [
-        {
-          "category": "Utilities",
-          "rank": 91
-        }
-      ],
-      "rating_count": 893
-    },
-    {
-      "id": "6783668979",
-      "rank": 98,
-      "name": "Wordbox: Text,Voice&Translate",
-      "developer": "思斯 黄",
-      "url": "https://apps.apple.com/us/app/id6783668979",
-      "first_seen": "2026-12-22",
-      "charts": [
-        {
-          "category": "Utilities",
-          "rank": 98
+          "category": "Games",
+          "rank": 60
         }
       ],
       "rating_count": 7
     },
     {
-      "id": "6836153624",
-      "rank": 96,
-      "name": "Scroll Wrapped",
-      "developer": "Leo Glenister",
-      "url": "https://apps.apple.com/us/app/id6836153624",
-      "first_seen": "2026-12-22",
+      "id": "926058555",
+      "rank": 56,
+      "name": "Atom - Movie Tickets & Times",
+      "developer": "Atom Tickets, LLC",
+      "url": "https://apps.apple.com/us/app/id926058555",
+      "first_seen": "2026-12-23",
       "charts": [
         {
           "category": "Entertainment",
-          "rank": 96
+          "rank": 56
         }
       ],
-      "rating_count": 1
+      "rating_count": 187697
     },
     {
-      "id": "6498713494",
-      "rank": 100,
-      "name": "My Drama - Stream Short Dramas",
-      "developer": "Holy Water Limited",
-      "url": "https://apps.apple.com/us/app/id6498713494",
-      "first_seen": "2026-12-22",
+      "id": "6479210655",
+      "rank": 98,
+      "name": "ClapRing: Find Phone By Clap",
+      "developer": "Fitness Training Global",
+      "url": "https://apps.apple.com/us/app/id6479210655",
+      "first_seen": "2026-12-23",
       "charts": [
         {
           "category": "Entertainment",
-          "rank": 100
+          "rank": 98
         }
       ],
-      "rating_count": 56324
+      "rating_count": 16544
+    },
+    {
+      "id": "6817697398",
+      "rank": 66,
+      "name": "PinVela: GPS Location",
+      "developer": "GREEN CODE NETWORK TECHNOLOGY LIMITED",
+      "url": "https://apps.apple.com/us/app/id6817697398",
+      "first_seen": "2026-12-23",
+      "charts": [
+        {
+          "category": "Utilities",
+          "rank": 66
+        }
+      ],
+      "rating_count": 117
     }
   ],
   "errors": {},
@@ -265,5 +220,5 @@
       "current_available": true
     }
   },
-  "ratings_checked_at": "2026-12-22T09:17:20.617088+01:00"
+  "ratings_checked_at": "2026-12-23T09:17:18.426202+01:00"
 }
