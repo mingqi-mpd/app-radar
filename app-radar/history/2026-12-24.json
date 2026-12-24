@@ -1,0 +1,314 @@
+{
+  "date": "2026-12-24",
+  "timezone": "Europe/Rome",
+  "country": "US",
+  "device": "iPhone",
+  "chart": "Top Free",
+  "rule": "rolling-30-day-absence",
+  "window_days": 30,
+  "started_on": "2026-09-28",
+  "baseline_date": "2026-09-28",
+  "comparison_from": "2026-11-24",
+  "comparison_to": "2026-12-23",
+  "retained_from": "2026-11-25",
+  "history_days": 30,
+  "complete_history_days": 30,
+  "incomplete_history_dates": [],
+  "unrecorded_history_days": 0,
+  "complete": true,
+  "is_baseline": false,
+  "observed_count": 795,
+  "leads": [
+    {
+      "id": "1482155847",
+      "rank": 90,
+      "name": "Royal Match",
+      "developer": "Dream Games",
+      "url": "https://apps.apple.com/us/app/id1482155847",
+      "first_seen": "2026-12-24",
+      "charts": [
+        {
+          "category": "Games",
+          "rank": 90
+        }
+      ],
+      "rating_count": 3925030
+    },
+    {
+      "id": "1558685984",
+      "rank": 87,
+      "name": "LIT by FirstBank",
+      "developer": "First Bank of Nigeria Limited",
+      "url": "https://apps.apple.com/us/app/id1558685984",
+      "first_seen": "2026-12-24",
+      "charts": [
+        {
+          "category": "Finance",
+          "rank": 87
+        }
+      ],
+      "rating_count": 84
+    },
+    {
+      "id": "727850116",
+      "rank": 88,
+      "name": "OneMain",
+      "developer": "One Main Financial",
+      "url": "https://apps.apple.com/us/app/id727850116",
+      "first_seen": "2026-12-24",
+      "charts": [
+        {
+          "category": "Finance",
+          "rank": 88
+        }
+      ],
+      "rating_count": 113827
+    },
+    {
+      "id": "6748051554",
+      "rank": 100,
+      "name": "Uprova",
+      "developer": "Uprova Credit, LLC",
+      "url": "https://apps.apple.com/us/app/id6748051554",
+      "first_seen": "2026-12-24",
+      "charts": [
+        {
+          "category": "Finance",
+          "rank": 100
+        }
+      ],
+      "rating_count": 30
+    },
+    {
+      "id": "6756187016",
+      "rank": 84,
+      "name": "knows: better relationships",
+      "developer": "Knows Inc.",
+      "url": "https://apps.apple.com/us/app/id6756187016",
+      "first_seen": "2026-12-24",
+      "charts": [
+        {
+          "category": "Social Networking",
+          "rank": 84
+        }
+      ],
+      "rating_count": 72
+    },
+    {
+      "id": "1658763158",
+      "rank": 88,
+      "name": "LesPark:Lesbian Community",
+      "developer": "ORIENT BASIC SCIENCE AND TECHNOLOGY PTE. LTD.",
+      "url": "https://apps.apple.com/us/app/id1658763158",
+      "first_seen": "2026-12-24",
+      "charts": [
+        {
+          "category": "Social Networking",
+          "rank": 88
+        }
+      ],
+      "rating_count": 346
+    },
+    {
+      "id": "1478870872",
+      "rank": 94,
+      "name": "FET: Alternative Dating",
+      "developer": "Ideawise Ltd.",
+      "url": "https://apps.apple.com/us/app/id1478870872",
+      "first_seen": "2026-12-24",
+      "charts": [
+        {
+          "category": "Social Networking",
+          "rank": 94
+        }
+      ],
+      "rating_count": 26372
+    },
+    {
+      "id": "1494548587",
+      "rank": 98,
+      "name": "BlackGentry: Black Dating App",
+      "developer": "Zeeltech LLC",
+      "url": "https://apps.apple.com/us/app/id1494548587",
+      "first_seen": "2026-12-24",
+      "charts": [
+        {
+          "category": "Social Networking",
+          "rank": 98
+        }
+      ],
+      "rating_count": 27884
+    },
+    {
+      "id": "1568005162",
+      "rank": 91,
+      "name": "Liene Photo",
+      "developer": "Hannto Technology Co., Ltd.",
+      "url": "https://apps.apple.com/us/app/id1568005162",
+      "first_seen": "2026-12-24",
+      "charts": [
+        {
+          "category": "Utilities",
+          "rank": 91
+        }
+      ],
+      "rating_count": 9154
+    },
+    {
+      "id": "6744321968",
+      "rank": 95,
+      "name": "Clash Mi",
+      "developer": "Supernova Nebula LLC",
+      "url": "https://apps.apple.com/us/app/id6744321968",
+      "first_seen": "2026-12-24",
+      "charts": [
+        {
+          "category": "Utilities",
+          "rank": 95
+        }
+      ],
+      "rating_count": 512
+    },
+    {
+      "id": "1484302191",
+      "rank": 97,
+      "name": "Segway Mobility",
+      "developer": "Ninebot (Beijing) Tech Co., Ltd.",
+      "url": "https://apps.apple.com/us/app/id1484302191",
+      "first_seen": "2026-12-24",
+      "charts": [
+        {
+          "category": "Utilities",
+          "rank": 97
+        }
+      ],
+      "rating_count": 583
+    },
+    {
+      "id": "1181633163",
+      "rank": 47,
+      "name": "NORAD Tracks Santa Claus",
+      "developer": "NORAD",
+      "url": "https://apps.apple.com/us/app/id1181633163",
+      "first_seen": "2026-12-24",
+      "charts": [
+        {
+          "category": "Entertainment",
+          "rank": 47
+        }
+      ],
+      "rating_count": 1072
+    },
+    {
+      "id": "1059325444",
+      "rank": 63,
+      "name": "Santa Tracker - Track Santa",
+      "developer": "Dualverse, Inc.",
+      "url": "https://apps.apple.com/us/app/id1059325444",
+      "first_seen": "2026-12-24",
+      "charts": [
+        {
+          "category": "Entertainment",
+          "rank": 63
+        }
+      ],
+      "rating_count": 105732
+    },
+    {
+      "id": "6845427364",
+      "rank": 87,
+      "name": "Drama Path",
+      "developer": "Dinh Van Pham",
+      "url": "https://apps.apple.com/us/app/id6845427364",
+      "first_seen": "2026-12-24",
+      "charts": [
+        {
+          "category": "Entertainment",
+          "rank": 87
+        }
+      ],
+      "rating_count": 1
+    },
+    {
+      "id": "6815649074",
+      "rank": 23,
+      "name": "Al-Hilal",
+      "developer": "AL HILAL AL SAUDI CLUB",
+      "url": "https://apps.apple.com/us/app/id6815649074",
+      "first_seen": "2026-12-24",
+      "charts": [
+        {
+          "category": "Sports",
+          "rank": 23
+        }
+      ],
+      "rating_count": 0
+    },
+    {
+      "id": "6847360324",
+      "rank": 41,
+      "name": "Redo TV",
+      "developer": "Blairad Barretter",
+      "url": "https://apps.apple.com/us/app/id6847360324",
+      "first_seen": "2026-12-24",
+      "charts": [
+        {
+          "category": "Sports",
+          "rank": 41
+        }
+      ],
+      "rating_count": 0
+    },
+    {
+      "id": "1521523140",
+      "rank": 73,
+      "name": "WalterPicks – Data Insights",
+      "developer": "WalterPicks LLC",
+      "url": "https://apps.apple.com/us/app/id1521523140",
+      "first_seen": "2026-12-24",
+      "charts": [
+        {
+          "category": "Sports",
+          "rank": 73
+        }
+      ],
+      "rating_count": 21046
+    }
+  ],
+  "errors": {},
+  "coverage": {
+    "Games": {
+      "ready": true,
+      "current_available": true
+    },
+    "Finance": {
+      "ready": true,
+      "current_available": true
+    },
+    "Shopping": {
+      "ready": true,
+      "current_available": true
+    },
+    "Casino": {
+      "ready": true,
+      "current_available": true
+    },
+    "Sports": {
+      "ready": true,
+      "current_available": true
+    },
+    "Social Networking": {
+      "ready": true,
+      "current_available": true
+    },
+    "Utilities": {
+      "ready": true,
+      "current_available": true
+    },
+    "Entertainment": {
+      "ready": true,
+      "current_available": true
+    }
+  },
+  "ratings_checked_at": "2026-12-24T09:17:22.528543+01:00"
+}
