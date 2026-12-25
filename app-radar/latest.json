@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "timezone": "Europe/Rome",
   "country": "US",
   "device": "iPhone",
@@ -8,271 +8,736 @@
   "window_days": 30,
   "started_on": "2026-09-28",
   "baseline_date": "2026-09-28",
-  "comparison_from": "2026-11-24",
-  "comparison_to": "2026-12-23",
-  "retained_from": "2026-11-25",
+  "comparison_from": "2026-11-25",
+  "comparison_to": "2026-12-24",
+  "retained_from": "2026-11-26",
   "history_days": 30,
   "complete_history_days": 30,
   "incomplete_history_dates": [],
   "unrecorded_history_days": 0,
   "complete": true,
   "is_baseline": false,
-  "observed_count": 795,
+  "observed_count": 798,
   "leads": [
     {
-      "id": "1482155847",
-      "rank": 90,
-      "name": "Royal Match",
-      "developer": "Dream Games",
-      "url": "https://apps.apple.com/us/app/id1482155847",
-      "first_seen": "2026-12-24",
+      "id": "6748294939",
+      "rank": 79,
+      "name": "Big Potato",
+      "developer": "Big Potato Ltd.",
+      "url": "https://apps.apple.com/us/app/id6748294939",
+      "first_seen": "2026-12-25",
       "charts": [
         {
           "category": "Games",
-          "rank": 90
+          "rank": 79
         }
       ],
-      "rating_count": 3925030
+      "rating_count": 10
     },
     {
-      "id": "1558685984",
+      "id": "1541321303",
       "rank": 87,
-      "name": "LIT by FirstBank",
-      "developer": "First Bank of Nigeria Limited",
-      "url": "https://apps.apple.com/us/app/id1558685984",
-      "first_seen": "2026-12-24",
+      "name": "Outsmarted - Companion App",
+      "developer": "QPlay Ltd",
+      "url": "https://apps.apple.com/us/app/id1541321303",
+      "first_seen": "2026-12-25",
       "charts": [
         {
-          "category": "Finance",
+          "category": "Games",
           "rank": 87
         }
       ],
-      "rating_count": 84
+      "rating_count": 71645
     },
     {
-      "id": "727850116",
-      "rank": 88,
-      "name": "OneMain",
-      "developer": "One Main Financial",
-      "url": "https://apps.apple.com/us/app/id727850116",
-      "first_seen": "2026-12-24",
-      "charts": [
-        {
-          "category": "Finance",
-          "rank": 88
-        }
-      ],
-      "rating_count": 113827
-    },
-    {
-      "id": "6748051554",
-      "rank": 100,
-      "name": "Uprova",
-      "developer": "Uprova Credit, LLC",
-      "url": "https://apps.apple.com/us/app/id6748051554",
-      "first_seen": "2026-12-24",
-      "charts": [
-        {
-          "category": "Finance",
-          "rank": 100
-        }
-      ],
-      "rating_count": 30
-    },
-    {
-      "id": "6756187016",
-      "rank": 84,
-      "name": "knows: better relationships",
-      "developer": "Knows Inc.",
-      "url": "https://apps.apple.com/us/app/id6756187016",
-      "first_seen": "2026-12-24",
-      "charts": [
-        {
-          "category": "Social Networking",
-          "rank": 84
-        }
-      ],
-      "rating_count": 72
-    },
-    {
-      "id": "1658763158",
-      "rank": 88,
-      "name": "LesPark:Lesbian Community",
-      "developer": "ORIENT BASIC SCIENCE AND TECHNOLOGY PTE. LTD.",
-      "url": "https://apps.apple.com/us/app/id1658763158",
-      "first_seen": "2026-12-24",
-      "charts": [
-        {
-          "category": "Social Networking",
-          "rank": 88
-        }
-      ],
-      "rating_count": 346
-    },
-    {
-      "id": "1478870872",
-      "rank": 94,
-      "name": "FET: Alternative Dating",
-      "developer": "Ideawise Ltd.",
-      "url": "https://apps.apple.com/us/app/id1478870872",
-      "first_seen": "2026-12-24",
-      "charts": [
-        {
-          "category": "Social Networking",
-          "rank": 94
-        }
-      ],
-      "rating_count": 26372
-    },
-    {
-      "id": "1494548587",
+      "id": "359917414",
       "rank": 98,
-      "name": "BlackGentry: Black Dating App",
-      "developer": "Zeeltech LLC",
-      "url": "https://apps.apple.com/us/app/id1494548587",
-      "first_seen": "2026-12-24",
+      "name": "Solitaire",
+      "developer": "MobilityWare",
+      "url": "https://apps.apple.com/us/app/id359917414",
+      "first_seen": "2026-12-25",
       "charts": [
         {
-          "category": "Social Networking",
+          "category": "Games",
           "rank": 98
         }
       ],
-      "rating_count": 27884
+      "rating_count": 2080415
     },
     {
-      "id": "1568005162",
-      "rank": 91,
-      "name": "Liene Photo",
-      "developer": "Hannto Technology Co., Ltd.",
-      "url": "https://apps.apple.com/us/app/id1568005162",
-      "first_seen": "2026-12-24",
+      "id": "1495746988",
+      "rank": 77,
+      "name": "Nintendo Store",
+      "developer": "Nintendo Co., Ltd.",
+      "url": "https://apps.apple.com/us/app/id1495746988",
+      "first_seen": "2026-12-25",
       "charts": [
         {
-          "category": "Utilities",
+          "category": "Shopping",
+          "rank": 77
+        }
+      ],
+      "rating_count": 217
+    },
+    {
+      "id": "6837787160",
+      "rank": 85,
+      "name": "Chrono 777 Slot",
+      "developer": "Adams Insulation Company, Inc.",
+      "url": "https://apps.apple.com/us/app/id6837787160",
+      "first_seen": "2026-12-25",
+      "charts": [
+        {
+          "category": "Casino",
+          "rank": 85
+        }
+      ],
+      "rating_count": 0
+    },
+    {
+      "id": "603097018",
+      "rank": 98,
+      "name": "Fortune's Ultimate Slots Games",
+      "developer": "Playtika LTD",
+      "url": "https://apps.apple.com/us/app/id603097018",
+      "first_seen": "2026-12-25",
+      "charts": [
+        {
+          "category": "Casino",
+          "rank": 98
+        }
+      ],
+      "rating_count": 130521
+    },
+    {
+      "id": "592081067",
+      "rank": 100,
+      "name": "Pokerrrr 2: Texas Holdem Poker",
+      "developer": "Mondraw Limited",
+      "url": "https://apps.apple.com/us/app/id592081067",
+      "first_seen": "2026-12-25",
+      "charts": [
+        {
+          "category": "Casino",
+          "rank": 100
+        }
+      ],
+      "rating_count": 29479
+    },
+    {
+      "id": "6467380679",
+      "rank": 91,
+      "name": "OPay Business",
+      "developer": "OPay Digital Services Pte.Ltd.",
+      "url": "https://apps.apple.com/us/app/id6467380679",
+      "first_seen": "2026-12-25",
+      "charts": [
+        {
+          "category": "Finance",
           "rank": 91
         }
       ],
-      "rating_count": 9154
+      "rating_count": 1249
     },
     {
-      "id": "6744321968",
-      "rank": 95,
-      "name": "Clash Mi",
-      "developer": "Supernova Nebula LLC",
-      "url": "https://apps.apple.com/us/app/id6744321968",
-      "first_seen": "2026-12-24",
+      "id": "6443548838",
+      "rank": 92,
+      "name": "Kudos: Credit Card Rewards",
+      "developer": "Kudos Technologies, Inc.",
+      "url": "https://apps.apple.com/us/app/id6443548838",
+      "first_seen": "2026-12-25",
+      "charts": [
+        {
+          "category": "Finance",
+          "rank": 92
+        }
+      ],
+      "rating_count": 10107
+    },
+    {
+      "id": "6504548974",
+      "rank": 35,
+      "name": "HelloBlink",
+      "developer": "Buffalo Games, LLC",
+      "url": "https://apps.apple.com/us/app/id6504548974",
+      "first_seen": "2026-12-25",
       "charts": [
         {
           "category": "Utilities",
-          "rank": 95
+          "rank": 35
         }
       ],
-      "rating_count": 512
+      "rating_count": 54760
     },
     {
-      "id": "1484302191",
-      "rank": 97,
-      "name": "Segway Mobility",
-      "developer": "Ninebot (Beijing) Tech Co., Ltd.",
-      "url": "https://apps.apple.com/us/app/id1484302191",
-      "first_seen": "2026-12-24",
+      "id": "6756779254",
+      "rank": 53,
+      "name": "Flash Studio",
+      "developer": "浙江闪铸三维科技有限公司",
+      "url": "https://apps.apple.com/us/app/id6756779254",
+      "first_seen": "2026-12-25",
       "charts": [
         {
           "category": "Utilities",
-          "rank": 97
+          "rank": 53
         }
       ],
-      "rating_count": 583
+      "rating_count": 9509
     },
     {
-      "id": "1181633163",
-      "rank": 47,
-      "name": "NORAD Tracks Santa Claus",
-      "developer": "NORAD",
-      "url": "https://apps.apple.com/us/app/id1181633163",
-      "first_seen": "2026-12-24",
+      "id": "1659386800",
+      "rank": 55,
+      "name": "Nelko",
+      "developer": "E-z Ink Technology Co., Ltd",
+      "url": "https://apps.apple.com/us/app/id1659386800",
+      "first_seen": "2026-12-25",
       "charts": [
         {
-          "category": "Entertainment",
-          "rank": 47
+          "category": "Utilities",
+          "rank": 55
         }
       ],
-      "rating_count": 1072
+      "rating_count": 22827
     },
     {
-      "id": "1059325444",
+      "id": "6443842645",
+      "rank": 58,
+      "name": "UseePlus",
+      "developer": "亮 连",
+      "url": "https://apps.apple.com/us/app/id6443842645",
+      "first_seen": "2026-12-25",
+      "charts": [
+        {
+          "category": "Utilities",
+          "rank": 58
+        }
+      ],
+      "rating_count": 349
+    },
+    {
+      "id": "6478582255",
+      "rank": 64,
+      "name": "HDV CAM",
+      "developer": "丹 罗",
+      "url": "https://apps.apple.com/us/app/id6478582255",
+      "first_seen": "2026-12-25",
+      "charts": [
+        {
+          "category": "Utilities",
+          "rank": 64
+        }
+      ],
+      "rating_count": 38
+    },
+    {
+      "id": "6449987166",
+      "rank": 65,
+      "name": "Android Switch",
+      "developer": "Google",
+      "url": "https://apps.apple.com/us/app/id6449987166",
+      "first_seen": "2026-12-25",
+      "charts": [
+        {
+          "category": "Utilities",
+          "rank": 65
+        }
+      ],
+      "rating_count": 104
+    },
+    {
+      "id": "1568033706",
+      "rank": 66,
+      "name": "Nothing X",
+      "developer": "Nothing Technology Limited",
+      "url": "https://apps.apple.com/us/app/id1568033706",
+      "first_seen": "2026-12-25",
+      "charts": [
+        {
+          "category": "Utilities",
+          "rank": 66
+        }
+      ],
+      "rating_count": 3659
+    },
+    {
+      "id": "6473672621",
+      "rank": 68,
+      "name": "QRing",
+      "developer": "Shenzhen Qingcheng Wireless Technology Co., Ltd.",
+      "url": "https://apps.apple.com/us/app/id6473672621",
+      "first_seen": "2026-12-25",
+      "charts": [
+        {
+          "category": "Utilities",
+          "rank": 68
+        }
+      ],
+      "rating_count": 444
+    },
+    {
+      "id": "6739277382",
+      "rank": 72,
+      "name": "365Scooter.",
+      "developer": "小青 龚",
+      "url": "https://apps.apple.com/us/app/id6739277382",
+      "first_seen": "2026-12-25",
+      "charts": [
+        {
+          "category": "Utilities",
+          "rank": 72
+        }
+      ],
+      "rating_count": 132
+    },
+    {
+      "id": "1585952175",
+      "rank": 74,
+      "name": "Tiny Print",
+      "developer": "厦门喵小芽科技有限公司",
+      "url": "https://apps.apple.com/us/app/id1585952175",
+      "first_seen": "2026-12-25",
+      "charts": [
+        {
+          "category": "Utilities",
+          "rank": 74
+        }
+      ],
+      "rating_count": 221
+    },
+    {
+      "id": "6458265806",
+      "rank": 76,
+      "name": "Bose QC Earbuds",
+      "developer": "Bose Corporation",
+      "url": "https://apps.apple.com/us/app/id6458265806",
+      "first_seen": "2026-12-25",
+      "charts": [
+        {
+          "category": "Utilities",
+          "rank": 76
+        }
+      ],
+      "rating_count": 36774
+    },
+    {
+      "id": "1114861974",
+      "rank": 85,
+      "name": "Dice Roller: Shake & Roll",
+      "developer": "Vicki Partridge",
+      "url": "https://apps.apple.com/us/app/id1114861974",
+      "first_seen": "2026-12-25",
+      "charts": [
+        {
+          "category": "Utilities",
+          "rank": 85
+        }
+      ],
+      "rating_count": 3253
+    },
+    {
+      "id": "1615277532",
+      "rank": 89,
+      "name": "Jadens Printer",
+      "developer": "JADENS COMPANY LIMITED",
+      "url": "https://apps.apple.com/us/app/id1615277532",
+      "first_seen": "2026-12-25",
+      "charts": [
+        {
+          "category": "Utilities",
+          "rank": 89
+        }
+      ],
+      "rating_count": 20690
+    },
+    {
+      "id": "476160599",
+      "rank": 99,
+      "name": "Florida Lottery",
+      "developer": "Florida Lottery",
+      "url": "https://apps.apple.com/us/app/id476160599",
+      "first_seen": "2026-12-25",
+      "charts": [
+        {
+          "category": "Utilities",
+          "rank": 99
+        }
+      ],
+      "rating_count": 4067
+    },
+    {
+      "id": "6448720121",
+      "rank": 48,
+      "name": "Blue Tees GAME: AI Golf GPS",
+      "developer": "Blue Tees Golf",
+      "url": "https://apps.apple.com/us/app/id6448720121",
+      "first_seen": "2026-12-25",
+      "charts": [
+        {
+          "category": "Sports",
+          "rank": 48
+        }
+      ],
+      "rating_count": 28622
+    },
+    {
+      "id": "6532600994",
+      "rank": 49,
+      "name": "Spalding TF DNA",
+      "developer": "SportIQ",
+      "url": "https://apps.apple.com/us/app/id6532600994",
+      "first_seen": "2026-12-25",
+      "charts": [
+        {
+          "category": "Sports",
+          "rank": 49
+        }
+      ],
+      "rating_count": 1590
+    },
+    {
+      "id": "1537613198",
+      "rank": 52,
+      "name": "Bushnell Golf Mobile",
+      "developer": "Bushnell Outdoor Products",
+      "url": "https://apps.apple.com/us/app/id1537613198",
+      "first_seen": "2026-12-25",
+      "charts": [
+        {
+          "category": "Sports",
+          "rank": 52
+        }
+      ],
+      "rating_count": 29451
+    },
+    {
+      "id": "6744467723",
+      "rank": 53,
+      "name": "Zakho SC",
+      "developer": "omed ismail",
+      "url": "https://apps.apple.com/us/app/id6744467723",
+      "first_seen": "2026-12-25",
+      "charts": [
+        {
+          "category": "Sports",
+          "rank": 53
+        }
+      ],
+      "rating_count": 235
+    },
+    {
+      "id": "1633729778",
       "rank": 63,
-      "name": "Santa Tracker - Track Santa",
-      "developer": "Dualverse, Inc.",
-      "url": "https://apps.apple.com/us/app/id1059325444",
-      "first_seen": "2026-12-24",
+      "name": "Cubitt Jr + Teens",
+      "developer": "Cubitt",
+      "url": "https://apps.apple.com/us/app/id1633729778",
+      "first_seen": "2026-12-25",
       "charts": [
         {
-          "category": "Entertainment",
+          "category": "Sports",
           "rank": 63
         }
       ],
-      "rating_count": 105732
+      "rating_count": 597
     },
     {
-      "id": "6845427364",
-      "rank": 87,
-      "name": "Drama Path",
-      "developer": "Dinh Van Pham",
-      "url": "https://apps.apple.com/us/app/id6845427364",
-      "first_seen": "2026-12-24",
-      "charts": [
-        {
-          "category": "Entertainment",
-          "rank": 87
-        }
-      ],
-      "rating_count": 1
-    },
-    {
-      "id": "6815649074",
-      "rank": 23,
-      "name": "Al-Hilal",
-      "developer": "AL HILAL AL SAUDI CLUB",
-      "url": "https://apps.apple.com/us/app/id6815649074",
-      "first_seen": "2026-12-24",
+      "id": "6743786735",
+      "rank": 81,
+      "name": "GranDarts",
+      "developer": "Luxza",
+      "url": "https://apps.apple.com/us/app/id6743786735",
+      "first_seen": "2026-12-25",
       "charts": [
         {
           "category": "Sports",
-          "rank": 23
+          "rank": 81
         }
       ],
-      "rating_count": 0
+      "rating_count": 37
     },
     {
-      "id": "6847360324",
-      "rank": 41,
-      "name": "Redo TV",
-      "developer": "Blairad Barretter",
-      "url": "https://apps.apple.com/us/app/id6847360324",
-      "first_seen": "2026-12-24",
+      "id": "6761733626",
+      "rank": 88,
+      "name": "Boulder Block App",
+      "developer": "Altura Works LLC",
+      "url": "https://apps.apple.com/us/app/id6761733626",
+      "first_seen": "2026-12-25",
       "charts": [
         {
           "category": "Sports",
-          "rank": 41
+          "rank": 88
         }
       ],
-      "rating_count": 0
+      "rating_count": 8
     },
     {
-      "id": "1521523140",
+      "id": "1508888618",
+      "rank": 91,
+      "name": "Cardstock: Sports Card Scanner",
+      "developer": "Open Brace",
+      "url": "https://apps.apple.com/us/app/id1508888618",
+      "first_seen": "2026-12-25",
+      "charts": [
+        {
+          "category": "Sports",
+          "rank": 91
+        }
+      ],
+      "rating_count": 11978
+    },
+    {
+      "id": "1388012712",
+      "rank": 96,
+      "name": "Scoreboard - On The Go",
+      "developer": "Villegas Ventures LLC",
+      "url": "https://apps.apple.com/us/app/id1388012712",
+      "first_seen": "2026-12-25",
+      "charts": [
+        {
+          "category": "Sports",
+          "rank": 96
+        }
+      ],
+      "rating_count": 26475
+    },
+    {
+      "id": "6760000864",
+      "rank": 67,
+      "name": "totwoo",
+      "developer": "Totwoo Inc.",
+      "url": "https://apps.apple.com/us/app/id6760000864",
+      "first_seen": "2026-12-25",
+      "charts": [
+        {
+          "category": "Social Networking",
+          "rank": 67
+        }
+      ],
+      "rating_count": 16
+    },
+    {
+      "id": "6827675809",
       "rank": 73,
-      "name": "WalterPicks – Data Insights",
-      "developer": "WalterPicks LLC",
-      "url": "https://apps.apple.com/us/app/id1521523140",
-      "first_seen": "2026-12-24",
+      "name": "Deco My Tree: Christmas Tree",
+      "developer": "Savas Ercan",
+      "url": "https://apps.apple.com/us/app/id6827675809",
+      "first_seen": "2026-12-25",
       "charts": [
         {
-          "category": "Sports",
+          "category": "Social Networking",
           "rank": 73
         }
       ],
-      "rating_count": 21046
+      "rating_count": 169
+    },
+    {
+      "id": "1627187211",
+      "rank": 77,
+      "name": "myFirst Circle",
+      "developer": "myFirst Tech Asia Pte Ltd",
+      "url": "https://apps.apple.com/us/app/id1627187211",
+      "first_seen": "2026-12-25",
+      "charts": [
+        {
+          "category": "Social Networking",
+          "rank": 77
+        }
+      ],
+      "rating_count": 63
+    },
+    {
+      "id": "6828252349",
+      "rank": 93,
+      "name": "Petite Dressup",
+      "developer": "ENSAPIA Corporation",
+      "url": "https://apps.apple.com/us/app/id6828252349",
+      "first_seen": "2026-12-25",
+      "charts": [
+        {
+          "category": "Social Networking",
+          "rank": 93
+        }
+      ],
+      "rating_count": 32
+    },
+    {
+      "id": "6749676612",
+      "rank": 100,
+      "name": "Track Followers Unfollowers",
+      "developer": "PRIME CONSTRUCTION SH.P.K.",
+      "url": "https://apps.apple.com/us/app/id6749676612",
+      "first_seen": "2026-12-25",
+      "charts": [
+        {
+          "category": "Social Networking",
+          "rank": 100
+        }
+      ],
+      "rating_count": 444
+    },
+    {
+      "id": "902026228",
+      "rank": 20,
+      "name": "Santa Claus Video Call: PNP",
+      "developer": "UGroupMedia inc",
+      "url": "https://apps.apple.com/us/app/id902026228",
+      "first_seen": "2026-12-25",
+      "charts": [
+        {
+          "category": "Entertainment",
+          "rank": 20
+        }
+      ],
+      "rating_count": 76450
+    },
+    {
+      "id": "1139208952",
+      "rank": 54,
+      "name": "Texas Lottery Official App",
+      "developer": "BrightStar Global Solutions Corporation",
+      "url": "https://apps.apple.com/us/app/id1139208952",
+      "first_seen": "2026-12-25",
+      "charts": [
+        {
+          "category": "Entertainment",
+          "rank": 54
+        }
+      ],
+      "rating_count": 259810
+    },
+    {
+      "id": "874978299",
+      "rank": 59,
+      "name": "CA Lottery Official App",
+      "developer": "California Lottery",
+      "url": "https://apps.apple.com/us/app/id874978299",
+      "first_seen": "2026-12-25",
+      "charts": [
+        {
+          "category": "Entertainment",
+          "rank": 59
+        }
+      ],
+      "rating_count": 181544
+    },
+    {
+      "id": "947281623",
+      "rank": 61,
+      "name": "Video Call Santa",
+      "developer": "Dualverse, Inc.",
+      "url": "https://apps.apple.com/us/app/id947281623",
+      "first_seen": "2026-12-25",
+      "charts": [
+        {
+          "category": "Entertainment",
+          "rank": 61
+        }
+      ],
+      "rating_count": 164032
+    },
+    {
+      "id": "6473787738",
+      "rank": 67,
+      "name": "Live Santa Tracker",
+      "developer": "Matthew Pidden",
+      "url": "https://apps.apple.com/us/app/id6473787738",
+      "first_seen": "2026-12-25",
+      "charts": [
+        {
+          "category": "Entertainment",
+          "rank": 67
+        }
+      ],
+      "rating_count": 1365
+    },
+    {
+      "id": "933921849",
+      "rank": 71,
+      "name": "Message from Santa® call&video",
+      "developer": "First Class Media B.V.",
+      "url": "https://apps.apple.com/us/app/id933921849",
+      "first_seen": "2026-12-25",
+      "charts": [
+        {
+          "category": "Entertainment",
+          "rank": 71
+        }
+      ],
+      "rating_count": 114844
+    },
+    {
+      "id": "486270850",
+      "rank": 81,
+      "name": "Where is Santa Lite",
+      "developer": "Super Kiddo Studio",
+      "url": "https://apps.apple.com/us/app/id486270850",
+      "first_seen": "2026-12-25",
+      "charts": [
+        {
+          "category": "Entertainment",
+          "rank": 81
+        }
+      ],
+      "rating_count": 1723
+    },
+    {
+      "id": "1494704742",
+      "rank": 94,
+      "name": "KODAK STEP Prints",
+      "developer": "C&A Marketing, Inc.",
+      "url": "https://apps.apple.com/us/app/id1494704742",
+      "first_seen": "2026-12-25",
+      "charts": [
+        {
+          "category": "Entertainment",
+          "rank": 94
+        }
+      ],
+      "rating_count": 6791
+    },
+    {
+      "id": "660842333",
+      "rank": 96,
+      "name": "Speak to Santa™ Christmas Call",
+      "developer": "North Pole Command Centre Limited",
+      "url": "https://apps.apple.com/us/app/id660842333",
+      "first_seen": "2026-12-25",
+      "charts": [
+        {
+          "category": "Entertainment",
+          "rank": 96
+        }
+      ],
+      "rating_count": 104243
+    },
+    {
+      "id": "6468891260",
+      "rank": 98,
+      "name": "Swarm II",
+      "developer": "Turtle Beach, Inc.",
+      "url": "https://apps.apple.com/us/app/id6468891260",
+      "first_seen": "2026-12-25",
+      "charts": [
+        {
+          "category": "Entertainment",
+          "rank": 98
+        }
+      ],
+      "rating_count": 16775
+    },
+    {
+      "id": "359677142",
+      "rank": 100,
+      "name": "Dice Dice",
+      "developer": "Lukas Lubbe",
+      "url": "https://apps.apple.com/us/app/id359677142",
+      "first_seen": "2026-12-25",
+      "charts": [
+        {
+          "category": "Entertainment",
+          "rank": 100
+        }
+      ],
+      "rating_count": 30860
     }
   ],
   "errors": {},
@@ -310,5 +775,5 @@
       "current_available": true
     }
   },
-  "ratings_checked_at": "2026-12-24T09:17:22.528543+01:00"
+  "ratings_checked_at": "2026-12-25T09:17:19.097315+01:00"
 }
