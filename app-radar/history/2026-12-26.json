@@ -1,0 +1,1049 @@
+{
+  "date": "2026-12-26",
+  "timezone": "Europe/Rome",
+  "country": "US",
+  "device": "iPhone",
+  "chart": "Top Free",
+  "rule": "rolling-30-day-absence",
+  "window_days": 30,
+  "started_on": "2026-09-28",
+  "baseline_date": "2026-09-28",
+  "comparison_from": "2026-11-26",
+  "comparison_to": "2026-12-25",
+  "retained_from": "2026-11-27",
+  "history_days": 30,
+  "complete_history_days": 30,
+  "incomplete_history_dates": [],
+  "unrecorded_history_days": 0,
+  "complete": true,
+  "is_baseline": false,
+  "observed_count": 797,
+  "leads": [
+    {
+      "id": "1049340702",
+      "rank": 55,
+      "name": "Greenlight: For Families",
+      "developer": "Greenlight Financial Technology, Inc.",
+      "url": "https://apps.apple.com/us/app/id1049340702",
+      "first_seen": "2026-12-26",
+      "charts": [
+        {
+          "category": "Finance",
+          "rank": 55
+        }
+      ],
+      "rating_count": 492279
+    },
+    {
+      "id": "6831044281",
+      "rank": 89,
+      "name": "Borrow Money Instantly: Dueddy",
+      "developer": "Russell Enterprises, Inc",
+      "url": "https://apps.apple.com/us/app/id6831044281",
+      "first_seen": "2026-12-26",
+      "charts": [
+        {
+          "category": "Finance",
+          "rank": 89
+        }
+      ],
+      "rating_count": 55
+    },
+    {
+      "id": "1008234539",
+      "rank": 90,
+      "name": "Capital One CreditWise",
+      "developer": "Capital One",
+      "url": "https://apps.apple.com/us/app/id1008234539",
+      "first_seen": "2026-12-26",
+      "charts": [
+        {
+          "category": "Finance",
+          "rank": 90
+        }
+      ],
+      "rating_count": 312039
+    },
+    {
+      "id": "841396631",
+      "rank": 36,
+      "name": "Arccos Golf",
+      "developer": "Arccos Golf LLC",
+      "url": "https://apps.apple.com/us/app/id841396631",
+      "first_seen": "2026-12-26",
+      "charts": [
+        {
+          "category": "Sports",
+          "rank": 36
+        }
+      ],
+      "rating_count": 33334
+    },
+    {
+      "id": "1265704186",
+      "rank": 44,
+      "name": "PhiGolf",
+      "developer": "Phiplayworks",
+      "url": "https://apps.apple.com/us/app/id1265704186",
+      "first_seen": "2026-12-26",
+      "charts": [
+        {
+          "category": "Sports",
+          "rank": 44
+        }
+      ],
+      "rating_count": 250
+    },
+    {
+      "id": "1480276791",
+      "rank": 51,
+      "name": "Strikeman",
+      "developer": "Strikeman USA, Inc.",
+      "url": "https://apps.apple.com/us/app/id1480276791",
+      "first_seen": "2026-12-26",
+      "charts": [
+        {
+          "category": "Sports",
+          "rank": 51
+        }
+      ],
+      "rating_count": 1747
+    },
+    {
+      "id": "6760410749",
+      "rank": 52,
+      "name": "Pinned Golf App",
+      "developer": "Pinned Golf LLC",
+      "url": "https://apps.apple.com/us/app/id6760410749",
+      "first_seen": "2026-12-26",
+      "charts": [
+        {
+          "category": "Sports",
+          "rank": 52
+        }
+      ],
+      "rating_count": 21
+    },
+    {
+      "id": "1144077203",
+      "rank": 57,
+      "name": "Shot Scope",
+      "developer": "Shot Scope Technologies Limited",
+      "url": "https://apps.apple.com/us/app/id1144077203",
+      "first_seen": "2026-12-26",
+      "charts": [
+        {
+          "category": "Sports",
+          "rank": 57
+        }
+      ],
+      "rating_count": 1362
+    },
+    {
+      "id": "6677026958",
+      "rank": 62,
+      "name": "Orbital Sports",
+      "developer": "SISIGAD",
+      "url": "https://apps.apple.com/us/app/id6677026958",
+      "first_seen": "2026-12-26",
+      "charts": [
+        {
+          "category": "Sports",
+          "rank": 62
+        }
+      ],
+      "rating_count": 129
+    },
+    {
+      "id": "956109917",
+      "rank": 63,
+      "name": "GIBBON Balance App",
+      "developer": "Gibbon Slacklines",
+      "url": "https://apps.apple.com/us/app/id956109917",
+      "first_seen": "2026-12-26",
+      "charts": [
+        {
+          "category": "Sports",
+          "rank": 63
+        }
+      ],
+      "rating_count": 407
+    },
+    {
+      "id": "1492319206",
+      "rank": 71,
+      "name": "Walker's Link",
+      "developer": "GSM Outdoors",
+      "url": "https://apps.apple.com/us/app/id1492319206",
+      "first_seen": "2026-12-26",
+      "charts": [
+        {
+          "category": "Sports",
+          "rank": 71
+        }
+      ],
+      "rating_count": 2984
+    },
+    {
+      "id": "6499262827",
+      "rank": 72,
+      "name": "Popdarts Score Keeper",
+      "developer": "PD Games",
+      "url": "https://apps.apple.com/us/app/id6499262827",
+      "first_seen": "2026-12-26",
+      "charts": [
+        {
+          "category": "Sports",
+          "rank": 72
+        }
+      ],
+      "rating_count": 46
+    },
+    {
+      "id": "1449443488",
+      "rank": 74,
+      "name": "Rapsodo MLM",
+      "developer": "Rapsodo Pte Ltd",
+      "url": "https://apps.apple.com/us/app/id1449443488",
+      "first_seen": "2026-12-26",
+      "charts": [
+        {
+          "category": "Sports",
+          "rank": 74
+        }
+      ],
+      "rating_count": 414
+    },
+    {
+      "id": "696974849",
+      "rank": 75,
+      "name": "Blast Baseball",
+      "developer": "Blast Motion, Inc.",
+      "url": "https://apps.apple.com/us/app/id696974849",
+      "first_seen": "2026-12-26",
+      "charts": [
+        {
+          "category": "Sports",
+          "rank": 75
+        }
+      ],
+      "rating_count": 865
+    },
+    {
+      "id": "1502469247",
+      "rank": 76,
+      "name": "Mantis Laser Academy",
+      "developer": "Mantis Tech LLC",
+      "url": "https://apps.apple.com/us/app/id1502469247",
+      "first_seen": "2026-12-26",
+      "charts": [
+        {
+          "category": "Sports",
+          "rank": 76
+        }
+      ],
+      "rating_count": 4170
+    },
+    {
+      "id": "1050791268",
+      "rank": 78,
+      "name": "MantisX - Pistol/Rifle",
+      "developer": "Mantis Tech LLC",
+      "url": "https://apps.apple.com/us/app/id1050791268",
+      "first_seen": "2026-12-26",
+      "charts": [
+        {
+          "category": "Sports",
+          "rank": 78
+        }
+      ],
+      "rating_count": 362
+    },
+    {
+      "id": "1132015485",
+      "rank": 83,
+      "name": "GYROOR",
+      "developer": "深圳车泰斗科技有限公司",
+      "url": "https://apps.apple.com/us/app/id1132015485",
+      "first_seen": "2026-12-26",
+      "charts": [
+        {
+          "category": "Sports",
+          "rank": 83
+        }
+      ],
+      "rating_count": 398
+    },
+    {
+      "id": "1461262794",
+      "rank": 87,
+      "name": "Garmin Dive™",
+      "developer": "Garmin",
+      "url": "https://apps.apple.com/us/app/id1461262794",
+      "first_seen": "2026-12-26",
+      "charts": [
+        {
+          "category": "Sports",
+          "rank": 87
+        }
+      ],
+      "rating_count": 861
+    },
+    {
+      "id": "6740132649",
+      "rank": 88,
+      "name": "MILESEEY GOLF",
+      "developer": "SHENZHEN MILESEEY TECHNOLOGY CO.LTD",
+      "url": "https://apps.apple.com/us/app/id6740132649",
+      "first_seen": "2026-12-26",
+      "charts": [
+        {
+          "category": "Sports",
+          "rank": 88
+        }
+      ],
+      "rating_count": 3
+    },
+    {
+      "id": "6822448761",
+      "rank": 92,
+      "name": "Sticky Jams",
+      "developer": "Sticky Jams",
+      "url": "https://apps.apple.com/us/app/id6822448761",
+      "first_seen": "2026-12-26",
+      "charts": [
+        {
+          "category": "Sports",
+          "rank": 92
+        }
+      ],
+      "rating_count": 27
+    },
+    {
+      "id": "1659665092",
+      "rank": 93,
+      "name": "Rapsodo MLM2PRO",
+      "developer": "Rapsodo Pte Ltd",
+      "url": "https://apps.apple.com/us/app/id1659665092",
+      "first_seen": "2026-12-26",
+      "charts": [
+        {
+          "category": "Sports",
+          "rank": 93
+        }
+      ],
+      "rating_count": 718
+    },
+    {
+      "id": "1422882838",
+      "rank": 97,
+      "name": "Madden NFL 27 Companion",
+      "developer": "Electronic Arts",
+      "url": "https://apps.apple.com/us/app/id1422882838",
+      "first_seen": "2026-12-26",
+      "charts": [
+        {
+          "category": "Sports",
+          "rank": 97
+        }
+      ],
+      "rating_count": 1685
+    },
+    {
+      "id": "6740132843",
+      "rank": 100,
+      "name": "Jasion Ride",
+      "developer": "Galaxy Mobility Inc.",
+      "url": "https://apps.apple.com/us/app/id6740132843",
+      "first_seen": "2026-12-26",
+      "charts": [
+        {
+          "category": "Sports",
+          "rank": 100
+        }
+      ],
+      "rating_count": 280
+    },
+    {
+      "id": "946403534",
+      "rank": 68,
+      "name": "Lush Fresh Handmade Cosmetics",
+      "developer": "Lush Ltd",
+      "url": "https://apps.apple.com/us/app/id946403534",
+      "first_seen": "2026-12-26",
+      "charts": [
+        {
+          "category": "Shopping",
+          "rank": 68
+        }
+      ],
+      "rating_count": 12010
+    },
+    {
+      "id": "899147555",
+      "rank": 90,
+      "name": "DJI Store – Try Virtual Flight",
+      "developer": "DJI",
+      "url": "https://apps.apple.com/us/app/id899147555",
+      "first_seen": "2026-12-26",
+      "charts": [
+        {
+          "category": "Shopping",
+          "rank": 90
+        }
+      ],
+      "rating_count": 9095
+    },
+    {
+      "id": "586634331",
+      "rank": 100,
+      "name": "House of Fun: Casino Slots",
+      "developer": "PLAYTIKA UK - HOUSE OF FUN LIMITED",
+      "url": "https://apps.apple.com/us/app/id586634331",
+      "first_seen": "2026-12-26",
+      "charts": [
+        {
+          "category": "Casino",
+          "rank": 100
+        }
+      ],
+      "rating_count": 506797
+    },
+    {
+      "id": "1658322889",
+      "rank": 55,
+      "name": "Lynck",
+      "developer": "GTLYNCK",
+      "url": "https://apps.apple.com/us/app/id1658322889",
+      "first_seen": "2026-12-26",
+      "charts": [
+        {
+          "category": "Social Networking",
+          "rank": 55
+        }
+      ],
+      "rating_count": 84
+    },
+    {
+      "id": "6814203737",
+      "rank": 87,
+      "name": "Walkie-Talkie Classic",
+      "developer": "Dolair Alali",
+      "url": "https://apps.apple.com/us/app/id6814203737",
+      "first_seen": "2026-12-26",
+      "charts": [
+        {
+          "category": "Social Networking",
+          "rank": 87
+        }
+      ],
+      "rating_count": 1
+    },
+    {
+      "id": "6449527354",
+      "rank": 23,
+      "name": "XMAKER",
+      "developer": "AoWei (Shanghai) Digital Technology Co., Ltd",
+      "url": "https://apps.apple.com/us/app/id6449527354",
+      "first_seen": "2026-12-26",
+      "charts": [
+        {
+          "category": "Utilities",
+          "rank": 23
+        }
+      ],
+      "rating_count": 114
+    },
+    {
+      "id": "1662297337",
+      "rank": 31,
+      "name": "Poloprint Cloud",
+      "developer": "杰 曹",
+      "url": "https://apps.apple.com/us/app/id1662297337",
+      "first_seen": "2026-12-26",
+      "charts": [
+        {
+          "category": "Utilities",
+          "rank": 31
+        }
+      ],
+      "rating_count": 4901
+    },
+    {
+      "id": "1577663728",
+      "rank": 32,
+      "name": "Creality Cloud - 3D Printing",
+      "developer": "CREALITY 3D (HK) TECHNOLOGY LIMITED",
+      "url": "https://apps.apple.com/us/app/id1577663728",
+      "first_seen": "2026-12-26",
+      "charts": [
+        {
+          "category": "Utilities",
+          "rank": 32
+        }
+      ],
+      "rating_count": 7294
+    },
+    {
+      "id": "6755016227",
+      "rank": 37,
+      "name": "TheFlightWall",
+      "developer": "TheFlightWall",
+      "url": "https://apps.apple.com/us/app/id6755016227",
+      "first_seen": "2026-12-26",
+      "charts": [
+        {
+          "category": "Utilities",
+          "rank": 37
+        }
+      ],
+      "rating_count": 121
+    },
+    {
+      "id": "6758523960",
+      "rank": 43,
+      "name": "MGA’s Miniverse Media",
+      "developer": "MGAE",
+      "url": "https://apps.apple.com/us/app/id6758523960",
+      "first_seen": "2026-12-26",
+      "charts": [
+        {
+          "category": "Utilities",
+          "rank": 43
+        }
+      ],
+      "rating_count": 82
+    },
+    {
+      "id": "6463374220",
+      "rank": 44,
+      "name": "Birdfy",
+      "developer": "NETVUE, INC.",
+      "url": "https://apps.apple.com/us/app/id6463374220",
+      "first_seen": "2026-12-26",
+      "charts": [
+        {
+          "category": "Utilities",
+          "rank": 44
+        }
+      ],
+      "rating_count": 4360
+    },
+    {
+      "id": "6741784236",
+      "rank": 57,
+      "name": "Tattoo Maker Hello Blink",
+      "developer": "Shenzhen Yihengke Electronic Technology Co.,Ltd.",
+      "url": "https://apps.apple.com/us/app/id6741784236",
+      "first_seen": "2026-12-26",
+      "charts": [
+        {
+          "category": "Utilities",
+          "rank": 57
+        }
+      ],
+      "rating_count": 14489
+    },
+    {
+      "id": "6739192867",
+      "rank": 58,
+      "name": "Voltix",
+      "developer": "东莞市易诚盛达信息技术有限公司",
+      "url": "https://apps.apple.com/us/app/id6739192867",
+      "first_seen": "2026-12-26",
+      "charts": [
+        {
+          "category": "Utilities",
+          "rank": 58
+        }
+      ],
+      "rating_count": 117
+    },
+    {
+      "id": "6747541549",
+      "rank": 60,
+      "name": "LeapFrog Link",
+      "developer": "LeapFrog Enterprises, Inc.",
+      "url": "https://apps.apple.com/us/app/id6747541549",
+      "first_seen": "2026-12-26",
+      "charts": [
+        {
+          "category": "Utilities",
+          "rank": 60
+        }
+      ],
+      "rating_count": 7
+    },
+    {
+      "id": "6756261090",
+      "rank": 62,
+      "name": "LEGO® SMART Assist",
+      "developer": "LEGO",
+      "url": "https://apps.apple.com/us/app/id6756261090",
+      "first_seen": "2026-12-26",
+      "charts": [
+        {
+          "category": "Utilities",
+          "rank": 62
+        }
+      ],
+      "rating_count": 50
+    },
+    {
+      "id": "6475712393",
+      "rank": 63,
+      "name": "Flash Maker",
+      "developer": "浙江闪铸三维科技有限公司",
+      "url": "https://apps.apple.com/us/app/id6475712393",
+      "first_seen": "2026-12-26",
+      "charts": [
+        {
+          "category": "Utilities",
+          "rank": 63
+        }
+      ],
+      "rating_count": 650
+    },
+    {
+      "id": "6476638842",
+      "rank": 64,
+      "name": "Oasis Control",
+      "developer": "Kinetic Oasis LLC",
+      "url": "https://apps.apple.com/us/app/id6476638842",
+      "first_seen": "2026-12-26",
+      "charts": [
+        {
+          "category": "Utilities",
+          "rank": 64
+        }
+      ],
+      "rating_count": 3472
+    },
+    {
+      "id": "1561790056",
+      "rank": 66,
+      "name": "iBleem",
+      "developer": "Wuxi Yintibao Information Technology Co., Ltd",
+      "url": "https://apps.apple.com/us/app/id1561790056",
+      "first_seen": "2026-12-26",
+      "charts": [
+        {
+          "category": "Utilities",
+          "rank": 66
+        }
+      ],
+      "rating_count": 17
+    },
+    {
+      "id": "1633412853",
+      "rank": 68,
+      "name": "Sup-Anesok",
+      "developer": "亮 连",
+      "url": "https://apps.apple.com/us/app/id1633412853",
+      "first_seen": "2026-12-26",
+      "charts": [
+        {
+          "category": "Utilities",
+          "rank": 68
+        }
+      ],
+      "rating_count": 188
+    },
+    {
+      "id": "1621716933",
+      "rank": 69,
+      "name": "KY UFO",
+      "developer": "shenzhen cooingdv technology co.,ltd.",
+      "url": "https://apps.apple.com/us/app/id1621716933",
+      "first_seen": "2026-12-26",
+      "charts": [
+        {
+          "category": "Utilities",
+          "rank": 69
+        }
+      ],
+      "rating_count": 228
+    },
+    {
+      "id": "6762243360",
+      "rank": 75,
+      "name": "Prism Pro",
+      "developer": "佳莉 吴",
+      "url": "https://apps.apple.com/us/app/id6762243360",
+      "first_seen": "2026-12-26",
+      "charts": [
+        {
+          "category": "Utilities",
+          "rank": 75
+        }
+      ],
+      "rating_count": 37
+    },
+    {
+      "id": "6742974094",
+      "rank": 76,
+      "name": "HeyCyan",
+      "developer": "Shenzhen Qingcheng Future Technology Co., Ltd.",
+      "url": "https://apps.apple.com/us/app/id6742974094",
+      "first_seen": "2026-12-26",
+      "charts": [
+        {
+          "category": "Utilities",
+          "rank": 76
+        }
+      ],
+      "rating_count": 356
+    },
+    {
+      "id": "6804957130",
+      "rank": 78,
+      "name": "Halo Ai Ring",
+      "developer": "Shenzhen XinxiangDecoration Electronic Technology Co., Ltd",
+      "url": "https://apps.apple.com/us/app/id6804957130",
+      "first_seen": "2026-12-26",
+      "charts": [
+        {
+          "category": "Utilities",
+          "rank": 78
+        }
+      ],
+      "rating_count": 55
+    },
+    {
+      "id": "6754496214",
+      "rank": 84,
+      "name": "XTEINK",
+      "developer": "Shenzhen Xiaohu Xingtong Technology Co., Ltd.",
+      "url": "https://apps.apple.com/us/app/id6754496214",
+      "first_seen": "2026-12-26",
+      "charts": [
+        {
+          "category": "Utilities",
+          "rank": 84
+        }
+      ],
+      "rating_count": 73
+    },
+    {
+      "id": "1444627859",
+      "rank": 91,
+      "name": "Bebird (Official)",
+      "developer": "Black Bee Intelligent Manufacturing (Shenzhen) Technology Co., Ltd.",
+      "url": "https://apps.apple.com/us/app/id1444627859",
+      "first_seen": "2026-12-26",
+      "charts": [
+        {
+          "category": "Utilities",
+          "rank": 91
+        }
+      ],
+      "rating_count": 12
+    },
+    {
+      "id": "1554967898",
+      "rank": 93,
+      "name": "HeyPhoto",
+      "developer": "Xiamen Hanin Co.,Ltd.",
+      "url": "https://apps.apple.com/us/app/id1554967898",
+      "first_seen": "2026-12-26",
+      "charts": [
+        {
+          "category": "Utilities",
+          "rank": 93
+        }
+      ],
+      "rating_count": 166
+    },
+    {
+      "id": "1372674215",
+      "rank": 98,
+      "name": "GameSir",
+      "developer": "Guangzhou Chicken Run Network Technology Co.,Ltd.",
+      "url": "https://apps.apple.com/us/app/id1372674215",
+      "first_seen": "2026-12-26",
+      "charts": [
+        {
+          "category": "Utilities",
+          "rank": 98
+        }
+      ],
+      "rating_count": 1266
+    },
+    {
+      "id": "6754394771",
+      "rank": 47,
+      "name": "Stickerbox: AI Sticker Printer",
+      "developer": "Hapiko",
+      "url": "https://apps.apple.com/us/app/id6754394771",
+      "first_seen": "2026-12-26",
+      "charts": [
+        {
+          "category": "Entertainment",
+          "rank": 47
+        }
+      ],
+      "rating_count": 19
+    },
+    {
+      "id": "1166269606",
+      "rank": 51,
+      "name": "Toybox: 3D Print your own toys",
+      "developer": "Toybox Labs, INC",
+      "url": "https://apps.apple.com/us/app/id1166269606",
+      "first_seen": "2026-12-26",
+      "charts": [
+        {
+          "category": "Entertainment",
+          "rank": 51
+        }
+      ],
+      "rating_count": 3270
+    },
+    {
+      "id": "1479587050",
+      "rank": 60,
+      "name": "Magic-Lantern",
+      "developer": "shenzhen ELK Technology Co., Ltd.",
+      "url": "https://apps.apple.com/us/app/id1479587050",
+      "first_seen": "2026-12-26",
+      "charts": [
+        {
+          "category": "Entertainment",
+          "rank": 60
+        }
+      ],
+      "rating_count": 889
+    },
+    {
+      "id": "1471622385",
+      "rank": 66,
+      "name": "WiFi UAV",
+      "developer": "文 张",
+      "url": "https://apps.apple.com/us/app/id1471622385",
+      "first_seen": "2026-12-26",
+      "charts": [
+        {
+          "category": "Entertainment",
+          "rank": 66
+        }
+      ],
+      "rating_count": 495
+    },
+    {
+      "id": "966327841",
+      "rank": 76,
+      "name": "My Lottery Rewards",
+      "developer": "Scientific Games International",
+      "url": "https://apps.apple.com/us/app/id966327841",
+      "first_seen": "2026-12-26",
+      "charts": [
+        {
+          "category": "Entertainment",
+          "rank": 76
+        }
+      ],
+      "rating_count": 1077
+    },
+    {
+      "id": "6744429792",
+      "rank": 80,
+      "name": "FriendAI",
+      "developer": "Wuxi Yintibao Information Technology Co., Ltd",
+      "url": "https://apps.apple.com/us/app/id6744429792",
+      "first_seen": "2026-12-26",
+      "charts": [
+        {
+          "category": "Entertainment",
+          "rank": 80
+        }
+      ],
+      "rating_count": 6
+    },
+    {
+      "id": "1532634846",
+      "rank": 84,
+      "name": "RC FPV",
+      "developer": "shenzhen cooingdv technology co.,ltd.",
+      "url": "https://apps.apple.com/us/app/id1532634846",
+      "first_seen": "2026-12-26",
+      "charts": [
+        {
+          "category": "Entertainment",
+          "rank": 84
+        }
+      ],
+      "rating_count": 528
+    },
+    {
+      "id": "1285747040",
+      "rank": 89,
+      "name": "smART sketcher projector",
+      "developer": "FlyCatcher Inc.",
+      "url": "https://apps.apple.com/us/app/id1285747040",
+      "first_seen": "2026-12-26",
+      "charts": [
+        {
+          "category": "Entertainment",
+          "rank": 89
+        }
+      ],
+      "rating_count": 406
+    },
+    {
+      "id": "1442480207",
+      "rank": 97,
+      "name": "WiFi_CAM",
+      "developer": "深圳市天之衡电子科技有限公司",
+      "url": "https://apps.apple.com/us/app/id1442480207",
+      "first_seen": "2026-12-26",
+      "charts": [
+        {
+          "category": "Entertainment",
+          "rank": 97
+        }
+      ],
+      "rating_count": 973
+    },
+    {
+      "id": "6761876022",
+      "rank": 99,
+      "name": "ATiltaGo",
+      "developer": "上海传影科技有限公司",
+      "url": "https://apps.apple.com/us/app/id6761876022",
+      "first_seen": "2026-12-26",
+      "charts": [
+        {
+          "category": "Entertainment",
+          "rank": 99
+        }
+      ],
+      "rating_count": 14
+    },
+    {
+      "id": "6850826004",
+      "rank": 47,
+      "name": "Light Wars AR: Paintball",
+      "developer": "Sunbird Creative Labs LLC",
+      "url": "https://apps.apple.com/us/app/id6850826004",
+      "first_seen": "2026-12-26",
+      "charts": [
+        {
+          "category": "Games",
+          "rank": 47
+        }
+      ],
+      "rating_count": 130
+    },
+    {
+      "id": "1104692136",
+      "rank": 76,
+      "name": "Snake.io - Fun Online Snake",
+      "developer": "Kooapps",
+      "url": "https://apps.apple.com/us/app/id1104692136",
+      "first_seen": "2026-12-26",
+      "charts": [
+        {
+          "category": "Games",
+          "rank": 76
+        }
+      ],
+      "rating_count": 486158
+    },
+    {
+      "id": "6463652126",
+      "rank": 87,
+      "name": "Benchmark Golf",
+      "developer": "GolfDaddy",
+      "url": "https://apps.apple.com/us/app/id6463652126",
+      "first_seen": "2026-12-26",
+      "charts": [
+        {
+          "category": "Games",
+          "rank": 87
+        }
+      ],
+      "rating_count": 2445
+    },
+    {
+      "id": "1345558380",
+      "rank": 92,
+      "name": "Weekend Games",
+      "developer": "Volley Inc.",
+      "url": "https://apps.apple.com/us/app/id1345558380",
+      "first_seen": "2026-12-26",
+      "charts": [
+        {
+          "category": "Games",
+          "rank": 92
+        }
+      ],
+      "rating_count": 8421
+    },
+    {
+      "id": "1274132545",
+      "rank": 95,
+      "name": "Total Battle: War Strategy",
+      "developer": "Scorewarrior",
+      "url": "https://apps.apple.com/us/app/id1274132545",
+      "first_seen": "2026-12-26",
+      "charts": [
+        {
+          "category": "Games",
+          "rank": 95
+        }
+      ],
+      "rating_count": 73538
+    },
+    {
+      "id": "6757154702",
+      "rank": 97,
+      "name": "Time Surfer Evolution",
+      "developer": "Crazy Labs",
+      "url": "https://apps.apple.com/us/app/id6757154702",
+      "first_seen": "2026-12-26",
+      "charts": [
+        {
+          "category": "Games",
+          "rank": 97
+        }
+      ],
+      "rating_count": 946
+    }
+  ],
+  "errors": {},
+  "coverage": {
+    "Games": {
+      "ready": true,
+      "current_available": true
+    },
+    "Finance": {
+      "ready": true,
+      "current_available": true
+    },
+    "Shopping": {
+      "ready": true,
+      "current_available": true
+    },
+    "Casino": {
+      "ready": true,
+      "current_available": true
+    },
+    "Sports": {
+      "ready": true,
+      "current_available": true
+    },
+    "Social Networking": {
+      "ready": true,
+      "current_available": true
+    },
+    "Utilities": {
+      "ready": true,
+      "current_available": true
+    },
+    "Entertainment": {
+      "ready": true,
+      "current_available": true
+    }
+  },
+  "ratings_checked_at": "2026-12-26T09:17:20.615839+01:00"
+}
